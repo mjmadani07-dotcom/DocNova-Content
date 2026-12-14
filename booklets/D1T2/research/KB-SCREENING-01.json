@@ -1,0 +1,239 @@
+{
+  "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22",
+  "records": [
+    {
+      "name": "SPGC-COM-WI-HSE-ENV-001-REV00.doc",
+      "characters": 9186,
+      "soil_keyword_hits": 2,
+      "topic": "آموزش و فرهنگ‌سازی، مسئولیت قراردادی کنترل آلودگی",
+      "candidate_units": [
+        "S01-K01",
+        "S01-K03"
+      ],
+      "limit": "زمینه آموزشی؛ مسئولیت خاص پیمانکار عیناً به همه پالایشگاه‌ها تعمیم داده نشود.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-COM-WI-HSE-ENV-002-REV00.doc",
+      "characters": 11896,
+      "soil_keyword_hits": 1,
+      "topic": "مدیریت پسماند لامپ‌های حاوی جیوه",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limit": "مثال عمومی از منبع بالقوه آلودگی؛ دستورالعمل سایت و روش امحا مبنای عمومی نیست.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-002-REV00.doc",
+      "characters": null,
+      "soil_keyword_hits": null,
+      "topic": "استخراج CLX ناموفق",
+      "candidate_units": [],
+      "limit": "عدم دسترسی به متن؛ نیازمند ابزار خواندن معتبر، نه نتیجه‌گیری درباره ارتباط.",
+      "review_status": "parse_failed",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-005-REV01.doc",
+      "characters": 6677,
+      "soil_keyword_hits": 0,
+      "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limit": "عدم تطابق واژه، دلیل قطعی حذف نیست.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-007-REV00.doc",
+      "characters": 12257,
+      "soil_keyword_hits": 0,
+      "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limit": "نیازمند غربال تکمیلی.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-008-REV00.doc",
+      "characters": 6198,
+      "soil_keyword_hits": 1,
+      "topic": "تعریف محیط زیست شامل خاک و سایر اجزا",
+      "candidate_units": [
+        "S01-K02"
+      ],
+      "limit": "مفهوم عمومی؛ تعریف قانونی باید از قانون حاکم استخراج شود.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-009-REV00.doc",
+      "characters": 8663,
+      "soil_keyword_hits": 1,
+      "topic": "موضوعات آموزش حفاظت خاک و آلودگی صنعتی",
+      "candidate_units": [
+        "S01-K01"
+      ],
+      "limit": "زمینه آموزشی؛ منبع مستقل علمی نیست.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "characters": 13825,
+      "soil_keyword_hits": 1,
+      "topic": "چک‌لیست پایش جنبه‌های محیط‌زیستی از جمله خاک",
+      "candidate_units": [
+        "S03-K02"
+      ],
+      "limit": "الگوی عمومی کنترل؛ نه اثبات الزام یا تناوب پایش.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-012-REV00.doc",
+      "characters": 8172,
+      "soil_keyword_hits": 1,
+      "topic": "تفاوت سطح خاک و بتن در بررسی نشت",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limit": "سرنخ صنعتی؛ برای تحلیل فنی به مرجع مستقل و شرایط محل نیاز است.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-013-REV00.doc",
+      "characters": 33626,
+      "soil_keyword_hits": 0,
+      "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limit": "نیازمند غربال تکمیلی.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "characters": 33061,
+      "soil_keyword_hits": 0,
+      "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limit": "نیازمند غربال تکمیلی.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "characters": 12647,
+      "soil_keyword_hits": 1,
+      "topic": "مدیریت پسماند روغن مستعمل و آمادگی در برابر نشت",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limit": "مثال عمومی؛ جزئیات اجرایی وابسته به محل و مجوز.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-005-REV03.doc",
+      "characters": 14416,
+      "soil_keyword_hits": 0,
+      "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limit": "نیازمند غربال تکمیلی.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "characters": 9832,
+      "soil_keyword_hits": 1,
+      "topic": "نظارت و پایش عملکرد محیط‌زیستی و تعریف محیط",
+      "candidate_units": [
+        "S03-K02",
+        "S01-K02"
+      ],
+      "limit": "حیطه سازمانی خاص؛ فقط زمینه آموزشی پس از احراز دامنه و مجوز.",
+      "review_status": "main_story_keyword_and_context_screened",
+      "source_scope": "organizational; no site-specific instructions copied",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "characters": 2668,
+      "soil_keyword_hits": 0,
+      "topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده",
+      "review_status": "read_smoke_only",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-004-REV00.doc",
+      "characters": 18631,
+      "soil_keyword_hits": 0,
+      "topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده",
+      "review_status": "read_smoke_only",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-006-REV00.doc",
+      "characters": 17210,
+      "soil_keyword_hits": 0,
+      "topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده",
+      "review_status": "read_smoke_only",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-007-REV00.doc",
+      "characters": 8021,
+      "soil_keyword_hits": 0,
+      "topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده",
+      "review_status": "read_smoke_only",
+      "edition_validity": "unverified",
+      "publication_rights": "unverified"
+    }
+  ],
+  "success_count": 17,
+  "failed_count": 1,
+  "untested_count": 92,
+  "note": "Preliminary main-story text inspection only. No full source edition, rights, applicability, layout or technical QA. Do not treat keywords as exhaustive."
+}

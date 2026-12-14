@@ -1,0 +1,171 @@
+{
+  "checked_on": "2026-12-15",
+  "records": [
+    {
+      "id": "FAO-UNEP-2021",
+      "title": "Global assessment of soil pollution: Report",
+      "issuer": "FAO and UNEP",
+      "edition": "2021",
+      "url": "https://www.fao.org/land-water/home/global-assessment-of-soil-pollution/",
+      "locator": "صفحه معرفی ناشر، گزارش جهانی ۲۰۲۱",
+      "status": "publisher_overview_verified_full_report_pending",
+      "use": "مبانی اهمیت آلودگی و ارتباط محیطی؛ برای ادعاهای تفصیلی متن فصل مربوط لازم است",
+      "units": [
+        "S01-K01",
+        "S01-K02",
+        "S01-K03"
+      ]
+    },
+    {
+      "id": "EPA-SSG",
+      "title": "Soil Screening Guidance: User’s Guide",
+      "issuer": "US EPA",
+      "edition": "1996; EPA/540/R-96/018",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=100027WI.TXT",
+      "locator": "§2.1, §§2.1.1–2.1.4, §2.2, §2.3, Attachment A; web text lines 879–894",
+      "status": "publisher_text_reviewed_scoped",
+      "use": "مدل مفهومی، گردآوری داده و تعیین مسیرهای بالقوه؛ روش غربالگری آمریکایی نه حد قانونی ایران",
+      "units": [
+        "S01-K01",
+        "S01-K02",
+        "S01-K03",
+        "S03-K01",
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "EPA-SAMPLING-2023",
+      "title": "Soil Sampling",
+      "issuer": "US EPA Region 4 LSASD",
+      "edition": "LSASDPROC-300-R5, 2023-04-22",
+      "url": "https://www.epa.gov/sites/default/files/2015-06/documents/Soil-Sampling.pdf",
+      "locator": "pp. 4–5, 7; §§1.2, 2.1, 2.4–2.5, 3.1",
+      "status": "publisher_pdf_text_and_selected_pages_reviewed",
+      "use": "ثبت تغییر روش، محافظت نمونه، زنجیره تحویل، کنترل آلودگی و ملاحظات VOC؛ SOP منطقه‌ای با تاریخ بازبینی مقرر 2024-06-10؛ آخرین نسخه برای عملیات احراز نشده",
+      "units": [
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "ISO-18400-104",
+      "title": "Soil quality — Sampling — Part 104: Strategies",
+      "issuer": "ISO",
+      "edition": "2018; confirmed 2024-10-29",
+      "url": "https://www.iso.org/standard/65223.html",
+      "locator": "Abstract; Life cycle",
+      "status": "official_abstract_only",
+      "use": "تعیین هدف طرح: میانگین، تغییرپذیری یا توزیع مکانی؛ دسترسی به متن کامل نداریم",
+      "units": [
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "ISO-18400-101",
+      "title": "Soil quality — Sampling — Part 101: Framework for the preparation and application of a sampling plan",
+      "issuer": "ISO",
+      "edition": "2017",
+      "url": "https://www.iso.org/standard/62842.html",
+      "locator": "Title and public abstract",
+      "status": "official_metadata_only",
+      "use": "شناخت ساختار خانواده استاندارد؛ بندهای پولی یا متن کامل استنباط نشود",
+      "units": [
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "ISO-18400-105",
+      "title": "Soil quality — Sampling — Part 105: Packaging, transport, storage and preservation of samples",
+      "issuer": "ISO",
+      "edition": "2017",
+      "url": "https://www.iso.org/standard/62364.html",
+      "locator": "Public abstract",
+      "status": "official_abstract_only",
+      "use": "اصول کلی بسته‌بندی، نگهداری و انتقال؛ شرایط اختصاصی روش از چکیده استخراج نشود",
+      "units": [
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "IFC-EHS",
+      "title": "EHS Guidelines: Oil, Gas, and Mining",
+      "issuer": "IFC",
+      "edition": "sector collection",
+      "url": "https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines/ehs-guidelines-oil-gas-mining",
+      "locator": "Onshore Oil and Gas Development scope",
+      "status": "publisher_scope_reviewed",
+      "use": "تشخیص دامنه بخش‌های صنعتی و مرجع GIIP؛ متن تخصصی مربوط و دامنه پالایش گاز باید بیشتر بررسی شود",
+      "units": [
+        "S01-K03"
+      ]
+    },
+    {
+      "id": "IR-SOIL-LAW",
+      "title": "قانون حفاظت از خاک",
+      "issuer": "مجلس شورای اسلامی",
+      "edition": "مصوب ۱۳۹۸/۰۳/۰۴",
+      "url": "https://www.irancodify.com/b/قانون_حفاظت_از_خاک_مصوب_1398-03-04",
+      "locator": "مواد ۱، ۱۱، ۱۳، ۱۴ و ۱۵؛ شماره روزنامه رسمی ۲۱۶۲۷",
+      "status": "secondary_fulltext_selected_articles_reviewed_primary_pending",
+      "use": "تعریف قانونی، پایش بر اساس کاربری، مسئولیت واحد، گزارش آلودگی و رفع منشأ. نسخه رسمی و تغییرات نهایی احراز شود",
+      "units": [
+        "S01-K02",
+        "S02-K01",
+        "S02-K02",
+        "S02-K03",
+        "S03-K01"
+      ]
+    },
+    {
+      "id": "IR-SOIL-BYLAW",
+      "title": "آیین‌نامه اجرایی قانون حفاظت از خاک",
+      "issuer": "هیئت وزیران",
+      "edition": "مصوب ۱۴۰۲/۱۰/۲۴؛ ابلاغ ۱۴۰۲/۱۰/۳۰، ۱۹۸۶۵۳/ت۵۸۳۳۱هـ",
+      "url": "https://hoghogh.ai/circulars/c-93d79999",
+      "locator": "مواد ۷ و ۳۱",
+      "status": "secondary_fulltext_selected_articles_reviewed_primary_pending",
+      "use": "توقف ورود آلودگی، طرح بازسازی و تکلیف بازنگری حدود؛ ابلاغیه جدید حد عددی احراز نشده",
+      "units": [
+        "S02-K01",
+        "S02-K02",
+        "S02-K03",
+        "S03-K01",
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "IR-LAB-2025",
+      "title": "آیین‌نامه اجرایی بند (پ) ماده (۲۲) قانون برنامه هفتم پیشرفت",
+      "issuer": "هیئت وزیران",
+      "edition": "مصوب ۱۴۰۴/۰۶/۲۷",
+      "url": "https://hoghogh.ai/circulars/c-b8638e8d",
+      "locator": "مواد ۱، ۲ بند ۴، ۳، ۴ و ۶",
+      "status": "secondary_fulltext_selected_articles_reviewed_primary_pending",
+      "use": "تعریف آزمایشگاه معتمد/همکار و ارجاع به معیارهای خاک؛ جداول تعرفه آزمایشگاهی حد مجاز آلاینده نیستند",
+      "units": [
+        "S02-K01",
+        "S02-K02",
+        "S02-K03",
+        "S03-K01",
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "IR-SOIL-LIMITS",
+      "title": "حدود مجاز آلودگی خاک و آلاینده‌های ورودی به آن",
+      "issuer": "سازمان حفاظت محیط زیست",
+      "edition": "ابلاغیه ۱۸۵۹۶/۱۰۰/۹۹ مورخ ۱۳۹۹/۰۵/۲۷ (ارجاع ثانویه)",
+      "url": "https://hoghogh.ai/circulars/c-74feff89",
+      "locator": "ارجاع در معیارهای تعیین سطح آلایندگی",
+      "status": "actual_tables_and_latest_revision_missing",
+      "use": "فقط سرنخ؛ هیچ حد عددی وارد کتابچه نشود تا متن رسمی آخرین نسخه، نوع کاربری و مبنای واحد تأیید شود",
+      "units": [
+        "S02-K01",
+        "S02-K02",
+        "S02-K03",
+        "S03-K01"
+      ]
+    }
+  ],
+  "status": "mixed_verification; not a live Harness source register",
+  "blocking_gap": "Official latest Iranian soil-limit tables and current applicability not established"
+}

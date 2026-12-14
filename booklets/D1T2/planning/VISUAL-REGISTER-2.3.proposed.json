@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "status": "proposed; no image files generated or approved",
+  "items": [
+    {
+      "id": "visual-s01-k01",
+      "unit": "S01-K01",
+      "mode": "none",
+      "purpose": "مثال فرضی نشت در محل نگهداری مواد",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s01-k02",
+      "unit": "S01-K02",
+      "mode": "none",
+      "purpose": "تمرین بازنویسی گزارش فنی",
+      "reason": "مدل مفهومی با جدول رابطه منشأ، مسیر و گیرنده قابل آموزش است؛ تصویر تزیینی ضرورت ندارد.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s01-k03",
+      "unit": "S01-K03",
+      "mode": "none",
+      "purpose": "مثال عمومی نگهداری روغن و جابه‌جایی مواد",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s02-k01",
+      "unit": "S02-K01",
+      "mode": "none",
+      "purpose": "نمونه عمومی طبقه‌بندی الزام",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s02-k02",
+      "unit": "S02-K02",
+      "mode": "none",
+      "purpose": "مقایسه نسخه‌ها",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s02-k03",
+      "unit": "S02-K03",
+      "mode": "none",
+      "purpose": "تمرین به‌روزرسانی ماتریس",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s03-k01",
+      "unit": "S03-K01",
+      "mode": "none",
+      "purpose": "تمرین مقایسه پارامترها و اقدام اصلاحی",
+      "reason": "توضیح با جدول‌ها یا شماتیک آموزشی پس از تألیف و بررسی منبع؛ تصویر بی‌مبنا تولید نشود.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    },
+    {
+      "id": "visual-s03-k02",
+      "unit": "S03-K02",
+      "mode": "none",
+      "purpose": "تمرین بررسی کفایت پرونده پایش",
+      "reason": "شماتیک فرایندی قابل بازتولید بعد از انتخاب روش و بررسی منبع؛ فعلاً رزرو نشده و تصویری تولید نشده.",
+      "review_status": "proposed; reconsider at actual preparation and review"
+    }
+  ]
+}

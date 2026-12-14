@@ -1,6 +1,6 @@
 {
   "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22",
-  "status": "inventory_only",
+  "status": "partial_content_screening",
   "records": [
     {
       "source_id": "KB-001",
@@ -9,9 +9,15 @@
       "size_bytes": 239616,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "آموزش و فرهنگ‌سازی، مسئولیت قراردادی کنترل آلودگی",
+      "candidate_units": [
+        "S01-K01",
+        "S01-K03"
+      ],
+      "limitations": "زمینه آموزشی؛ مسئولیت خاص پیمانکار عیناً به همه پالایشگاه‌ها تعمیم داده نشود."
     },
     {
       "source_id": "KB-002",
@@ -20,9 +26,14 @@
       "size_bytes": 271360,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "مدیریت پسماند لامپ‌های حاوی جیوه",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limitations": "مثال عمومی از منبع بالقوه آلودگی؛ دستورالعمل سایت و روش امحا مبنای عمومی نیست."
     },
     {
       "source_id": "KB-003",
@@ -42,9 +53,12 @@
       "size_bytes": 400896,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "parse_failed",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "استخراج CLX ناموفق",
+      "candidate_units": [],
+      "limitations": "عدم دسترسی به متن؛ نیازمند ابزار خواندن معتبر، نه نتیجه‌گیری درباره ارتباط."
     },
     {
       "source_id": "KB-005",
@@ -53,9 +67,12 @@
       "size_bytes": 196096,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "read_smoke_only",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limitations": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
     },
     {
       "source_id": "KB-006",
@@ -64,9 +81,12 @@
       "size_bytes": 314880,
       "extension": "doc",
       "revision_hint": "01",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limitations": "عدم تطابق واژه، دلیل قطعی حذف نیست."
     },
     {
       "source_id": "KB-007",
@@ -86,9 +106,12 @@
       "size_bytes": 472576,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limitations": "نیازمند غربال تکمیلی."
     },
     {
       "source_id": "KB-009",
@@ -97,9 +120,14 @@
       "size_bytes": 207872,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "تعریف محیط زیست شامل خاک و سایر اجزا",
+      "candidate_units": [
+        "S01-K02"
+      ],
+      "limitations": "مفهوم عمومی؛ تعریف قانونی باید از قانون حاکم استخراج شود."
     },
     {
       "source_id": "KB-010",
@@ -108,9 +136,14 @@
       "size_bytes": 233984,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "موضوعات آموزش حفاظت خاک و آلودگی صنعتی",
+      "candidate_units": [
+        "S01-K01"
+      ],
+      "limitations": "زمینه آموزشی؛ منبع مستقل علمی نیست."
     },
     {
       "source_id": "KB-011",
@@ -130,9 +163,14 @@
       "size_bytes": 349184,
       "extension": "doc",
       "revision_hint": "01",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "چک‌لیست پایش جنبه‌های محیط‌زیستی از جمله خاک",
+      "candidate_units": [
+        "S03-K02"
+      ],
+      "limitations": "الگوی عمومی کنترل؛ نه اثبات الزام یا تناوب پایش."
     },
     {
       "source_id": "KB-013",
@@ -141,9 +179,14 @@
       "size_bytes": 240640,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "تفاوت سطح خاک و بتن در بررسی نشت",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limitations": "سرنخ صنعتی؛ برای تحلیل فنی به مرجع مستقل و شرایط محل نیاز است."
     },
     {
       "source_id": "KB-014",
@@ -152,9 +195,12 @@
       "size_bytes": 540672,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limitations": "نیازمند غربال تکمیلی."
     },
     {
       "source_id": "KB-015",
@@ -174,9 +220,12 @@
       "size_bytes": 317952,
       "extension": "doc",
       "revision_hint": "02",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limitations": "نیازمند غربال تکمیلی."
     },
     {
       "source_id": "KB-017",
@@ -196,9 +245,14 @@
       "size_bytes": 329728,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "مدیریت پسماند روغن مستعمل و آمادگی در برابر نشت",
+      "candidate_units": [
+        "S01-K03"
+      ],
+      "limitations": "مثال عمومی؛ جزئیات اجرایی وابسته به محل و مجوز."
     },
     {
       "source_id": "KB-019",
@@ -229,9 +283,12 @@
       "size_bytes": 436224,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "read_smoke_only",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limitations": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
     },
     {
       "source_id": "KB-022",
@@ -240,9 +297,12 @@
       "size_bytes": 338432,
       "extension": "doc",
       "revision_hint": "03",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+      "candidate_units": [],
+      "limitations": "نیازمند غربال تکمیلی."
     },
     {
       "source_id": "KB-023",
@@ -251,9 +311,12 @@
       "size_bytes": 399872,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "read_smoke_only",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limitations": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
     },
     {
       "source_id": "KB-024",
@@ -262,9 +325,12 @@
       "size_bytes": 355328,
       "extension": "doc",
       "revision_hint": "00",
-      "review_status": "inventory_only",
+      "review_status": "read_smoke_only",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "آزمون قبلی استخراج متن اصلی",
+      "candidate_units": [],
+      "limitations": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
     },
     {
       "source_id": "KB-025",
@@ -273,9 +339,15 @@
       "size_bytes": 239104,
       "extension": "doc",
       "revision_hint": "01",
-      "review_status": "inventory_only",
+      "review_status": "main_story_keyword_and_context_screened",
       "permission_status": "owner_supplied_for_review; publication rights unverified",
-      "scope": "not yet established"
+      "scope": "not yet established",
+      "screening_topic": "نظارت و پایش عملکرد محیط‌زیستی و تعریف محیط",
+      "candidate_units": [
+        "S03-K02",
+        "S01-K02"
+      ],
+      "limitations": "حیطه سازمانی خاص؛ فقط زمینه آموزشی پس از احراز دامنه و مجوز."
     },
     {
       "source_id": "KB-026",
@@ -1212,5 +1284,7 @@
       "permission_status": "owner_supplied_for_review; publication rights unverified",
       "scope": "not yet established"
     }
-  ]
+  ],
+  "reviewed_read_success": 17,
+  "read_failed": 1
 }
