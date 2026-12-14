@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T2",
+  "title_status": "unverified_from_official_forms",
+  "pack": "competency-training",
+  "stage": "awaiting_inputs",
+  "inputs": [
+    {
+      "filename": "D1T2.eshtad.docx",
+      "role": "draft"
+    },
+    {
+      "filename": "D1T2_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment"
+    },
+    {
+      "filename": "شایستگی D1T2-2.docx",
+      "role": "competency"
+    }
+  ],
+  "knowledge_base": "../../knowledge-base",
+  "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T2",
+  "acceptance": "not_run",
+  "note": "Archive manifest only; not the actual Harness project schema."
+}

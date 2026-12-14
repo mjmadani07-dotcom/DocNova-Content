@@ -1,0 +1,13 @@
+# Local/transient artifacts
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.venv/
