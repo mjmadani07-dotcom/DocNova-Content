@@ -1,0 +1,171 @@
+{
+  "status": "archive_proposal_not_harness_state",
+  "unit_assignments": {
+    "S01-K01": [
+      "S01-K01",
+      "S01-SK01",
+      "S01-PI03"
+    ],
+    "S01-K02": [
+      "S01-K02",
+      "S01-SK02",
+      "S01-PI02"
+    ],
+    "S01-K03": [
+      "S01-K03",
+      "S01-SK03",
+      "S01-PI01"
+    ],
+    "S02-K01": [
+      "S02-K01",
+      "S02-SK01",
+      "S02-SK02",
+      "S02-PI02"
+    ],
+    "S02-K02": [
+      "S02-K02",
+      "S02-SK01",
+      "S02-PI01"
+    ],
+    "S02-K03": [
+      "S02-K03",
+      "S02-SK03",
+      "S02-PI03"
+    ],
+    "S03-K01": [
+      "S03-K01",
+      "S03-SK01",
+      "S03-SK03",
+      "S03-PI02",
+      "S03-PI03"
+    ],
+    "S03-K02": [
+      "S03-K02",
+      "S03-SK02",
+      "S03-SK03",
+      "S03-PI01",
+      "S03-PI03"
+    ]
+  },
+  "shared_requirements": [
+    {
+      "category": "نگرش",
+      "requirement": "صرفه جویی درمصارف منابع وانرژی",
+      "proposed_units": [
+        "S01-K01",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "نگرش",
+      "requirement": "کارگروهی",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "نگرش",
+      "requirement": "سیستمی وفرآیندنگر",
+      "proposed_units": [
+        "S01-K02",
+        "S02-K03"
+      ]
+    },
+    {
+      "category": "نگرش",
+      "requirement": "ارتباطات موثر",
+      "proposed_units": [
+        "S02-K03",
+        "S03-K01"
+      ]
+    },
+    {
+      "category": "نگرش",
+      "requirement": "فناورانه و راهکارمحور",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "ایمنی و بهداشت",
+      "requirement": "رعایت استانداردهای ایمنی فردی وبهداشت شغلی",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "ایمنی و بهداشت",
+      "requirement": "ارزیابی ریسک ایمنی و بهداشت شغلی",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "ایمنی و بهداشت",
+      "requirement": "واکنش صحیح وبه موقع درشرایط اضطراری وبحرانی",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K01"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "رعایت قوانین واستانداردها",
+      "proposed_units": [
+        "S02-K01",
+        "S03-K01"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "آموزش وفرهنگ سازی",
+      "proposed_units": [
+        "S01-K01",
+        "S02-K03"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "همکاری درراستای مدیریت مصارف منابع وانرژِی",
+      "proposed_units": [
+        "S01-K01",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "خلاقیت ونوآوری",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "به کارگیری فناوری های سبز",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "category": "توجهات زیست محیطی",
+      "requirement": "پاسخگویی درشرایط اضطراری",
+      "proposed_units": [
+        "S01-K03",
+        "S03-K01"
+      ]
+    }
+  ],
+  "coverage": {
+    "knowledge": 8,
+    "skills": 9,
+    "performance": 9,
+    "common": 14
+  },
+  "validation": "Independent coverage check passed; real Harness validator not run."
+}

@@ -1,25 +1,33 @@
 {
   "schema_version": 1,
   "booklet_code": "D1T2",
-  "title_status": "unverified_from_official_forms",
+  "title_status": "verified_from_both_forms",
   "pack": "competency-training",
-  "stage": "awaiting_inputs",
+  "stage": "planning_proposal",
   "inputs": [
     {
-      "filename": "D1T2.eshtad.docx",
-      "role": "draft"
-    },
-    {
-      "filename": "D1T2_فرم_استاندارد_ارزشیابی.docx",
-      "role": "assessment"
-    },
-    {
+      "role": "competency",
       "filename": "شایستگی D1T2-2.docx",
-      "role": "competency"
+      "sha256": "c866c4dc255aceb13830f6d4944984054b04a571f7fae534172b441191d10ed8",
+      "blob": "07ce38d8eb2619d1a4cd2dc91e662eee8ee0273a"
+    },
+    {
+      "role": "assessment",
+      "filename": "D1T2_فرم_استاندارد_ارزشیابی.docx",
+      "sha256": "a9dc82cd1a095dee38c31d72c3c2d964b2e2749d8f31586b806b490ab14813c1",
+      "blob": "3a53b2890678747d9a2a0a0864a571cda73f87e4"
+    },
+    {
+      "role": "draft",
+      "filename": "D1T2.eshtad.docx",
+      "sha256": "9ac1a2e968b569616b38bcf37860529743b322483672fa4f820f145b0010e4a8",
+      "blob": "f338a80f8efdc8e2b0c8925352254ef7e2e61d9e"
     }
   ],
   "knowledge_base": "../../knowledge-base",
   "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T2",
-  "acceptance": "not_run",
-  "note": "Archive manifest only; not the actual Harness project schema."
+  "acceptance": "intake_passed_only",
+  "note": "Archive manifest only; not the actual Harness project schema.",
+  "title": "نظارت بر الزامات محیط زیستی آلودگی خاک",
+  "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22"
 }

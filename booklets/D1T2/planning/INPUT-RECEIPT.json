@@ -1,0 +1,32 @@
+{
+  "repo": "mjmadani07-dotcom/DocNova-Content",
+  "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22",
+  "verified_method": "Native GitHub fetch_file base64; local decoding in tool isolate; DOCX document.xml decompressed and CRC-32 validated; independent SHA-256 matched prior local intake receipt for all three.",
+  "sources": [
+    {
+      "role": "CS",
+      "filename": "شایستگی D1T2-2.docx",
+      "sha256": "c866c4dc255aceb13830f6d4944984054b04a571f7fae534172b441191d10ed8",
+      "blob": "07ce38d8eb2619d1a4cd2dc91e662eee8ee0273a"
+    },
+    {
+      "role": "AS",
+      "filename": "D1T2_فرم_استاندارد_ارزشیابی.docx",
+      "sha256": "a9dc82cd1a095dee38c31d72c3c2d964b2e2749d8f31586b806b490ab14813c1",
+      "blob": "3a53b2890678747d9a2a0a0864a571cda73f87e4"
+    },
+    {
+      "role": "DR",
+      "filename": "D1T2.eshtad.docx",
+      "sha256": "9ac1a2e968b569616b38bcf37860529743b322483672fa4f820f145b0010e4a8",
+      "blob": "f338a80f8efdc8e2b0c8925352254ef7e2e61d9e"
+    }
+  ],
+  "form_scope": "Text and table XML including visible checkmarks; no full Word visual layout validation.",
+  "kb": {
+    "count": 110,
+    "doc": 70,
+    "docx": 40,
+    "bytes": 79661736
+  }
+}
