@@ -1,3 +1,5 @@
 # D1T2 progress
 
 2026-12-15 — Intake from GitHub: all three uploaded originals retrieved, parsed and SHA-256 matched the local intake. 110 shared Word documents inventoried (70 DOC, 40 DOCX). Exact form analysis completed and 8 knowledge units proposed; 26 knowledge/skill/performance requirements and 14 common requirements mapped, independent coverage check only. Draft structural audit and preliminary public-source leads recorded. Repository plan is not live Harness state. No official numeric limits, KB content relevance/rights, live local plan validation, actual unit preparation/review, global QA, Word render, or human acceptance verified. Next: source content screening and authorized disposition; import validated plan using supported Harness path; execute actual 2.3 gates. Do not bypass earlier blocked local tool calls. No D1T3 work.
+
+- Additional source access smoke test: four actual legacy DOC files in shared KB retrieved and main-story text parsed. Recorded KB-READ-SMOKE-TEST.json; not a complete source or relevance review.

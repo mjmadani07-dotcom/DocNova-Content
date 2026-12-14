@@ -1,0 +1,34 @@
+{
+  "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22",
+  "format": "legacy Word DOC",
+  "method": "Native GitHub fetch_file documented binary representation; parse CFB WordDocument/table streams and main-story CLX text pieces; no host execution",
+  "status": "sample_read_success_not_full_fidelity",
+  "samples": [
+    {
+      "name": "SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "bytes": 196096,
+      "main_story_characters": 2668
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-004-REV00.doc",
+      "bytes": 436224,
+      "main_story_characters": 18631
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-006-REV00.doc",
+      "bytes": 399872,
+      "main_story_characters": 17210
+    },
+    {
+      "name": "SPGC-GEN-WI-HSE-ENV-007-REV00.doc",
+      "bytes": 355328,
+      "main_story_characters": 8021
+    }
+  ],
+  "limitations": [
+    "No complete legacy layout, header/footer, field, image or table fidelity validation",
+    "No technical applicability or current edition validation",
+    "No full screening of 110 files",
+    "Do not use filenames or negative keyword checks as definitive exclusion"
+  ]
+}
