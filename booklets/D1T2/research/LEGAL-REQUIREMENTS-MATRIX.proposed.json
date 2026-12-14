@@ -1,0 +1,163 @@
+{
+  "status": "research working matrix; not an approved legal register",
+  "checked_on": "2026-12-15",
+  "rows": [
+    {
+      "id": "L01",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۱",
+      "actor": "سازمان حفاظت محیط زیست",
+      "obligation": "پایش خاک آلوده و تعیین وضعیت با توجه به کاربری و معیار قابل اعمال",
+      "evidence": "نسخه معتبر حدود، کاربری، گزارش مرجع",
+      "units": [
+        "S02-K01",
+        "S03-K01"
+      ],
+      "limitation": "وظیفه قانونی سازمان، نه اختیار مستقل کارشناس",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L02",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۳",
+      "actor": "بهره‌برداران مشمول در مناطق آزاد، ویژه اقتصادی، شهرک و ناحیه صنعتی",
+      "obligation": "رعایت قانون در این مناطق",
+      "evidence": "شناسایی محل و وضعیت شمول",
+      "units": [
+        "S02-K01"
+      ],
+      "limitation": "منطقه ویژه اقتصادی معافیت کلی ایجاد نمی‌کند",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L03",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۴",
+      "actor": "آلوده‌کننده",
+      "obligation": "اعلام فوری آلودگی و رفع آن با هماهنگی مرجع",
+      "evidence": "ثبت زمان و مسیر گزارش، مکاتبه و مستندات رفع",
+      "units": [
+        "S02-K01",
+        "S03-K01"
+      ],
+      "limitation": "انتظار برای گزارش نهایی آزمایشگاهی جایگزین گزارش فوری نیست",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L04",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۵",
+      "actor": "سازمان و آلوده‌کننده مشمول اخطار",
+      "obligation": "شناسایی، اخطار، رفع منشأ و بازسازی طبق مهلت تعیین‌شده",
+      "evidence": "اخطار، برنامه اقدام، شواهد پیگیری",
+      "units": [
+        "S03-K01"
+      ],
+      "limitation": "تصمیم توقف و صلاحیت قضایی طبق قانون؛ نه تصمیم مستقل کارشناس",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L05",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۸ و تبصره ۲",
+      "actor": "واحدهای بزرگ مشمول؛ سازمان برای تعیین ضوابط",
+      "obligation": "پایش و خوداظهاری؛ تناوب و شیوه مطابق ضوابط شمول",
+      "evidence": "تعیین شمول، برنامه پایش، رسید ارسال، نتایج",
+      "units": [
+        "S02-K01",
+        "S03-K02"
+      ],
+      "limitation": "تناوب مشخص برای همه واحدها از خود ماده قابل استنباط نیست",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L06",
+      "source": "IR-SOIL-LAW",
+      "locator": "ماده ۱۹",
+      "actor": "اشخاص مشمول",
+      "obligation": "ممنوعیت تخلیه و دفن آلاینده در محل غیرمجاز",
+      "evidence": "مستندات مقصد مجاز و سوابق مدیریت پسماند",
+      "units": [
+        "S01-K03",
+        "S02-K01"
+      ],
+      "limitation": "جزئیات حمل و دفع تابع مقررات اختصاصی و مجوزها",
+      "verification": "facsimile_cross_checked"
+    },
+    {
+      "id": "L07",
+      "source": "IR-SOIL-BYLAW",
+      "locator": "ماده ۷ و تبصره ۱",
+      "actor": "آلوده‌کننده",
+      "obligation": "توقف ورود آلودگی، ارائه طرح بازسازی ظرف ۳۰ روز و اجرای تأییدشده؛ پایش تا معیار مجاز",
+      "evidence": "گزارش اولیه، طرح، تأیید، گزارش‌های پایش",
+      "units": [
+        "S02-K01",
+        "S03-K01",
+        "S03-K02"
+      ],
+      "limitation": "۳۰ روز برای ارائه طرح است، نه مهلت گزارش فوری یا الزام اتمام بازسازی",
+      "verification": "secondary_text_only"
+    },
+    {
+      "id": "L08",
+      "source": "IR-SOIL-BYLAW",
+      "locator": "ماده ۳۱",
+      "actor": "سازمان حفاظت محیط زیست",
+      "obligation": "بازنگری حدود ظرف دو سال از ابلاغ",
+      "evidence": "اصل آخرین ابلاغیه و جدول رسمی",
+      "units": [
+        "S02-K02",
+        "S02-K03",
+        "S03-K01"
+      ],
+      "limitation": "انقضای مهلت تکلیف، صدور یا نسخ جدول قبلی را ثابت نمی‌کند",
+      "verification": "secondary_text_only"
+    },
+    {
+      "id": "L09",
+      "source": "IR-LAB-2025",
+      "locator": "ماده ۲ بند ۴ و تبصره؛ مواد ۳ و ۴",
+      "actor": "سازمان و واحدهای مشمول",
+      "obligation": "اعمال معیار خاک و نظارت/خوداظهاری با سازوکار آزمایشگاه‌های معتمد و همکار",
+      "evidence": "صلاحیت جاری آزمایشگاه و پارامتر، گزارش، معیار رسمی",
+      "units": [
+        "S02-K02",
+        "S03-K02"
+      ],
+      "limitation": "تعرفه، صلاحیت و حد آلایندگی سه موضوع متمایزند",
+      "verification": "secondary_text_only"
+    },
+    {
+      "id": "L10",
+      "source": "IR-POLLUTION-LEVY-2022",
+      "locator": "ماده ۴ تبصره ۸",
+      "actor": "سازمان در تعیین شاخص آلایندگی",
+      "obligation": "شاخص شدت خاک مبتنی بر پارامتر با بیشترین فاصله از حد مجاز در چارچوب همین مصوبه",
+      "evidence": "داده معتبر، حد قابل اعمال، گزارش مرجع",
+      "units": [
+        "S03-K01"
+      ],
+      "limitation": "شاخص آموزشی نسبت غلظت به حد با سازوکار عوارض یکسان نیست؛ نرخ رسمی محاسبه نشود",
+      "verification": "secondary_text_only"
+    },
+    {
+      "id": "L11",
+      "source": "IR-DEGRADATION-2025",
+      "locator": "ماده ۲ ردیف ۵ و سرنخ ماده ۸",
+      "actor": "مرجع ذی‌صلاح قانونی",
+      "obligation": "تمایز تخریب و آلودگی و مرجع رسیدگی",
+      "evidence": "اصل متن ابلاغی و مدارک ارزیابی",
+      "units": [
+        "S01-K02",
+        "S02-K03"
+      ],
+      "limitation": "فقط سرنخ جست‌وجو؛ تا بازبینی متن اصلی در استناد نهایی استفاده نشود",
+      "verification": "lead_only"
+    }
+  ],
+  "source_verification_notes": [
+    "Scanned parliament transmission letter reproduced by ACCO visually checked, printed pages 6–8; official gazette repository not directly retrieved.",
+    "Latest official soil-limit table not found; no numerical Iranian limits approved."
+  ]
+}

@@ -44,7 +44,9 @@
       "use": "ثبت تغییر روش، محافظت نمونه، زنجیره تحویل، کنترل آلودگی و ملاحظات VOC؛ SOP منطقه‌ای با تاریخ بازبینی مقرر 2024-06-10؛ آخرین نسخه برای عملیات احراز نشده",
       "units": [
         "S03-K02"
-      ]
+      ],
+      "publisher_index": "https://www.epa.gov/quality/soil-sampling",
+      "index_rechecked": "2026-12-15: EPA index lists LSASDPROC-300-R5 dated 2023-04-22; local applicability and analytical method-specific details remain conditional."
     },
     {
       "id": "ISO-18400-104",
@@ -104,16 +106,18 @@
       "issuer": "مجلس شورای اسلامی",
       "edition": "مصوب ۱۳۹۸/۰۳/۰۴",
       "url": "https://www.irancodify.com/b/قانون_حفاظت_از_خاک_مصوب_1398-03-04",
-      "locator": "مواد ۱، ۱۱، ۱۳، ۱۴ و ۱۵؛ شماره روزنامه رسمی ۲۱۶۲۷",
-      "status": "secondary_fulltext_selected_articles_reviewed_primary_pending",
+      "locator": "مواد ۱۱، ۱۳–۱۵، ۱۸، ۱۹؛ صفحات چاپی ۶–۸ نامه مجلس (صفحات PDF ۸–۱۰؛ بازبینی تصویری انجام شد)",
+      "status": "cross_checked_reproduced_parliament_facsimile_and_secondary_text; current_official_register_pending",
       "use": "تعریف قانونی، پایش بر اساس کاربری، مسئولیت واحد، گزارش آلودگی و رفع منشأ. نسخه رسمی و تغییرات نهایی احراز شود",
       "units": [
         "S01-K02",
         "S02-K01",
         "S02-K02",
         "S02-K03",
-        "S03-K01"
-      ]
+        "S03-K01",
+        "S03-K02"
+      ],
+      "facsimile_url": "https://acco.ir/wp-content/uploads/2019/06/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%AE%D8%A7%DA%A9.pdf"
     },
     {
       "id": "IR-SOIL-BYLAW",
@@ -164,8 +168,55 @@
         "S02-K03",
         "S03-K01"
       ]
+    },
+    {
+      "id": "EPA-SSG-2002",
+      "title": "Supplemental Guidance for Developing Soil Screening Levels for Superfund Sites",
+      "issuer": "US EPA",
+      "edition": "2002; OSWER 9355.4-24",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=91003IJK.txt",
+      "locator": "Section 2.2 / Exhibit 2-2; Steps 1–3",
+      "status": "publisher_text_reviewed_scoped",
+      "use": "جمع‌آوری اطلاعات و مدل مفهومی، توجه به سناریوی صنعتی و نیازهای داده؛ معیار غربالگری آمریکا حد قانونی ایران نیست.",
+      "units": [
+        "S01-K01",
+        "S01-K02",
+        "S01-K03",
+        "S03-K02"
+      ]
+    },
+    {
+      "id": "IR-DEGRADATION-2025",
+      "title": "شیوه‌نامه تعیین مصادیق تخریب خاک",
+      "issuer": "هیئت وزیران",
+      "edition": "مصوب ۱۴۰۴/۰۷/۲۷",
+      "url": "https://hoghogh.ai/circulars/c-5c6f6b25",
+      "locator": "جدول ماده ۲ ردیف ۵؛ ماده ۸، تفکیک مرجع تشخیص آلودگی",
+      "status": "secondary_search_extract_only; full_text_open_failed; primary_pending",
+      "use": "سرنخ برای تمایز تخریب و آلودگی؛ منبع تأییدشده نهایی نیست. شماره ابلاغ و اصل متن بررسی شود.",
+      "units": [
+        "S01-K02",
+        "S02-K01",
+        "S02-K03"
+      ]
+    },
+    {
+      "id": "IR-POLLUTION-LEVY-2022",
+      "title": "معیارهای تعیین سطح آلایندگی واحدهای تولیدی، صنعتی، معدنی و خدماتی آلاینده",
+      "issuer": "هیئت وزیران",
+      "edition": "۱۴۰۱/۱۲/۲۱، با اصلاحات درج‌شده ۱۴۰۳/۰۳/۲۰ و ۱۴۰۳/۰۸/۲۰",
+      "url": "https://hoghogh.ai/circulars/c-74feff89",
+      "locator": "مواد ۱، ۲، ۳، ۴ (تبصره ۸)",
+      "status": "secondary_consolidated_text_reviewed; official_revision_pending",
+      "use": "تفکیک شاخص داخلی آموزشی از شاخص قانونی تعیین عوارض؛ مرجع تعیین آلایندگی سازمان است؛ جایگزین اصل حدود مجاز نیست.",
+      "units": [
+        "S02-K01",
+        "S02-K02",
+        "S02-K03",
+        "S03-K01"
+      ]
     }
   ],
   "status": "mixed_verification; not a live Harness source register",
-  "blocking_gap": "Official latest Iranian soil-limit tables and current applicability not established"
+  "blocking_gap": "Latest officially promulgated soil limits including actual numeric table and use categories not located; no conclusion that a revision has or has not been issued. Official consolidated legal status pending."
 }
