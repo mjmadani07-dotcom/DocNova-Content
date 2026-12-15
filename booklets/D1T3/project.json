@@ -38,5 +38,14 @@
   "title": "نظارت بر الزامات محیط زیستی آلودگی هوا",
   "source_commit": "6b6aa916db079289790da2f28e32cfdf3ba3f2a7",
   "acceptance": "plan_validated_9_prepared_first_unit_revise_wrong_draft_excluded",
-  "latest_checkpoint": "DocNova-D1T3-Harness-checkpoint-01.zip"
+  "latest_checkpoint": "DocNova-D1T3-Harness-checkpoint-01.zip",
+  "intake_status": "awaiting_correct_D1T3_author_draft_or_reconfirmed_source_set",
+  "previous_checkpoint_preserved": true,
+  "github_delivery": {
+    "required": true,
+    "destination": "booklets/D1T3/output/",
+    "format": "versioned DOCX",
+    "verification": "remote readback SHA-256",
+    "status": "pending"
+  }
 }

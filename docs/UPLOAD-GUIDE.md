@@ -38,3 +38,6 @@
 [بارگذاری سه ورودی اصلی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D1T4/inputs)
 
 فرم شایستگی، فرم ارزشیابی و پیش‌نویس اولیه را با نام اصلی بارگذاری کنید. عنوان پس از بررسی محتوا تعیین می‌شود.
+
+## D1T3 — دریافت پیش‌نویس صحیح
+[بارگذاری ورودی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D1T3/inputs)؛ دو فرم قبلی موجود هستند. پیش‌نویس قبلی با موضوع D1T4 تطابق داشت و برای D1T3 کنار گذاشته شده است. فایل صحیح با نام اصلی یا متمایز بارگذاری شود.
