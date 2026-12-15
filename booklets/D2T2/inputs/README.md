@@ -1,2 +1,3 @@
-# Original inputs
-Upload the original competency standard, assessment standard and author draft with original filenames. Preserve bytes; no duplicate or unrelated documents. No title inferred.
+# ورودی‌های D2T2
+
+اصل فرم‌های شایستگی و ارزشیابی و پیش‌نویس را مطابق [قرارداد](../../../docs/CONTENT-CONTRACT.md) حفظ کنید.

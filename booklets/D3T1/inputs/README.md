@@ -1,2 +1,3 @@
-# Original inputs
-Upload original competency standard, assessment standard and author draft; keep original filenames and bytes. Avoid duplicate or unrelated documents. Draft content must remain unopened until PD0 evidence is recorded.
+# ورودی‌های D3T1
+
+اصل فرم‌های شایستگی و ارزشیابی و پیش‌نویس را مطابق [قرارداد](../../../docs/CONTENT-CONTRACT.md) حفظ کنید.

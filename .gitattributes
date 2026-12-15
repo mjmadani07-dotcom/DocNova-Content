@@ -1,0 +1,6 @@
+*.doc -text
+*.docx -text
+knowledge-base/catalog.csv -text
+knowledge-base/review/KB-EVIDENCE-INDEX-v3.json -text
+booklets/baselines.json -text
+booklets/unit-map.json -text
