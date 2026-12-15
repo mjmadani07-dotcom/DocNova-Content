@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "harness_commit": "a8a9bf53e52e1aecf016f05a98e5101d359d5c5f",
+  "status": "FORMAT_REVIEW_COPIES",
+  "publication_authorized": false,
+  "layout": "PROVISIONAL_FONT_FALLBACK",
+  "fonts": [
+    "B Lotus",
+    "Times New Roman"
+  ],
+  "booklets": {
+    "D1T1": {
+      "path": "booklets/D1T1/output/D1T1-Word-Fields.docx",
+      "source_sha256": "79dbe63d7c445f04fb939a920f1a5ed169cc2394200adb39d74995874d7b3ec3",
+      "sha256": "fc44cad512812e1fbc625970c81bc2adee53608eda55e13502f296bca2585050",
+      "indexes": 4,
+      "entries": 62,
+      "counts": {
+        "فهرست جداول": 32,
+        "فهرست شکل‌ها": 8,
+        "فهرست مطالب": 19,
+        "فهرست پیوست‌ها": 3
+      }
+    },
+    "D1T2": {
+      "path": "booklets/D1T2/output/D1T2-Word-Fields.docx",
+      "source_sha256": "f4b2f479885c1e9560d6305cb34bbca11345c91ef33cd5a0bbed2a680a91eb08",
+      "sha256": "fb6ccacbf89588091c60344054d785a9dd26fabc93a80b7f06b1a81c98484324",
+      "indexes": 4,
+      "entries": 43,
+      "counts": {
+        "فهرست جداول": 21,
+        "فهرست شکل‌ها": 2,
+        "فهرست مطالب": 16,
+        "فهرست پیوست‌ها": 4
+      }
+    },
+    "D1T3": {
+      "path": "booklets/D1T3/output/D1T3-Word-Fields.docx",
+      "source_sha256": "bd5136d926b9194758a433f094ebd702dd57ad4dabc749ba0a896e4996268879",
+      "sha256": "5ce65f2e4b2337f9b14eb4457c1210c7df1b38acef0fc6d4d2b3df527dcd96b7",
+      "indexes": 4,
+      "entries": 58,
+      "counts": {
+        "فهرست جداول": 29,
+        "فهرست شکل‌ها": 8,
+        "فهرست مطالب": 17,
+        "فهرست پیوست‌ها": 4
+      }
+    },
+    "D1T4": {
+      "path": "booklets/D1T4/output/D1T4-Word-Fields.docx",
+      "source_sha256": "1e46c91ad6f5295da283e87bde5f3cd385f51950b23914b5ad7276a4c29c76ab",
+      "sha256": "954308858d71dab326b2f3ccf1ed3430f7ccdf131f8d2ac39dc43d819098cc25",
+      "indexes": 4,
+      "entries": 65,
+      "counts": {
+        "فهرست جداول": 42,
+        "فهرست شکل‌ها": 4,
+        "فهرست مطالب": 15,
+        "فهرست پیوست‌ها": 4
+      }
+    },
+    "D1T5": {
+      "path": "booklets/D1T5/output/D1T5-Word-Fields.docx",
+      "source_sha256": "0fadf602e77e1ffb357cd5316c41fee17e3151743e782384efb6b42c0a4494e6",
+      "sha256": "86259f9c6df1c250c5092dad52cd937145f14b614439423b9e3b0e7e1bb8e2b9",
+      "indexes": 4,
+      "entries": 42,
+      "counts": {
+        "فهرست جداول": 14,
+        "فهرست شکل‌ها": 7,
+        "فهرست مطالب": 17,
+        "فهرست پیوست‌ها": 4
+      }
+    },
+    "D2T1": {
+      "path": "booklets/D2T1/output/D2T1-Word-Fields.docx",
+      "source_sha256": "45c28a0ebbe00e9877ce99d9b7cb16e5f60e75cb6040b7c47e4f72a96e5f91a6",
+      "sha256": "4c28239a19377429c540823fcbcaf3e05b2284c7ed8fb55034f79ec75f749c18",
+      "indexes": 4,
+      "entries": 51,
+      "counts": {
+        "فهرست جداول": 27,
+        "فهرست شکل‌ها": 3,
+        "فهرست مطالب": 17,
+        "فهرست پیوست‌ها": 4
+      }
+    },
+    "D2T2": {
+      "path": "booklets/D2T2/output/D2T2-Word-Fields.docx",
+      "source_sha256": "9f5f77d8fe1cb5e3aeb3893a2b3c9bdbdbd9d806e0ad53d8829c07e648bfb5ce",
+      "sha256": "4748c52f22c5d365af8277547e309ec24b1d94cb0f4f461bb297921230dea20d",
+      "indexes": 4,
+      "entries": 62,
+      "counts": {
+        "فهرست جداول": 26,
+        "فهرست شکل‌ها": 3,
+        "فهرست مطالب": 23,
+        "فهرست پیوست‌ها": 10
+      }
+    },
+    "D2T3": {
+      "path": "booklets/D2T3/output/D2T3-Word-Fields.docx",
+      "source_sha256": "e5c0548205c16d2add8777cdfe09b072bce6c19ce14c59362653fbbc4451df3b",
+      "sha256": "9ebd9fd2d1d5164286e5abce2b6f3f66330eb29e7aba02ad554f76b569b8ee0e",
+      "indexes": 4,
+      "entries": 73,
+      "counts": {
+        "فهرست جداول": 43,
+        "فهرست شکل‌ها": 8,
+        "فهرست مطالب": 17,
+        "فهرست پیوست‌ها": 5
+      }
+    },
+    "D2T4": {
+      "path": "booklets/D2T4/output/D2T4-Word-Fields.docx",
+      "source_sha256": "b7c98e4abe0d89e165c99a0062cf230bcb4d3486cef07c34fdcab8c2dbbd6057",
+      "sha256": "116875544bb5b51fd2ceba7b86066bb9d0ce76d1a21a82d8190edab8ea68d2e8",
+      "indexes": 4,
+      "entries": 52,
+      "counts": {
+        "فهرست جداول": 29,
+        "فهرست شکل‌ها": 2,
+        "فهرست مطالب": 15,
+        "فهرست پیوست‌ها": 6
+      }
+    },
+    "D3T1": {
+      "path": "booklets/D3T1/output/D3T1-Word-Fields.docx",
+      "source_sha256": "6a63643ff078eae01c3131fb2166f7da82b579fcf36fda7c36e1b273676a2718",
+      "sha256": "5332f9262f2d441ef3f0019b2371f7a3d95b5aa4f9e69091fa2ebc8178f3c3a2",
+      "indexes": 4,
+      "entries": 66,
+      "counts": {
+        "فهرست جداول": 34,
+        "فهرست شکل‌ها": 3,
+        "فهرست مطالب": 20,
+        "فهرست پیوست‌ها": 9
+      }
+    },
+    "D3T3": {
+      "path": "booklets/D3T3/output/D3T3-Word-Fields.docx",
+      "source_sha256": "ad361a8e469e775258f25d6e56697d5a1e4cc8358e50a71ef1d6799965bc539d",
+      "sha256": "b0437d8a43df516ffc3666abeea87d3a01977c905a1281d9d2a90bd4dcd9b12e",
+      "indexes": 4,
+      "entries": 66,
+      "counts": {
+        "فهرست جداول": 30,
+        "فهرست شکل‌ها": 15,
+        "فهرست مطالب": 17,
+        "فهرست پیوست‌ها": 4
+      }
+    }
+  }
+}
