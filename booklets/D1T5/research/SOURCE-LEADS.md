@@ -1,0 +1,8 @@
+# Initial public source screening — not a complete source register
+
+- IFC General EHS Guidelines (2007), section 1.6 Waste Management, https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines — relevant to waste segregation, storage, transport and monitoring; generic GIIP, not Iranian binding law.
+- IFC Natural Gas Processing EHS Guidelines (2007) p.6–7 — https://www.ifc.org/content/dam/ifc/doc/2000/2007-natural-gas-processing-ehs-guidelines-en.pdf — sector context; distinguish gas processing from GTL-specific processes, verify site-specific applicability before citing.
+- IFC LNG EHS Guidelines (2017), §1.1.4 — LNG-specific analogues for oils, spent media, filters, sludge; not evidence of all Iranian refinery waste streams.
+- Basel Convention ESM Framework — https://www.basel.int/Implementation/CountryLedInitiative/EnvironmentallySoundManagement/ESMFramework/tabid/3616/Default.aspx — guidance for waste generators, carriers and operators; verify international/domestic legal applicability separately.
+- Iranian Waste Management Law (1383/02/20), Official Gazette no. 17270, date 1383/03/27, notification 13530: secondary copies found; articles 2, 7 and 15 useful leads. Article 16 amendment reported in 1403. Official current consolidated version not authenticated. Implementing regulation (1384/05/05) also identified via secondary reproductions. Avoid unverified penalties/thresholds.
+- Official sources for iranemp operational workflow, current applicable technical waste lists/criteria and authorized common KB documents still required. Do not represent invented UI, site-specific procedure or legal limit as verified. No complete research plan or authorized source binding yet.

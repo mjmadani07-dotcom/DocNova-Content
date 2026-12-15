@@ -1,0 +1,23 @@
+{
+  "pack": "competency-training",
+  "version": "2.3",
+  "source_commit": "3e1d9934610837a29496859874ddd697b0a4cd3b",
+  "validation": "native docforge.competency.validate_allocation",
+  "units": 9,
+  "requirements": 41,
+  "negative_control": "PASS: rejected — Unallocated requirements: C03-05",
+  "plan_sha256": "746d582f0186265b4b56be2ac782b643a453d6ed6b966c7c6f38be01432018cd",
+  "allocation_sha256": "b3a03e02ec2d00c658becc36131b0f7112fc58213bf8c08240f9669438d13496",
+  "assessment": {
+    "performance_type": "process",
+    "instruments_selected": [
+      "سوال شفاهی",
+      "آزمون کتبی عملکردی",
+      "فهرست کنترل (چک لیست)",
+      "مشاهده",
+      "کارپوشه"
+    ],
+    "project_selected": false
+  },
+  "limitations": "Native plan/allocation validation only; original DOCX bytes and source media not materialized to this isolated workspace. No source binding, init, review or rendering claimed."
+}

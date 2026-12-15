@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "booklet_code": "D1T5",
-  "title": null,
-  "title_status": "pending_source_verification",
+  "title": "نظارت بر الزامات محیط زیستی فرآیند مدیریت پسماند",
+  "title_status": "verified_from_forms_and_draft",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
-  "inputs": [],
+  "stage": "plan_validated_visual_intake_reviewed_runtime_source_binding_pending",
+  "inputs": [
+    {
+      "file": "شایستگی D1T5-2.docx",
+      "role": "competency",
+      "blob": "1f5492762714de6f37a2933d2cd7470cf5812816",
+      "bytes": 141822,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D1T5_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "blob": "55ee3e1f6d53fea9491c87fd0903d4cdfc695c9c",
+      "bytes": 135786,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D1T5.hemati.docx",
+      "role": "draft",
+      "blob": "dd56642f135991584e2b62bc85339ba52ea22abd",
+      "bytes": 886139,
+      "main_xml_crc_verified": true
+    }
+  ],
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -21,8 +43,20 @@
     "destination": "booklets/D1T5/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "pending_production"
+    "status": "pending_no_word_generated"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source image before render; inspect actual rendered pages",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T5 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T5 on 2026-12-15.",
+  "source_commit": "3e1d9934610837a29496859874ddd697b0a4cd3b",
+  "verified_counts": {
+    "steps": 3,
+    "knowledge": 9,
+    "skills": 9,
+    "performance": 9,
+    "common_requirements": 14,
+    "requirements": 41,
+    "draft_words": 29561,
+    "draft_tables": 22,
+    "draft_media": 8
+  }
 }
