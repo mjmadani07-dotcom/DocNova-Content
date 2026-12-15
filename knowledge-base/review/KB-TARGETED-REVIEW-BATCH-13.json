@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-15",
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "method": "Authorized exact-blob base64 retrieval, matching byte count, existing v2 extractor; normalized nonempty lines >3 chars.",
+  "items": [
+    {
+      "id": "KB-001",
+      "blob": "4f781f3375a59f07addc0eb37e79dcf7625b22fb",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-001-REV00.doc",
+      "topic": "آموزش محیط‌زیست",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52، 56، 71، 78–80",
+      "finding": "چرخه نیازسنجی تا سنجش اثربخشی آموزش و نظارت بر آموزش پیمانکار؛ نقش‌های آموزش و HSE تفکیک شوند.",
+      "candidate_booklets": [
+        "D3T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-002",
+      "blob": "18bfd4dda21c8caf92ea9823c520074274bffdf5",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-002-REV00.doc",
+      "topic": "مدیریت لامپ حاوی جیوه",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 53، 62–65",
+      "finding": "زنجیره تفکیک، نگهداری، حمل و مدیریت مجاز با نظارت بر پیمانکار؛ فناوری امحای خاص سند نسخه عمومی نیست.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-003",
+      "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-001-REV00.doc",
+      "topic": "پایش هوای محیط پذیرنده",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 55–65",
+      "finding": "پایش محیط پذیرنده در پیرامون تأسیسات برای کنترل و بهبود عملکرد؛ تمایز با اندازه‌گیری خروجی دودکش. طراحی ایستگاه نیازمند مطالعه بیشتر است.",
+      "candidate_booklets": [
+        "D1T3",
+        "D2T2"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-005",
+      "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "topic": "ارتباط با ذی‌نفعان محیط‌زیستی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "finding": "مسئولیت پاسخگویی واحدهای دارای اثر محیط‌زیستی و ثبت و بررسی شکایت و پیشنهاد؛ مسیر سازمانی محلی تعمیم داده نشود.",
+      "candidate_booklets": [
+        "D2T1",
+        "D3T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-006",
+      "blob": "aefcebf02db6fbcf56e9b8436d2202b83cab2ece",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-005-REV01.doc",
+      "topic": "شناسایی الزامات قانونی و سایر الزامات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–50",
+      "finding": "پوشش فعالیت، محصول و خدمت در شناسایی الزامات و مشارکت واحدهای مرتبط با جنبه‌ها؛ جدول حدود تاریخی به‌عنوان قانون جاری استفاده نشود.",
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D1T4",
+        "D1T5",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-008",
+      "blob": "5177a3c3a19281b057cb00e27a70022ce58a590f",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-007-REV00.doc",
+      "topic": "کنترل پیامد زیست‌محیطی عملیات دارای جریان دی‌سولفیدی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 68، 76، 82، 100–101",
+      "finding": "در تصمیم عملیاتی، شرایط هواشناسی و مشورت تخصصی HSE لحاظ شود؛ جریان‌های فرایندی متفاوت مسیر مدیریت جدا دارند. مجوز سوزاندن و حدود محلی تعمیم داده نشوند.",
+      "candidate_booklets": [
+        "D1T3",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-009",
+      "blob": "0a3cc0defa486ccebb5650516e5bd0614e9d6d5e",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-008-REV00.doc",
+      "topic": "شناسایی و ارزیابی جنبه‌ها",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45، 49–52",
+      "finding": "ارزیابی جنبه با مشارکت نماینده واحد، شرایط عادی و غیرعادی و اضطراری، نتایج اندازه‌گیری و بازخورد ذی‌نفعان.",
+      "candidate_booklets": [
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-010",
+      "blob": "d01a4d714123430effbbf5b2dc39a52b99bf198d",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-009-REV00.doc",
+      "topic": "آموزش آگاهی محیط‌زیستی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52",
+      "finding": "آگاهی کارکنان از پیامد عملکرد محیط‌زیستی زمینه رفتار مسئولانه است؛ جزئیات برنامه و اثر واقعی نیازمند بررسی بیشتر.",
+      "candidate_booklets": [
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-013",
+      "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-012-REV00.doc",
+      "topic": "پاسخ به نشت مواد شیمیایی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 33، 43، 58، 66–68",
+      "finding": "آمادگی تجهیزات، محدودسازی محدوده و هماهنگی پاسخ و نظارت؛ روش پاسخ متناسب با ماده و طرح مصوب سایت باشد.",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-015",
+      "blob": "5b7fa774e64272543e31bcc683833a120b038b7c",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-014-REV00.doc",
+      "topic": "آمادگی و واکنش اضطراری",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50، 56، 148–153",
+      "finding": "تعریف نقش، ارتباط با نهادهای بیرونی و تمرین آمادگی؛ انتقال به سناریوهای آموزشی با حذف سلسله‌مراتب اختصاصی.",
+      "candidate_booklets": [
+        "D2T3",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-018",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "topic": "مدیریت روغن و فیلتر مستعمل",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 28، 35–42",
+      "finding": "ثبت جریان پسماند توسط تعمیرات، کنترل موجودی انبار موقت و نظارت محیط‌زیست بر نگهداری و تحویل.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-020",
+      "blob": "c1c07198ca43fa53d4c0d23150ba5ece49372e82",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-003-REV04.docx",
+      "topic": "مدیریت پسماند عادی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 33–37، 48، 54–58",
+      "finding": "تفکیک نقش تولید، جمع‌آوری و حمل در زنجیره انتقال و دفع پسماند عادی؛ شواهد کاربردی تفصیلی نیازمند مطالعه بیشتر.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-021",
+      "blob": "6edc238ae4285a7c89dcc3a3f81a4d97ac3a3877",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-004-REV00.doc",
+      "topic": "مدیریت پسماند تعمیرات اساسی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 27–34",
+      "finding": "پیش‌بینی حجم و نوع پسماند پیش از توقف تعمیراتی، هماهنگی بهره‌برداری و نظارت بر انتقال به انبار موقت.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-023",
+      "blob": "a8e42ec8c24eb66c96b0dd3a40ff74d85bf012bb",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-006-REV00.doc",
+      "topic": "تعیین تکلیف اقلام مازاد و ضایعات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 43، 52، 56، 110، 125",
+      "finding": "تفکیک وظیفه تدارکات، صاحب کالا و HSE در شناسایی، نگهداری و بی‌خطرسازی ضایعات؛ رویه فروش یا فرم داخلی تعمیم داده نشود.",
+      "candidate_booklets": [
+        "D1T5",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    }
+  ],
+  "additional_source": {
+    "id": "KB-011",
+    "status": "TOC scope inspected; targeted operational clause review pending",
+    "locator": "40–48",
+    "topic": "waste management plan"
+  },
+  "not_a_gate_pass": true
+}
