@@ -1,0 +1,26 @@
+{
+  "status": "review_preview_v2_table_reconciliation_completed_revision_required",
+  "word": {
+    "filename": "D2T3-V2.docx",
+    "bytes": 1003976,
+    "sha256": "b48a2a7a189a7afe698c292491972ca5b6df44dee7813db79c67139fb1e57bb7",
+    "pages": 81,
+    "tables": 43,
+    "figures": 8,
+    "exercises": 27,
+    "appendices": 5
+  },
+  "table_reconciliation": {
+    "source_tables": 67,
+    "source_rows_including_headers": 518,
+    "augmented": 48,
+    "integrated": 17,
+    "administrative_disposition": 2,
+    "evidence": "TABLE-RECONCILIATION-EVIDENCE-V1.json",
+    "report": "TABLE-RECONCILIATION-V2.md"
+  },
+  "visual_review": "Rendered 81 pages; page overviews inspected; unchanged body of pages 7–73 compared with first V2 render; appendix begins p74. Full-scale final independent signoff pending.",
+  "native_harness": "Not rerun; prior V1 80 findings and revise states not closed by this operation.",
+  "github_binary_delivery": "pending; Word delivered in chat, no remote binary verification",
+  "publication_authorized": false
+}
