@@ -4,7 +4,7 @@
   "title": "اجرای برنامه پایش و صحت‌سنجی داده‌های محیط‌زیستی",
   "title_status": "verified_against_two_exact_original_standards",
   "pack": "competency-training",
-  "stage": "pre_draft_research_recorded_and_draft_structurally_audited_plan_validated",
+  "stage": "complete_word_review_preview_delivered",
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -36,7 +36,8 @@
       "bytes": 156142,
       "content_opened": true,
       "main_xml_crc_verified": true,
-      "local_binary_bound": false
+      "local_binary_bound": true,
+      "sha256": "d651718a03c3855b268eea66d18a944c017681b2e23dd0d73ec0a5e04c23b4e7"
     }
   ],
   "target_collection_average_pages": 80,
@@ -62,9 +63,10 @@
   "github_delivery": {
     "required": true,
     "destination": "booklets/D2T2/output/",
-    "status": "pending_no_word_generated"
+    "status": "pending_binary_transfer",
+    "receipt": "booklets/D2T2/qa/REVIEW-DOCX-RECEIPT-v3.json"
   },
-  "native_harness_status": "allocation_validation_pass_init_not_run",
+  "native_harness_status": "init_prepare_review_bindings_and_diagnostics_pass_formal_acceptance_pending",
   "note": "Content archive scaffold only; native project schema and title must be derived from actual standards.",
   "requirements": {
     "steps": 4,
@@ -84,9 +86,21 @@
     "media": 3
   },
   "blockers": [
-    "Original DOCX retrieved in connector base64 and document.xml CRC checked; exact binary not yet bound to local native filesystem.",
-    "Full semantic, rights and visual assessment pending.",
-    "Target fonts B Lotus and Times New Roman not found in isolated renderer environment; no final font-conformant render claimed.",
-    "No native init/prepare, authored units, candidate assembly or Word output in this run."
-  ]
+    "Current Iranian statutory and site-specific method requirements not fully verified.",
+    "No independent expert acceptance or native global QA.",
+    "Font fallback in preview; final pagination may differ.",
+    "Actual GitHub Word binary upload/readback not supported by available connector."
+  ],
+  "review_output": {
+    "filename": "D2T2-v3.docx",
+    "sha256": "2cbec1f45cdc13bbdeafa2e7849fe1ad4741ff3531532272c183b0cda141a05d",
+    "bytes": 162073,
+    "rendered_pages": 74,
+    "manuscript_words_whitespace": 23988,
+    "tables": 26,
+    "figures": 3,
+    "index_page_fields": 72,
+    "index_mismatches": 0,
+    "crc_ok": true
+  }
 }

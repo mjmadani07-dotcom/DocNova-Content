@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "booklet_code": "D2T2",
+  "version": "3.0",
+  "status": "complete_review_preview_not_release",
+  "pd0_evidence_commit": "1e7bf59835efe046957f8313f6a1327b6df67adc",
+  "word": {
+    "filename": "D2T2-v3.docx",
+    "sha256": "2cbec1f45cdc13bbdeafa2e7849fe1ad4741ff3531532272c183b0cda141a05d",
+    "bytes": 162073,
+    "rendered_pages": 74,
+    "manuscript_words_whitespace": 23988,
+    "tables": 26,
+    "figures": 3,
+    "index_page_fields": 72,
+    "index_mismatches": 0,
+    "crc_ok": true
+  },
+  "harness": {
+    "version": "2.3",
+    "init": "pass",
+    "prepare": 14,
+    "review_bindings": 14,
+    "native_structural_depth_issues": 0,
+    "accepted_units": 0,
+    "formal_global_qa": "not_run",
+    "expert_approval": false
+  },
+  "master": {
+    "version": "1.0.1",
+    "target_font_names_in_docx": [
+      "B Lotus",
+      "Times New Roman"
+    ],
+    "target_fonts_installed": false,
+    "visual_conformance": "BLOCKED_TARGET_FONT_RENDER",
+    "margins_cm": 2.5,
+    "body_line_spacing": 1.2,
+    "index_fields": "72 PAGEREF with verified cached values; native TOC placeholders replaced with explicit index rows; refresh fields after edit"
+  },
+  "visual_review": "Overview of all 74 pages in populated-index render, targeted final pages after RTL correction and all 72 links verified. No full-size final inspection claimed.",
+  "recovery": {
+    "filename": "D2T2-Recovery.zip",
+    "sha256": "083ce413530496622ed139ccb220753df22ca26855d37218c459b40232f875d2",
+    "bytes": 2797533,
+    "entries": 125
+  },
+  "limitations": [
+    "Current Iranian statutory and site-specific method requirements not fully verified.",
+    "No independent expert acceptance or native global QA.",
+    "Font fallback in preview; final pagination may differ.",
+    "Actual GitHub Word binary upload/readback not supported by available connector."
+  ]
+}
