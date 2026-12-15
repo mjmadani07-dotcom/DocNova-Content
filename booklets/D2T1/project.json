@@ -1,11 +1,39 @@
 {
   "schema_version": 1,
   "booklet_code": "D2T1",
-  "title": null,
-  "title_status": "unverified_pending_original_forms",
+  "title": "اجرای بازرسی‌ها و ممیزی‌های محیط‌زیستی دوره‌ای و موردی",
+  "title_status": "verified_from_both_forms_and_draft",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
-  "inputs": [],
+  "stage": "unit_01_review_revise_eight_prepared",
+  "inputs": [
+    {
+      "file": "شایستگی D2T1docx.docx",
+      "role": "competency",
+      "bytes": 140791,
+      "blob": "ca3b4b7093e3345dc17dbedb9c057a0d8565ac8c",
+      "sha256": "90b3028bb6fb9a74e9c34de79f64116dbccba85e1bedaeb6c9733edc6e314574",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D2T1_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "bytes": 135788,
+      "blob": "077d4a8b82dbbbe3c3404d855e8bc59c56ec9fa3",
+      "sha256": "e58b108da0d6f3c0c38762348dd08bcebfedd54d235900f8010234bcee79aec8",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D2T1.hemati.docx",
+      "role": "draft",
+      "bytes": 239355,
+      "blob": "69cb8b8eba7df38ec2061805a76325ec342a4d93",
+      "document_xml_crc_verified": true,
+      "nonempty_paragraphs": 1638,
+      "tables": 18,
+      "words_whitespace": 24717,
+      "content_review": "opening 110 nonempty paragraphs examined; full XML counted; not mounted in Linux"
+    }
+  ],
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -16,5 +44,8 @@
   "target_collection_average_pages": 80,
   "delivery_target": "approximately 80 rendered pages with substantive content and verified layout",
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T1 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T1 on 2026-12-15.",
+  "source_commit": "997427b14ae1d8c6fc5e1380a2b0e208ccab88ce",
+  "latest_checkpoint": "DocNova-D2T1-Harness-checkpoint-01.zip",
+  "acceptance": "native_plan_validated_9_38; first unit revise; remaining eight pending"
 }

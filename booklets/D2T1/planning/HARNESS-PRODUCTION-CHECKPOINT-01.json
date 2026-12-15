@@ -1,0 +1,82 @@
+{
+  "source_commit": "997427b14ae1d8c6fc5e1380a2b0e208ccab88ce",
+  "pack": "competency-training 2.3",
+  "runtime": "Isolated Linux, original Starter + original 2.2/2.3 updaters without overrides",
+  "inputs": [
+    {
+      "file": "شایستگی D2T1docx.docx",
+      "role": "competency",
+      "bytes": 140791,
+      "blob": "ca3b4b7093e3345dc17dbedb9c057a0d8565ac8c",
+      "sha256": "90b3028bb6fb9a74e9c34de79f64116dbccba85e1bedaeb6c9733edc6e314574",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D2T1_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "bytes": 135788,
+      "blob": "077d4a8b82dbbbe3c3404d855e8bc59c56ec9fa3",
+      "sha256": "e58b108da0d6f3c0c38762348dd08bcebfedd54d235900f8010234bcee79aec8",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D2T1.hemati.docx",
+      "role": "draft",
+      "bytes": 239355,
+      "blob": "69cb8b8eba7df38ec2061805a76325ec342a4d93",
+      "document_xml_crc_verified": true,
+      "nonempty_paragraphs": 1638,
+      "tables": 18,
+      "words_whitespace": 24717,
+      "content_review": "opening 110 nonempty paragraphs examined; full XML counted; not mounted in Linux"
+    }
+  ],
+  "plan": {
+    "validated": true,
+    "units": 9,
+    "requirements": 38,
+    "negative_control": "Unallocated requirements: C02-03",
+    "theory_word_target": 18900,
+    "target_pages": 80
+  },
+  "init": "success",
+  "prepared_units": 9,
+  "unit_states": {
+    "S01-K01": "revise",
+    "S01-K02": "pending",
+    "S01-K03": "pending",
+    "S02-K01": "pending",
+    "S02-K02": "pending",
+    "S02-K03": "pending",
+    "S03-K01": "pending",
+    "S03-K02": "pending",
+    "S03-K03": "pending"
+  },
+  "first_unit": {
+    "words": 2680,
+    "theory_words": 2226,
+    "draft_sha256": "3039a26bce20f88b5b05946d0746fa3ffc497e7c94cbddd8488867e32538fdff",
+    "native_structure_depth_issues": [],
+    "findings": {
+      "critical": 1,
+      "major": 11,
+      "minor": 1
+    }
+  },
+  "state_sha256": "dabe0bcc58ea404bf89abace5a448eefa4aca9c4674028a30bb225eead7269f3",
+  "checkpoint": {
+    "file": "DocNova-D2T1-Harness-checkpoint-01.zip",
+    "sha256": "b7640d451023ec56e17a5d0aff9d0b3a231abe25cf57ee54329b71918563807a",
+    "files": 62,
+    "bytes": 1003521,
+    "location": "Generated conversation artifact; not committed binary"
+  },
+  "source_limitations": [
+    "110 remote KB files listed, no content selected; permission and applicability unverified",
+    "Public source notes only; current Iranian legal criteria and site procedures not yet verified",
+    "Original draft retained in GitHub, not mounted; complete content comparison pending"
+  ],
+  "output": null,
+  "expert_approval": false,
+  "global_qa": false
+}
