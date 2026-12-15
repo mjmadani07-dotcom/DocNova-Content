@@ -1,0 +1,72 @@
+{
+  "archive": "DocNova-D1T2-Harness-checkpoint-2026-12-15.zip",
+  "archive_location": "generated conversation artifact; recover through Library by exact name if available; not in GitHub",
+  "archive_sha256": "81995319b567f396edb30da00dc7d82ce34bd450375c1a3e5f2cbc547ddf555c",
+  "files": 71,
+  "engine_pack_sha256": "befa3fa89e32477dce81227e951b188e9282cc26b2283de69f7d1beed82a9bdd",
+  "state_sha256": "ce099223095ba1646953d541072235acdc310b316fb2a036fd3d3dfb298309ce",
+  "state_binding_verified": true,
+  "commands_executed": [
+    "init",
+    "prepare (8 units)",
+    "prepare-review (4 attempts)",
+    "review (4 attempts)",
+    "status"
+  ],
+  "units": [
+    {
+      "id": "S01-K01",
+      "status": "needs_expert",
+      "attempts": 2,
+      "words": 1317,
+      "sha256": "cc81ff089f3b71d60720f0f97f3a46135685d5ab812bd59338616eec715f93f4"
+    },
+    {
+      "id": "S01-K02",
+      "status": "revise",
+      "attempts": 1,
+      "words": 1233,
+      "sha256": "c1f5276aee81158a29df4cd19572b76985393c3ca6d3d292f0d84bf90248c7fe"
+    },
+    {
+      "id": "S01-K03",
+      "status": "revise",
+      "attempts": 1,
+      "words": 1370,
+      "sha256": "8c358ec3a3a64d21a2442f5150754cb4d107c38d3b92c622f54829608a63b006"
+    },
+    {
+      "id": "S02-K01",
+      "status": "pending",
+      "prepared": true,
+      "attempts": 0
+    },
+    {
+      "id": "S02-K02",
+      "status": "pending",
+      "prepared": true,
+      "attempts": 0
+    },
+    {
+      "id": "S02-K03",
+      "status": "pending",
+      "prepared": true,
+      "attempts": 0
+    },
+    {
+      "id": "S03-K01",
+      "status": "pending",
+      "prepared": true,
+      "attempts": 0
+    },
+    {
+      "id": "S03-K02",
+      "status": "pending",
+      "prepared": true,
+      "attempts": 0
+    }
+  ],
+  "preview": "D1T2-chapter1-working-draft.md",
+  "preview_sha256": "56a28722e3ea15ca040b2234b6ffc2cb2a38d21bd53e37c8776d158a03dfbc6e",
+  "limitations": "Independent archived engine; actual local Windows untouched. Core form extracts, not original DOCX copies; KB not selected. No expert approval or official render."
+}
