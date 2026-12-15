@@ -1,0 +1,30 @@
+{
+  "source_commit": "8fdd5757bdffb0881affec070a45af1cac213e39",
+  "title": "محاسبه شاخص‌ها و تهیه گزارش‌های عملکرد محیط‌زیستی",
+  "inputs": [
+    {
+      "file": "D2T۴_فرم_استاندارد_شایستگی.docx",
+      "role": "competency",
+      "bytes": 137709,
+      "blob": "770201b0f4fbd7bad67ecba4e607f5875745aa4a",
+      "sha256": "32c829e6746a2a7bd80f18da4afeed4d82fc114e389a90293739159786879239"
+    },
+    {
+      "file": "D2T4_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "bytes": 135970,
+      "blob": "5da1cd0322f6e67d495baeba91c6e760ca56c4e6",
+      "sha256": "fc2438f3de0b9dd8d4630735b7979c209216294591f4890d43f68e90b03abd7f"
+    },
+    {
+      "file": "D2T4.tahernezhad.docx",
+      "role": "draft",
+      "bytes": 720820,
+      "blob": "5260cae57b1dff7a8e679436940733500c34d5cb",
+      "document_xml_crc_verified": true,
+      "nonempty_paragraphs": 5352,
+      "tables": 61,
+      "words": 45585
+    }
+  ]
+}
