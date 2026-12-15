@@ -4,7 +4,7 @@
   "title": "اجرای برنامه پایش و صحت‌سنجی داده‌های محیط‌زیستی",
   "title_status": "verified_against_two_exact_original_standards",
   "pack": "competency-training",
-  "stage": "complete_word_review_preview_delivered",
+  "stage": "context_remediation_v4_review_preview_not_accepted",
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -63,7 +63,7 @@
   "github_delivery": {
     "required": true,
     "destination": "booklets/D2T2/output/",
-    "status": "pending_binary_transfer",
+    "status": "pending_binary_transfer_v3_and_v4",
     "receipt": "booklets/D2T2/qa/REVIEW-DOCX-RECEIPT-v3.json"
   },
   "native_harness_status": "init_prepare_review_bindings_and_diagnostics_pass_formal_acceptance_pending",
@@ -102,5 +102,28 @@
     "index_page_fields": 72,
     "index_mismatches": 0,
     "crc_ok": true
+  },
+  "context_revision": {
+    "version": "4.0",
+    "status": "limited_context_remediation_review_not_gate_pass",
+    "quality_record": "booklets/D2T2/quality/KB-CONTEXT-REVIEW-v4.json",
+    "word": {
+      "filename": "D2T2-v4.docx",
+      "sha256": "9f5f77d8fe1cb5e3aeb3893a2b3c9bdbdbd9d806e0ad53d8829c07e648bfb5ce",
+      "bytes": 167082,
+      "pages": 77,
+      "tables": 26,
+      "figures": 3,
+      "new_body_words": 1832,
+      "index_cached_references_updated": 72,
+      "index_mismatches_against_final_pdf_destinations": 0,
+      "crc": "pass",
+      "render": "LibreOffice preview; 77 pages; all-page montage checked, selected page at larger size; full size inspection incomplete; final render visually identical to initial render after cached field update",
+      "github_binary_status": "pending; no supported container-to-GitHub binary handoff verified"
+    },
+    "kb0": "BLOCKED_FULL_CONTENT_DISPOSITION",
+    "kb1": "PARTIAL_CONTEXT_APPLICATION_VERIFIED_NOT_ACCEPTANCE",
+    "native_rebind": "NOT_RUN",
+    "previous_review_output_preserved": true
   }
 }

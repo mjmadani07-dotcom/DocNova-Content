@@ -1,0 +1,27 @@
+{
+  "template_id": "DN-COMPETENCY-MASTER",
+  "template_version": "1.0.1",
+  "software_commit": "25779127ebd935d7ef2484c4f6a898cdfea1fbd5",
+  "reference": "D2T2-v3.docx, verified SHA-256 2cbec1f45cdc13bbdeafa2e7849fe1ad4741ff3531532272c183b0cda141a05d; existing collection layout preserved",
+  "artifact": {
+    "filename": "D2T2-v4.docx",
+    "sha256": "9f5f77d8fe1cb5e3aeb3893a2b3c9bdbdbd9d806e0ad53d8829c07e648bfb5ce",
+    "bytes": 167082,
+    "pages": 77,
+    "tables": 26,
+    "figures": 3,
+    "new_body_words": 1832,
+    "index_cached_references_updated": 72,
+    "index_mismatches_against_final_pdf_destinations": 0,
+    "crc": "pass",
+    "render": "LibreOffice preview; 77 pages; all-page montage checked, selected page at larger size; full size inspection incomplete; final render visually identical to initial render after cached field update",
+    "github_binary_status": "pending; no supported container-to-GitHub binary handoff verified"
+  },
+  "gate_status": {
+    "MT0": "PARTIAL_CONTRACT_READ",
+    "MT1": "PARTIAL_EXISTING_STYLE_PRESERVED",
+    "MT2": "BLOCKED_TARGET_FONTS_AND_FULL_SIZE_VISUAL_REVIEW",
+    "MT3": "BLOCKED_BINARY_DELIVERY"
+  },
+  "notes": "Original body paragraph XML styling copied; prior heading/table/media retained; text-only identity retained. Native master/renderer conformance and source reference not independently certified."
+}
