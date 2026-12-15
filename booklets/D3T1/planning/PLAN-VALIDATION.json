@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "engine": "docforge.competency.validate_allocation",
+  "runtime_pack": "competency-training 2.3",
+  "input_basis": "exact standards extracted with python-docx from verified original binaries",
+  "units": 11,
+  "requirements": 46,
+  "positive": "PASS 46 11",
+  "negative": "Unallocated requirements: S04-PI03",
+  "init": "NOT_RUN",
+  "note": "Structural allocation only, not unit preparation or scientific acceptance."
+}

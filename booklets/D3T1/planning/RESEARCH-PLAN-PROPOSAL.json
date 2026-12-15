@@ -1,0 +1,167 @@
+{
+  "status": "draft_research_plan_not_native_bound",
+  "theory_word_target_total": 18900,
+  "units": {
+    "S01-K01": {
+      "title": "اصول تدوین و تطبیق شاخص های محیط زیستی",
+      "source_ids": [
+        "ISO31",
+        "OECD",
+        "PLAN"
+      ],
+      "topics": [
+        "تعریف شاخص و معیار انتخاب",
+        "مرز، فرمول، واحد و تناوب",
+        "شناسنامه و قابلیت بازتولید"
+      ],
+      "theory_word_target": 1950,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S01-K02": {
+      "title": "اصول تدوین و تطبیق اهداف محیط زیستی",
+      "source_ids": [
+        "PLAN",
+        "ISO26",
+        "CHECK"
+      ],
+      "topics": [
+        "خط مبنا و ریسک",
+        "هدف کمی و زمان‌دار",
+        "منابع و سازگاری با الزامات"
+      ],
+      "theory_word_target": 1800,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S02-K01": {
+      "title": "اصول تحلیل روند و شناسایی انحرافات",
+      "source_ids": [
+        "NIST",
+        "CHECK",
+        "ASQ"
+      ],
+      "topics": [
+        "کنترل اعتبار داده",
+        "روند و انحراف",
+        "نمودار کنترل و عامل مخدوش‌کننده"
+      ],
+      "theory_word_target": 1900,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S02-K02": {
+      "title": "فرآیند ارزیابی اثربخشی اقدامات و تطبیق با اهداف",
+      "source_ids": [
+        "CHECK",
+        "ACT"
+      ],
+      "topics": [
+        "نتیجه و اثربخشی",
+        "مقایسه پیش و پس",
+        "کفایت شاخص و هدف"
+      ],
+      "theory_word_target": 1750,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S03-K01": {
+      "title": "تکنیک های حل مساله و ریشه یابی در مسائل محیط زیستی",
+      "source_ids": [
+        "ASQ",
+        "ACT"
+      ],
+      "topics": [
+        "صورت مسئله و شواهد",
+        "ریشه‌یابی و تحلیل علت",
+        "اقدام اصلاحی"
+      ],
+      "theory_word_target": 1800,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S03-K02": {
+      "title": "اقتصاد محیط زیست",
+      "source_ids": [
+        "COST",
+        "DQO"
+      ],
+      "topics": [
+        "هزینه چرخه عمر",
+        "NPV و هزینه اثربخشی",
+        "حساسیت و قید قانونی"
+      ],
+      "theory_word_target": 2000,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S03-K03": {
+      "title": "سیستم نواورانه و اقتصاد چرخشی",
+      "source_ids": [
+        "UNEP",
+        "OECD"
+      ],
+      "topics": [
+        "پیشگیری و حفظ ارزش",
+        "اقتصاد چرخشی",
+        "انتقال اثر و امکان فنی"
+      ],
+      "theory_word_target": 1550,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S04-K01": {
+      "title": "اصول اعتبارسنجی بین‌بخشی و تحلیل ذی‌نفعان",
+      "source_ids": [
+        "DQO",
+        "PLAN",
+        "ACT"
+      ],
+      "topics": [
+        "ذی‌نفعان و مسئولیت",
+        "اعتبارسنجی و ثبت نظر",
+        "تصمیم مستدل"
+      ],
+      "theory_word_target": 1450,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S04-K02": {
+      "title": "روش تحلیل کفایت و کارایی نظام پایش",
+      "source_ids": [
+        "DQO",
+        "CHECK",
+        "QAPP"
+      ],
+      "topics": [
+        "پوشش مبتنی بر ریسک",
+        "حذف تکرار بدون کاهش اعتبار",
+        "منابع، تناوب و QC"
+      ],
+      "theory_word_target": 1750,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S04-K03": {
+      "title": "حاکمیت سند، کنترل تغییر و فرایند تصویب",
+      "source_ids": [
+        "PLAN",
+        "ACT",
+        "QAPP"
+      ],
+      "topics": [
+        "نسخه و مالکیت سند",
+        "ارزیابی آثار تغییر",
+        "بسته تصویب و ابلاغ"
+      ],
+      "theory_word_target": 1450,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    },
+    "S04-K04": {
+      "title": "چرخه بازنگری و محرک‌های تغییر هدف و برنامه پایش",
+      "source_ids": [
+        "ACT",
+        "QAPP",
+        "ISO26"
+      ],
+      "topics": [
+        "محرک‌های تغییر",
+        "بازنگری دوره‌ای",
+        "سوابق تصمیم و پیگیری"
+      ],
+      "theory_word_target": 1500,
+      "note": "Independent preliminary web evidence only; complete targeted method/sector/IR verification and native source binding before acceptance."
+    }
+  }
+}

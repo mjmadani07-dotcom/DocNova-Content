@@ -2,7 +2,7 @@
 
 Title field CS: تدوین، بررسی و تحلیل شاخص ها و اهداف محیط زیستی و ارائه راهکار. Profession کارشناس ارشد حفاظت محیط زیست; national level 6, ISCO 3; code/credit blank. CS narrative describes تدوین و بازنگری شاخص‌ها، اهداف و برنامه‌های پایش محیط‌زیستی and summary lists 3 stages, but detailed CS and AS list 4. Preserve all detailed steps as provisional interpretation; expert clarification pending. AS both process and product oriented; oral, written performance, checklist, project, portfolio selected; observation not selected.
 
-Four steps, 11 knowledge units, 11 skills, 12 performance indicators, shared 5 attitudes/3 safety/3 environment; equipment separately. Total counted requirements 45 (not native validated yet).
+Four steps, 11 knowledge units, 12 skills, 12 performance indicators, shared 5 attitudes/3 safety/3 environment; equipment separately. Total counted requirements 46 (subsequently native allocation validated; see PLAN-VALIDATION.json).
 
 - S01-K01: اصول تدوین و تطبیق شاخص های محیط زیستی — independent evidence ISO31, OECD, PLAN
 - S01-K02: اصول تدوین و تطبیق اهداف محیط زیستی — independent evidence PLAN, ISO26, CHECK

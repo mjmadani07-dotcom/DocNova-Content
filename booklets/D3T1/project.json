@@ -4,7 +4,7 @@
   "title": "تدوین، بررسی و تحلیل شاخص ها و اهداف محیط زیستی و ارائه راهکار",
   "title_status": "CS_title_verified_summary_discrepancy_pending",
   "pack": "competency-training",
-  "stage": "independent_research_recorded_before_draft",
+  "stage": "pd0_recorded_draft_intake_and_native_allocation_validated",
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -30,7 +30,9 @@
       "file": "D3T1-madani.docx",
       "git_blob": "94aed8c913aff88a76c91961f5fa54d582a23c43",
       "bytes": 841054,
-      "content_opened": false
+      "content_opened": true,
+      "main_xml_crc_verified": true,
+      "local_binary_bound": false
     }
   ],
   "target_collection_average_pages": 80,
@@ -47,26 +49,38 @@
     "status": "preliminary_independent_web_research_recorded",
     "source_count": 12,
     "units_mapped": 11,
-    "draft_opened": false,
-    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json"
+    "draft_opened": true,
+    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
+    "chronology_evidence_commit": "6c495cf0e700879fec6db694361b573b7d6c28e2"
   },
   "github_delivery": {
     "required": true,
     "destination": "booklets/D3T1/output/",
     "status": "pending_no_word_generated"
   },
-  "native_harness_status": "NOT_RUN",
+  "native_harness_status": "allocation_pass_init_not_run",
   "note": "Archive scaffold only. No title or structure inferred. Preserve all prior projects.",
   "input_commit": "fde9d9a7a6011be6b03ac2f0a0cfa1239299015e",
   "requirements": {
     "steps": 4,
     "knowledge": 11,
-    "skills": 11,
+    "skills": 12,
     "performance": 12,
     "attitudes": 5,
     "safety": 3,
     "environment": 3,
-    "total": 45,
-    "native_validated": false
-  }
+    "total": 46,
+    "native_validated": true
+  },
+  "draft_counts": {
+    "words": 13156,
+    "paragraphs": 923,
+    "tables": 36,
+    "media": 2
+  },
+  "blockers": [
+    "Original draft DOCX not locally bound; supported connector returned base64 and verified document.xml CRC, but no file-reference transfer to local native runtime established.",
+    "Full paragraph and row reconciliation, image inspection, per-unit research and native init/prepare/review pending.",
+    "Target fonts and current site-specific rules require verification."
+  ]
 }

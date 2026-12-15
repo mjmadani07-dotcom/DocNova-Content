@@ -4,3 +4,5 @@
 Next: verify exact original inputs, analyze standards independently, conduct and record web research, then open draft and run native production workflow.
 
 - Three input metadata verified; exact two standards recovered from D3 archive and hash matched. Four detailed stages, 11 knowledge, 11 skills, 12 performance indicators, 11 shared requirements. CS summary lists only 3 stages and description differs from title: preserve all 4 detailed stages, expert clarification pending. Twelve independent public source pages opened and mapped before current draft content access. No native validation or authoring yet.
+
+- PD0 evidence committed before opening current draft: 6c495cf0e700879fec6db694361b573b7d6c28e2. Draft fetched via authorized GitHub connector, main XML CRC passes; 13,156 words, 923 paragraphs, 36 tables, 2 media. Structural review only; full reconciliation and visual inspection pending. Native exact-standard plan/allocation PASS 46 requirements / 11 units; corrected skills count 12, negative test rejected missing S04-PI03. Draft binary remains unbound in native filesystem, no init/authoring/render or acceptance claimed.

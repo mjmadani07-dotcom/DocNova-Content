@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "pre_draft_commit": "6c495cf0e700879fec6db694361b573b7d6c28e2",
+  "input_git_blob": "94aed8c913aff88a76c91961f5fa54d582a23c43",
+  "bytes": 841054,
+  "main_xml_crc_verified": true,
+  "words_whitespace": 13156,
+  "nonempty_paragraphs": 923,
+  "tables": 36,
+  "media": 2,
+  "status": "structural_audit_only",
+  "findings": [
+    "Exact title matches CS title field; four chapters present including fourth detailed step.",
+    "Seven large parts with workflow-oriented subheadings differ from required one Knowledge per subchapter; restructure into 11 units without omitting fourth stage.",
+    "Retain relevant worked water intensity/COD and option selection examples, integrated project, assessment practice and usable forms after independent verification.",
+    "36 tables inventoried, including cover/identity table; remove identity table from teaching table count and apply text identity. Technical verification and redundancy decisions pending.",
+    "Two embedded media inventoried (image1.png and image2.png); actual visual content/rights not yet reviewed.",
+    "No scientific approval of prior guide."
+  ],
+  "blockers": [
+    "Original draft DOCX not locally bound; supported connector returned base64 and verified document.xml CRC, but no file-reference transfer to local native runtime established.",
+    "Full paragraph and row reconciliation, image inspection, per-unit research and native init/prepare/review pending.",
+    "Target fonts and current site-specific rules require verification."
+  ]
+}
