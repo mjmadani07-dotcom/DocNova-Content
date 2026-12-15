@@ -4,7 +4,7 @@
   "title": "اجرای برنامه پایش و صحت‌سنجی داده‌های محیط‌زیستی",
   "title_status": "verified_against_two_exact_original_standards",
   "pack": "competency-training",
-  "stage": "pre_draft_web_research_recorded",
+  "stage": "pre_draft_research_recorded_and_draft_structurally_audited_plan_validated",
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -34,7 +34,9 @@
       "file": "D2T2-review-2.2.docx",
       "git_blob": "af9c78f6e8b623d021a900757fb6d07c6c252d37",
       "bytes": 156142,
-      "content_opened": false
+      "content_opened": true,
+      "main_xml_crc_verified": true,
+      "local_binary_bound": false
     }
   ],
   "target_collection_average_pages": 80,
@@ -53,7 +55,8 @@
     "source_count": 13,
     "units_mapped": 14,
     "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
-    "draft_opened": false
+    "draft_opened": true,
+    "chronology_evidence_commit": "1e7bf59835efe046957f8313f6a1327b6df67adc"
   },
   "historical_workspace": "D2T2 exists in inherited archived Harness; inspect actual prior outputs and checkpoints, do not overwrite, infer structure or reuse without verified authorization and revision mode",
   "github_delivery": {
@@ -61,7 +64,7 @@
     "destination": "booklets/D2T2/output/",
     "status": "pending_no_word_generated"
   },
-  "native_harness_status": "NOT_RUN",
+  "native_harness_status": "allocation_validation_pass_init_not_run",
   "note": "Content archive scaffold only; native project schema and title must be derived from actual standards.",
   "requirements": {
     "steps": 4,
@@ -70,7 +73,20 @@
     "performance": 12,
     "attitudes": 5,
     "safety": 3,
-    "environment": 3
+    "environment": 3,
+    "total": 51
   },
-  "input_commit": "14b81e677c09b84e1e7c33b59c9bb0835b2e9eef"
+  "input_commit": "14b81e677c09b84e1e7c33b59c9bb0835b2e9eef",
+  "draft_counts": {
+    "words": 18690,
+    "nonempty_paragraphs": 983,
+    "tables": 26,
+    "media": 3
+  },
+  "blockers": [
+    "Original DOCX retrieved in connector base64 and document.xml CRC checked; exact binary not yet bound to local native filesystem.",
+    "Full semantic, rights and visual assessment pending.",
+    "Target fonts B Lotus and Times New Roman not found in isolated renderer environment; no final font-conformant render claimed.",
+    "No native init/prepare, authored units, candidate assembly or Word output in this run."
+  ]
 }

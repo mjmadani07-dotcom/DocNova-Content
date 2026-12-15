@@ -1,0 +1,10 @@
+{
+  "engine": "docforge.competency.validate_allocation",
+  "plan_from": "archived example verified clause-by-clause against exact uploaded standard binaries and SHA256",
+  "requirements": 51,
+  "units": 14,
+  "positive": "pass",
+  "negative_control": "Unallocated requirements: S04-PI03",
+  "scope": "structural only; no native init or acceptance claimed",
+  "target_fonts_available": false
+}

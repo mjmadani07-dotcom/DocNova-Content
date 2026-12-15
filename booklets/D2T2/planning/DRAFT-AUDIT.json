@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "input_blob": "af9c78f6e8b623d021a900757fb6d07c6c252d37",
+  "input_bytes": 156142,
+  "pre_draft_evidence_commit": "1e7bf59835efe046957f8313f6a1327b6df67adc",
+  "main_xml_crc_verified": true,
+  "word_count_whitespace": 18690,
+  "paragraphs_nonempty": 983,
+  "tables": 26,
+  "media_files": 3,
+  "headings_match": 14,
+  "steps_match": 4,
+  "status": "structural_audit_and_independent_comparison_started_not_final",
+  "native_binary_binding": false,
+  "classification": "prior professional training booklet review candidate, edition 2.2, not independent scientific reference",
+  "observations": [
+    "Cover describes candidate for specialist review 2.2; earlier source status is not evidence of approval.",
+    "All four chapter headings and fourteen knowledge headings match actual standards.",
+    "Existing tables cover instrumentation, monitoring methods, data quality dimensions, QC, classification, schema, cleaning, recovery and applied cases; preserve useful concepts but independently verify all technical statements and numeric examples.",
+    "Identity/front matter requires Master v1.0.1 comparison. Original index page numbers are cached prior-version references, not current measured pagination.",
+    "Existing forms, seven case studies and raw-data preservation align with standards and public evidence; assess redundancy and relocate essential content into knowledge units.",
+    "Three media files inventoried only, not visually assessed. All 26 tables need individual technical verification, including worked arithmetic and data acceptance."
+  ],
+  "gaps": [
+    "Original DOCX retrieved in connector base64 and document.xml CRC checked; exact binary not yet bound to local native filesystem.",
+    "Full semantic, rights and visual assessment pending.",
+    "Target fonts B Lotus and Times New Roman not found in isolated renderer environment; no final font-conformant render claimed.",
+    "No native init/prepare, authored units, candidate assembly or Word output in this run."
+  ]
+}
