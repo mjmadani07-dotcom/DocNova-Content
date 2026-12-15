@@ -1,11 +1,31 @@
 {
   "schema_version": 1,
   "booklet_code": "D3T3",
-  "title": null,
-  "title_status": "unverified_pending_original_forms",
+  "title": "تدوین و بازنگری روش‌های اجرایی، دستورالعمل‌های مدیریت محیط‌زیست",
+  "title_status": "verified_from_forms_and_draft",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
-  "inputs": [],
+  "stage": "complete_word_review_preview_delivered",
+  "inputs": [
+    {
+      "file": "D3T3_فرم_استاندارد_شایستگی.docx",
+      "role": "competency",
+      "blob": "9aa8e013319c3af714df33fdc2f369f8b13a3e5e",
+      "sha256": "5b038d50f567cea70c1e52defab1919c2e77d43052dba9c0ee2895c5a5235f9e"
+    },
+    {
+      "file": "D3T3_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "blob": "d697ec49fd52f5ea808ca69144526e8eba1ea79a",
+      "sha256": "fc5cdad7645cb6bbfb3af2adf0f751613ab81444bc1071c9d3588ab307f01cc4"
+    },
+    {
+      "file": "D3T3-tahernezhad.docx",
+      "role": "draft",
+      "blob": "46e03570e6c99812499842e8cd81c2087d55088f",
+      "bytes": 8668590,
+      "main_xml_crc_verified": true
+    }
+  ],
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -21,8 +41,15 @@
     "destination": "booklets/D3T3/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "not_started"
+    "status": "pending_no_supported_file_transfer",
+    "sha256": "103d9362b45e06818659df3686b0d6456491e4ee9c0145f23f5e9f66ecc9ab47",
+    "filename": "D3T3-Booklet-Review-v1.docx"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D3T3 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D3T3 on 2026-12-15.",
+  "source_commit": "af60c4dd3665245a345da6c8877c5e4f89ff2b07",
+  "latest_word_review": "D3T3-Booklet-Review-v1.docx",
+  "review_pages": 83,
+  "latest_checkpoint": "DocNova-D3T3-Harness-checkpoint-01.zip",
+  "acceptance": "Word review preview; native semantic review/candidate/global QA pending"
 }

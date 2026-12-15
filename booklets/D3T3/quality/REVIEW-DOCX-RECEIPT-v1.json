@@ -1,0 +1,33 @@
+{
+  "source_commit": "af60c4dd3665245a345da6c8877c5e4f89ff2b07",
+  "artifact": "D3T3-Booklet-Review-v1.docx",
+  "destination": "booklets/D3T3/output/D3T3-Booklet-Review-v1.docx",
+  "sha256": "103d9362b45e06818659df3686b0d6456491e4ee9c0145f23f5e9f66ecc9ab47",
+  "bytes": 141257,
+  "rendered_pages": 83,
+  "manuscript_words": 25598,
+  "chapters": 3,
+  "knowledge_units": 9,
+  "planned_requirements": 40,
+  "tables": 30,
+  "figures": 0,
+  "appendices": 4,
+  "unit_structure_and_depth_passed": 9,
+  "native_semantic_status": "pending for all nine units; review bindings prepared",
+  "renderer": "native engine/booklet.py standalone review preview; preflight pass",
+  "index_entries": 51,
+  "index_mismatches": [],
+  "visual_QA": "overview contact sheets and sampled page; full detailed inspection pending",
+  "full_normative_source_verification": false,
+  "full_original_draft_line_by_line_and_images_review": false,
+  "official_candidate": false,
+  "global_qa": false,
+  "expert_approval": false,
+  "github_binary_delivery": "pending_no_supported_file_transfer",
+  "checkpoint": {
+    "name": "DocNova-D3T3-Harness-checkpoint-01.zip",
+    "sha256": "8aa3062db775de09a83b4aa5b774a08a8c972c2a87d9dd12d891f8929c14d5ab",
+    "files": 97,
+    "location": "conversation artifact, not committed binary"
+  }
+}

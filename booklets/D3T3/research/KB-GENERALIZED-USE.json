@@ -1,0 +1,23 @@
+{
+  "screened": 6,
+  "selected": 3,
+  "unread": 104,
+  "selected_sources": [
+    {
+      "file": "SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "topic": "document history, monitoring, results and effectiveness"
+    },
+    {
+      "file": "SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "topic": "purpose, scope, roles, used oil handoff"
+    },
+    {
+      "file": "SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "topic": "waste reduction and evaluation"
+    }
+  ],
+  "boundary": "generalized notes and synthetic scenarios only; no site-specific rules or source publication"
+}
