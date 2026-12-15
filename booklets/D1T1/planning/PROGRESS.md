@@ -14,3 +14,8 @@
 - Archived previous checkpoint in the isolated copy, revised research queries and expanded legal evidence. Native init and prepare succeeded for all 11 units (all states still pending; zero authored/accepted).
 - Original binary binding, 32-table row reconciliation, legal limit applicability, full drafting, Word render and verified binary GitHub delivery remain pending.
 - New local recovery ZIP: D1T1_Checkpoint_02.zip, 799749 bytes, SHA-256 72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d. Remote binary not uploaded. Prior checkpoint preserved.
+
+## Source table disposition follow-up — 2026-12-15
+- Native GitHub fetch_file with documented base64 encoding returned all three original documents; exact blob identities unchanged. Draft ZIP decoded in the connector execution environment, main XML CRC32 matched. 32 tables, 274 rows including headers, 661 cells enumerated; inspected each table's anchors, headings and first/last rows. Editorial dispositions for 32/32 recorded in quality/TABLE-DISPOSITION-v1.json; no individual row scientific sign-off or final manuscript reconciliation claimed.
+- No supported direct handoff of the connector's binary response into the independent Harness filesystem was established. No raw documents fabricated or original inputs changed. Local binding and authoring remain pending; no candidate/render/delivery claimed.
+- Legal monitoring update recorded; exact numerical limits/applicability not confirmed.

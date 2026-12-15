@@ -4,7 +4,7 @@
   "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
   "title_status": "verified_against_three_original_inputs",
   "pack": "competency-training",
-  "stage": "native_prepare_complete_pending_original_binary_binding",
+  "stage": "source_table_dispositions_complete_pending_binary_binding_and_authoring",
   "inputs": [
     {
       "role": "competency",
@@ -83,13 +83,27 @@
   "blockers": [
     "original DOCX binaries not bound to local runtime",
     "official current effluent limits and site permit not verified",
-    "table row-level reconciliation pending",
-    "figure replacements and reuse rights pending"
+    "figure replacements and reuse rights pending",
+    "individual table row scientific verification and manuscript reconciliation pending"
   ],
   "checkpoint_previous": {
     "file": "D1T1_Intake_Checkpoint.zip",
     "sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
     "bytes": 714895,
     "remote_binary_uploaded": false
+  },
+  "table_audit": {
+    "tables": 32,
+    "rows": 274,
+    "cells": 661,
+    "disposition": "32/32",
+    "scientific_reconciliation": "pending",
+    "path": "quality/TABLE-DISPOSITION-v1.json"
+  },
+  "input_connector_retrieval": {
+    "encoding": "base64",
+    "all_three_returned": true,
+    "draft_crc_verified": true,
+    "local_binding": false
   }
 }

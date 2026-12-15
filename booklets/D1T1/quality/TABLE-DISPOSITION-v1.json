@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-15",
+  "source_path": "booklets/D1T1/inputs/D1T1-saeedian.docx",
+  "source_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
+  "bytes": 1680425,
+  "document_xml_crc32": 2016840202,
+  "method": "Native fetch_file base64, decoded in connector execution, ZIP central directory + DEFLATE, CRC32 matched; enumerated all row/cell elements and inspected headings, anchors, first/last rows. No raw source contents duplicated.",
+  "tables": 32,
+  "rows_including_headers": 274,
+  "cells": 661,
+  "status": "structural_and_editorial_disposition_complete; individual row scientific verification and final manuscript reconciliation remain pending",
+  "items": [
+    {
+      "id": 1,
+      "unit": "S01-K01",
+      "topic": "نقش‌های سازمانی",
+      "rows": 8,
+      "cells": 16,
+      "disposition": "retain_rewrite",
+      "note": "ادغام نقش‌های عمومی با جدول ۱۳؛ تفکیک نظارت از راهبری و پیمانکاری."
+    },
+    {
+      "id": 2,
+      "unit": "S01-K03",
+      "topic": "آلاینده‌های آب ترش",
+      "rows": 8,
+      "cells": 16,
+      "disposition": "expand",
+      "note": "تفکیک سولفید محلول، H₂S و آمونیاک؛ عدم تعمیم ترکیب به همه پالایشگاه‌ها."
+    },
+    {
+      "id": 3,
+      "unit": "S01-K04",
+      "topic": "انواع نقشه‌های مورد استفاده",
+      "rows": 9,
+      "cells": 18,
+      "disposition": "retain_rewrite",
+      "note": "ملاک اعتبار نسخه و تفاوت نقشه طراحی با چون‌ساخت افزوده شود."
+    },
+    {
+      "id": 4,
+      "unit": "S01-K04",
+      "topic": "مقایسه PFD و P&ID",
+      "rows": 5,
+      "cells": 15,
+      "disposition": "retain_rewrite",
+      "note": "استفاده از راهنمای علائم نقشه معتبر؛ نه نقشه اجرایی فرضی."
+    },
+    {
+      "id": 5,
+      "unit": "S02-K01",
+      "topic": "انواع اسناد حقوقی",
+      "rows": 10,
+      "cells": 20,
+      "disposition": "retain_rewrite",
+      "note": "تفکیک الزام قانونی، استاندارد داوطلبانه و تعهد مجوز/قرارداد."
+    },
+    {
+      "id": 6,
+      "unit": "S02-K02",
+      "topic": "مراجع معتبر",
+      "rows": 7,
+      "cells": 14,
+      "disposition": "update",
+      "note": "اولویت روزنامه رسمی و مرجع صادرکننده؛ تفکیک نمایه ثانویه."
+    },
+    {
+      "id": 7,
+      "unit": "S02-K02",
+      "topic": "شناسنامه سند قانونی",
+      "rows": 15,
+      "cells": 30,
+      "disposition": "retain",
+      "note": "افزودن دامنه، مرجع نسخه و وضعیت اصلاح/نسخ."
+    },
+    {
+      "id": 8,
+      "unit": "S02-K03",
+      "topic": "انواع تغییرات مقرره",
+      "rows": 10,
+      "cells": 30,
+      "disposition": "update",
+      "note": "بررسی اثر تغییر و زمان اجرا؛ به‌روزرسانی مثال مصوب ۱۴۰۴."
+    },
+    {
+      "id": 9,
+      "unit": "S02-K03",
+      "topic": "نمونه ماتریس الزامات",
+      "rows": 2,
+      "cells": 14,
+      "disposition": "rewrite_example",
+      "note": "وضعیت منطبق صرفاً مثال فرضی است؛ شواهد لازم و معیار مشخص اضافه شود."
+    },
+    {
+      "id": 10,
+      "unit": "S03-K01",
+      "topic": "مقایسه سامانه‌های تصفیه",
+      "rows": 16,
+      "cells": 64,
+      "disposition": "expand",
+      "note": "توضیح هدف، محدودیت، جریان باقیمانده و شرایط انتخاب برای ۱۵ روش."
+    },
+    {
+      "id": 11,
+      "unit": "S03-K01",
+      "topic": "آرایش‌های ترکیبی",
+      "rows": 6,
+      "cells": 12,
+      "disposition": "redraw",
+      "note": "مسیر جریان و مقصد مواد جداشده؛ مثال آموزشی و نه طرح اجرایی."
+    },
+    {
+      "id": 12,
+      "unit": "S03-K01",
+      "topic": "نقاط ارزیابی تصفیه‌خانه",
+      "rows": 6,
+      "cells": 18,
+      "disposition": "retain_rewrite",
+      "note": "تفکیک نقطه عملیاتی از نقطه رسمی سنجش انطباق."
+    },
+    {
+      "id": 13,
+      "unit": "S03-K01",
+      "topic": "تفکیک مسئولیت‌ها",
+      "rows": 7,
+      "cells": 14,
+      "disposition": "merge",
+      "note": "ادغام نقش‌های تکراری با جدول ۱؛ حفظ مسئولیت اختصاصی تصفیه‌خانه."
+    },
+    {
+      "id": 14,
+      "unit": "S03-K02",
+      "topic": "شاخص، معیار و حد مجاز",
+      "rows": 4,
+      "cells": 8,
+      "disposition": "retain_rewrite",
+      "note": "تفاوت شاخص عملکرد با الزام و قاعده تصمیم را روشن کند."
+    },
+    {
+      "id": 15,
+      "unit": "S03-K02",
+      "topic": "اطلاعات تعیین حد مجاز",
+      "rows": 9,
+      "cells": 18,
+      "disposition": "expand",
+      "note": "گیرنده، نقطه، واحد، مبنای زمانی، روش و مجوز."
+    },
+    {
+      "id": 16,
+      "unit": "S03-K02",
+      "topic": "شاخص‌های کیفیت پساب",
+      "rows": 11,
+      "cells": 33,
+      "disposition": "expand",
+      "note": "تعریف علمی، واحد و کاربرد؛ شاخص اختصاصی بدون ادعای حد ثابت."
+    },
+    {
+      "id": 17,
+      "unit": "S03-K02",
+      "topic": "شاخص‌های عملکرد تصفیه",
+      "rows": 9,
+      "cells": 18,
+      "disposition": "expand",
+      "note": "موازنه جرم، راندمان با دبی متفاوت، تفسیر داده ناقص."
+    },
+    {
+      "id": 18,
+      "unit": "S03-K02",
+      "topic": "وضعیت انطباق",
+      "rows": 5,
+      "cells": 10,
+      "disposition": "merge",
+      "note": "تعریف واحد برای وضعیت‌ها؛ ادغام با جدول ۳۰؛ عدم قطعیت جداگانه."
+    },
+    {
+      "id": 19,
+      "unit": "S03-K03",
+      "topic": "مفاهیم پایش و آزمون",
+      "rows": 7,
+      "cells": 14,
+      "disposition": "retain_rewrite",
+      "note": "فرق نمونه، نتیجه آزمون، روند و تصمیم انطباق."
+    },
+    {
+      "id": 20,
+      "unit": "S03-K03",
+      "topic": "مقایسه روش‌های پایش",
+      "rows": 4,
+      "cells": 16,
+      "disposition": "expand",
+      "note": "نمونه لحظه‌ای/مرکب، آنلاین، تناسب پارامتر و محدودیت اعتبار."
+    },
+    {
+      "id": 21,
+      "unit": "S03-K03",
+      "topic": "محل نمونه‌برداری",
+      "rows": 6,
+      "cells": 18,
+      "disposition": "retain_rewrite",
+      "note": "نقطه نماینده، اختلاط، نقطه مقرر مجوز و ایمنی."
+    },
+    {
+      "id": 22,
+      "unit": "S03-K03",
+      "topic": "برچسب نمونه",
+      "rows": 9,
+      "cells": 18,
+      "disposition": "merge",
+      "note": "هم‌راستا با فرم زنجیره تحویل؛ اطلاعات یکتا حفظ شود."
+    },
+    {
+      "id": 23,
+      "unit": "S03-K03",
+      "topic": "زنجیره تحویل نمونه",
+      "rows": 10,
+      "cells": 20,
+      "disposition": "retain_rewrite",
+      "note": "ثبت تحویل/تحول، ظرف و شرایط نگهداری و زمان."
+    },
+    {
+      "id": 24,
+      "unit": "S03-K03",
+      "topic": "کنترل گزارش آزمایشگاه",
+      "rows": 11,
+      "cells": 22,
+      "disposition": "expand",
+      "note": "صلاحیت روش، LOD/LOQ، واحد، زمان، عدم قطعیت و پرچم QC."
+    },
+    {
+      "id": 25,
+      "unit": "S03-K04",
+      "topic": "مراحل ارزیابی یکپارچه",
+      "rows": 8,
+      "cells": 24,
+      "disposition": "retain_rewrite",
+      "note": "پیوند با گردش‌کار شناسایی، پایش، تصمیم و اقدام اصلاحی."
+    },
+    {
+      "id": 26,
+      "unit": "S03-K04",
+      "topic": "اصول گزارش قابل اتکا",
+      "rows": 10,
+      "cells": 20,
+      "disposition": "retain_rewrite",
+      "note": "ردیابی منبع و نسخه، شفافیت فرض و دامنه."
+    },
+    {
+      "id": 27,
+      "unit": "S03-K04",
+      "topic": "انواع گزارش",
+      "rows": 7,
+      "cells": 14,
+      "disposition": "retain_rewrite",
+      "note": "تفکیک گزارش دوره‌ای، رخداد و ارزیابی موردی."
+    },
+    {
+      "id": 28,
+      "unit": "S03-K04",
+      "topic": "ساختار گزارش انطباق",
+      "rows": 13,
+      "cells": 26,
+      "disposition": "retain_rewrite",
+      "note": "الگوی گزارش عملیاتی با خلاصه تصمیم و شواهد."
+    },
+    {
+      "id": 29,
+      "unit": "S03-K04",
+      "topic": "داده‌های پایش",
+      "rows": 13,
+      "cells": 26,
+      "disposition": "merge",
+      "note": "ادغام فیلدهای مشترک جدول‌های ۲۲ تا ۲۴؛ حفظ فیلدهای اختصاصی گزارش."
+    },
+    {
+      "id": 30,
+      "unit": "S03-K04",
+      "topic": "ثبت وضعیت انطباق",
+      "rows": 5,
+      "cells": 15,
+      "disposition": "merge",
+      "note": "تعریف مشترک جدول ۱۸؛ در گزارش فقط الگوی ثبت و مثال."
+    },
+    {
+      "id": 31,
+      "unit": "S03-K04",
+      "topic": "ثبت عدم‌انطباق",
+      "rows": 12,
+      "cells": 24,
+      "disposition": "expand",
+      "note": "شرح الزام و شاهد، علت، مالک اقدام، موعد و راستی‌آزمایی اثربخشی."
+    },
+    {
+      "id": 32,
+      "unit": "S03-K04",
+      "topic": "چک‌لیست کیفیت گزارش",
+      "rows": 12,
+      "cells": 36,
+      "disposition": "retain_rewrite",
+      "note": "فرم آموزشی مستقل با کنترل منابع، واحدها، نتایج و پیوست‌ها."
+    }
+  ]
+}

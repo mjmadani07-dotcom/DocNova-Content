@@ -1,0 +1,5 @@
+# Legal applicability and monitoring update
+
+- Cabinet decision 1401/12/21 and amendment 1403/08/20: https://hoghogh.ai/circulars/c-74feff89 ; https://hoghogh.ai/circulars/c-376a6bb8 . Separate receiving water categories; do not mix marine, wetland and general effluent criteria.
+- Implementing regulation under clause (پ) article 22 of the Seventh Development Plan, adopted 1404/06/27: https://hoghogh.ai/circulars/c-b8638e8d ; corroboration https://www.irancodify.com/b/%D8%A2%DB%8C%DB%8C%D9%86_%D9%86%D8%A7%D9%85%D9%87_%D8%A8%D9%86%D8%AF_%28%D9%BE%29_%D9%85%D8%A7%D8%AF%D9%87_22_%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87_%D9%87%D9%81%D8%AA%D9%85_%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA_%D9%85%D8%B5%D9%88%D8%A8_1404-06-27 . Secondary reproductions corroborate adoption and subject; primary current consolidated text, laboratory scope and plant-specific implementation need confirmation.
+- New septage regulation dated 1405/07/05 references general effluent standards (https://hoghogh.ai/circulars/c-73e2d41b); it does not establish applicability to industrial process effluent. No numerical limits accepted.
