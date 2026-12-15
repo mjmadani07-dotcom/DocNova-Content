@@ -1,0 +1,128 @@
+{
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "method": "Actual authorized GitHub base64 read, blob and byte count matched; CFB/CLX main story extraction; purpose/scope/responsibility excerpts examined; figures and full tables not reviewed",
+  "items": [
+    {
+      "id": "KB-017",
+      "blob": "4b1a175f70b32a900b1e4a85b2c7ded426ed9e4c",
+      "characters": 10251,
+      "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی",
+      "locator": "بندهای ۱–۳ و ۶-۱",
+      "finding": "پوشش فعالیت، محصول و خدمت، مالک به‌روزرسانی جنبه‌ها و دسترسی تیم به الزامات",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-019",
+      "blob": "ae0a323f831f84d6f781c0b3bccd08a7de6c7f84",
+      "characters": 16585,
+      "topic": "مدیریت پسماند شیمیایی",
+      "locator": "بندهای ۲–۳؛ بند کاهش پسماند",
+      "finding": "کاهش و تفکیک در مبدأ و نقش کارکنان و پیمانکاران؛ عنوان رسمی نیازمند احراز",
+      "candidate_booklets": [
+        "D1T5",
+        "D1T2",
+        "D2T1",
+        "D3T1"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-026",
+      "blob": "5adbf11938297752093e093b8e050c16a372e635",
+      "characters": 24901,
+      "topic": "شناسایی جنبه‌های محیط‌زیستی",
+      "locator": "بند دامنه، مسئولیت‌ها و شرایط عملیاتی؛ خطوط استخراج ۱۳۰–۱۳۱",
+      "finding": "پوشش فعالیت‌های گذشته، حال و آتی؛ شرایط عادی، غیرعادی و اضطراری؛ نسخه استاندارد تاریخی",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-028",
+      "blob": "ce8101b4306b126409e5236ff13b7e76858688b3",
+      "characters": 10801,
+      "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی در سطح پالایشگاه",
+      "locator": "بندهای ۱–۳ و ۶-۱",
+      "finding": "نقش مالک به‌روزرسانی و تیم ارزیابی؛ مقایسه با سند مجتمع KB-017، بدون فرض همسانی کامل",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-029",
+      "blob": "c01b00a94ce911d7bd9e179bdccff2ba97a717f9",
+      "characters": 5593,
+      "topic": "جمع‌آوری و بازیافت کاغذ و ظروف",
+      "locator": "بندهای ۱–۳",
+      "finding": "جمع‌آوری تفکیکی، انبارش موقت، تحویل به مقصد بازیافت؛ تفکیک نقش اجرا و نظارت",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D3T1"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-030",
+      "blob": "6419aac4fa78b4da7ffb44cf0a2d211e207529ac",
+      "characters": 9731,
+      "topic": "مدیریت پسماند صنعتی و ویژه",
+      "locator": "بندهای ۱–۳، ۳-۳ و ۳-۴",
+      "finding": "تفکیک تولیدکننده، جمع‌آوری‌کننده، ناظر و حمل‌کننده واجد صلاحیت؛ زنجیره تحویل و مجوز",
+      "candidate_booklets": [
+        "D1T5",
+        "D1T2",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-031",
+      "blob": "d78c468353b024890f37f68d4878691c344daa5a",
+      "characters": 6536,
+      "topic": "مدیریت پسماند خشک",
+      "locator": "بند ۱ و سرفصل مسئولیت‌ها",
+      "finding": "خالص‌سازی جریان پسماند خشک، بازیافت، کاهش دفن و فرهنگ‌سازی",
+      "candidate_booklets": [
+        "D1T5",
+        "D3T1",
+        "D2T4"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    },
+    {
+      "id": "KB-032",
+      "blob": "9300477b83c39ed42fd6af50f89637375b4ffb34",
+      "characters": 11739,
+      "topic": "مدیریت لامپ‌های حاوی جیوه",
+      "locator": "بندهای ۱–۳ و وظایف نگهداری تجهیز",
+      "finding": "تفکیک، جمع‌آوری، حمل و انبارش کنترل‌شده؛ مسئولیت نگهداری تجهیز؛ روش امحای خاص سایت تعمیم داده نشود",
+      "candidate_booklets": [
+        "D1T5",
+        "D1T2",
+        "D2T1"
+      ],
+      "status": "fresh_main_story_targeted_section_screening",
+      "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+    }
+  ]
+}
