@@ -53,7 +53,7 @@
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
     "status": "pending_binary_upload_readback",
-    "intended_path": "booklets/D1T1/output/D1T1-Review-v3.docx"
+    "intended_path": "booklets/D1T1/output/D1T1-v4.docx"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source table and image before render; inspect actual rendered pages; apply mandatory learner-ready editorial and visual gate",
   "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T1 on 2026-12-15.",
@@ -129,5 +129,25 @@
     "crc_ok": true,
     "status": "review_preview_not_release",
     "remote_binary_uploaded": false
+  },
+  "word_review_layout_correction": {
+    "date": "2026-12-15",
+    "status": "review_layout_correction_not_scientific_release",
+    "previous": "D1T1-Review-v3.docx",
+    "file": "D1T1-v4.docx",
+    "sha256": "79dbe63d7c445f04fb939a920f1a5ed169cc2394200adb39d74995874d7b3ec3",
+    "bytes": 484479,
+    "reference": "D1T3-Review.docx (actual prior document; front matter reference)",
+    "changes": [
+      "text-only identity page copied from prior booklet style",
+      "cover training code and version",
+      "contents and appendices entries",
+      "remove identity table from list and renumber glossary caption",
+      "correct appendix and table 3-10 page references",
+      "RTL index alignment"
+    ],
+    "unchanged": "Main instructional text and original inputs; no scientific acceptance",
+    "github_binary_upload": "pending",
+    "master_template": "not yet fully standardized across existing collection"
   }
 }
