@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "booklets": {
+    "D1T1": {
+      "path": "booklets/D1T1/output/D1T1-v4.docx",
+      "sha256": "79dbe63d7c445f04fb939a920f1a5ed169cc2394200adb39d74995874d7b3ec3",
+      "edition_text": "ویرایش: ۱.۱",
+      "version_check": "resolve_before_delivery",
+      "units": 11,
+      "status": "revision_input"
+    },
+    "D1T2": {
+      "path": "booklets/D1T2/output/D1T2-Booklet-Review-v3.docx",
+      "sha256": "f4b2f479885c1e9560d6305cb34bbca11345c91ef33cd5a0bbed2a680a91eb08",
+      "edition_text": "ویرایش: ۳",
+      "version_check": "check_at_revision",
+      "units": 8,
+      "status": "revision_input"
+    },
+    "D1T3": {
+      "path": "booklets/D1T3/output/D1T3-Review.docx",
+      "sha256": "bd5136d926b9194758a433f094ebd702dd57ad4dabc749ba0a896e4996268879",
+      "edition_text": "ویرایش: ۱",
+      "version_check": "check_at_revision",
+      "units": 9,
+      "status": "revision_input"
+    },
+    "D1T4": {
+      "path": "booklets/D1T4/output/D1T4-Review.docx",
+      "sha256": "1e46c91ad6f5295da283e87bde5f3cd385f51950b23914b5ad7276a4c29c76ab",
+      "edition_text": "ویرایش: ۱",
+      "version_check": "check_at_revision",
+      "units": 7,
+      "status": "revision_input"
+    },
+    "D1T5": {
+      "path": "booklets/D1T5/output/D1T5-V1.docx",
+      "sha256": "0fadf602e77e1ffb357cd5316c41fee17e3151743e782384efb6b42c0a4494e6",
+      "edition_text": "ویرایش: ۱.۰ ـ پیش‌نمایش قابل بازبینی",
+      "version_check": "check_at_revision",
+      "units": 9,
+      "status": "revision_input"
+    },
+    "D2T1": {
+      "path": "booklets/D2T1/output/D2T1-Booklet-Review-v1.docx",
+      "sha256": "45c28a0ebbe00e9877ce99d9b7cb16e5f60e75cb6040b7c47e4f72a96e5f91a6",
+      "edition_text": "ویرایش: ۲",
+      "version_check": "resolve_before_delivery",
+      "units": 9,
+      "status": "revision_input"
+    },
+    "D2T2": {
+      "path": "booklets/D2T2/output/D2T2-v4.docx",
+      "sha256": "9f5f77d8fe1cb5e3aeb3893a2b3c9bdbdbd9d806e0ad53d8829c07e648bfb5ce",
+      "edition_text": "ویرایش: ۴.۰ — بررسی تخصصی",
+      "version_check": "check_at_revision",
+      "units": 14,
+      "status": "revision_input"
+    },
+    "D2T3": {
+      "path": "booklets/D2T3/output/D2T3-V2.2.docx",
+      "sha256": "e5c0548205c16d2add8777cdfe09b072bce6c19ce14c59362653fbbc4451df3b",
+      "edition_text": "ویرایش: ۲.۲",
+      "version_check": "check_at_revision",
+      "units": 9,
+      "status": "revision_input"
+    },
+    "D2T4": {
+      "path": "booklets/D2T4/output/D2T4-Booklet-Review-v2.docx",
+      "sha256": "b7c98e4abe0d89e165c99a0062cf230bcb4d3486cef07c34fdcab8c2dbbd6057",
+      "edition_text": "ویرایش: ۲ (قابل بازبینی)",
+      "version_check": "check_at_revision",
+      "units": 7,
+      "status": "revision_input"
+    },
+    "D3T1": {
+      "path": "booklets/D3T1/output/D3T1-v3.docx",
+      "sha256": "6a63643ff078eae01c3131fb2166f7da82b579fcf36fda7c36e1b273676a2718",
+      "edition_text": "ویرایش: ۳.۰",
+      "version_check": "check_at_revision",
+      "units": 11,
+      "status": "revision_input"
+    },
+    "D3T3": {
+      "path": "booklets/D3T3/output/D3T3-v2.docx",
+      "sha256": "ad361a8e469e775258f25d6e56697d5a1e4cc8358e50a71ef1d6799965bc539d",
+      "edition_text": "ویرایش: ۲",
+      "version_check": "check_at_revision",
+      "units": 9,
+      "status": "revision_input"
+    }
+  }
+}
