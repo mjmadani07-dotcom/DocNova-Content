@@ -4,7 +4,7 @@
   "title": "نظارت و پیگیری عملیات رفع آلودگی‌ها",
   "title_status": "verified_from_original_forms",
   "pack": "competency-training",
-  "stage": "review_preview_generated_revision_required",
+  "stage": "review_preview_v2_table_reconciliation_completed_revision_required",
   "inputs": [
     {
       "file": "شایستگی D2T3-1.docx",
@@ -44,8 +44,8 @@
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
     "status": "pending_no_supported_binary_transfer",
-    "filename": "D2T3.docx",
-    "sha256": "b23a3d5acef7e2c57bca2d09d03cb2f1b51ef14f8f3eb5d974d28a2c99ff138d"
+    "filename": "D2T3-V2.docx",
+    "sha256": "b48a2a7a189a7afe698c292491972ca5b6df44dee7813db79c67139fb1e57bb7"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source image before render; inspect actual rendered pages",
   "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T3 on 2026-12-15.",
@@ -70,6 +70,28 @@
     "appendices": 4,
     "unit_status": "revise",
     "open_findings": 80,
+    "publication_authorized": false
+  },
+  "table_reconciliation": {
+    "source_tables": 67,
+    "source_rows_including_headers": 518,
+    "augmented": 48,
+    "integrated": 17,
+    "administrative_disposition": 2,
+    "report": "quality/TABLE-RECONCILIATION-V2.md",
+    "evidence": "quality/TABLE-RECONCILIATION-EVIDENCE-V1.json"
+  },
+  "preview_v2": {
+    "filename": "D2T3-V2.docx",
+    "bytes": 1003976,
+    "sha256": "b48a2a7a189a7afe698c292491972ca5b6df44dee7813db79c67139fb1e57bb7",
+    "pages": 81,
+    "tables": 43,
+    "figures": 8,
+    "exercises": 27,
+    "appendices": 5,
+    "unit_status": "revise (V1 native state unchanged)",
+    "open_findings_last_native_review": 80,
     "publication_authorized": false
   }
 }
