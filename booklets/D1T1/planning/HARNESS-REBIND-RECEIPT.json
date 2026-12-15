@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15",
+  "previous_checkpoint_sha256": "72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d",
+  "checkpoint": {
+    "file": "D1T1_Checkpoint_03.zip",
+    "sha256": "ddb335cff7004fcbe0b098f7142e80361a391d47ba44e5ca8c22bc439cac26dd",
+    "bytes": 571888,
+    "remote_binary_uploaded": false
+  },
+  "originals_recovered": [
+    {
+      "role": "competency",
+      "file": "شایستگی D1T1-2.docx",
+      "git_blob": "d1afa5d8b02f1d640dbfb7c99bd5bb93f56bd3ee",
+      "bytes": 142676,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": true,
+      "sha256": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+      "recovery": "Owner Library D1 (1).zip; exact pinned Git blob match"
+    },
+    {
+      "role": "assessment",
+      "file": "D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "d6c40f104d69436c41b8701166439efacb600558",
+      "bytes": 135857,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": true,
+      "sha256": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+      "recovery": "Owner Library D1 (1).zip; exact pinned Git blob match"
+    }
+  ],
+  "native_init": "pass",
+  "native_prepare": {
+    "passed": [
+      "S01-K01",
+      "S01-K02",
+      "S01-K03",
+      "S01-K04"
+    ],
+    "pending": [
+      "S02-K01",
+      "S02-K02",
+      "S02-K03",
+      "S03-K01",
+      "S03-K02",
+      "S03-K03",
+      "S03-K04"
+    ],
+    "reason": "execution time limit"
+  },
+  "legal_source": {
+    "url": "https://khzdoe.ir/rha/menu/page/309",
+    "finding": "Official provincial DOE laboratory page lists effluent standard; attached PDF inaccessible. No current numerical limit or permit verified."
+  },
+  "authored": 0,
+  "accepted": 0,
+  "render": "not run",
+  "git_delivery": "pending_no_word_generated"
+}
