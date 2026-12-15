@@ -13,3 +13,6 @@
 این مخزن منبع ورودی و نسخه‌بندی محتواست، نه جایگزین Harness نرم‌افزار. وجود فایل باینری در GitHub به معنی تأیید قابلیت استخراج محتوای آن نیست.
 
 **قاعده تحویل:** فایل واقعی Word هر کتابچه جدید باید در پوشه `booklets/<CODE>/output/` ثبت و صحت نسخه بارگذاری‌شده بررسی شود؛ لینک چت به‌تنهایی کافی نیست. جزئیات در [قرارداد محتوا](docs/CONTENT-CONTRACT.md).
+
+
+**قالب مشترک الزامی:** [Master Template v1.0.0](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE.md). پیش از تولید یا اصلاح هر کتابچه، قرارداد JSON و چهار گیت MT0–MT3 را بخوانید. از [فرم ثبت شواهد انطباق](templates/MASTER-TEMPLATE-CONFORMANCE.example.json) استفاده کنید؛ فرم خالی مدرک قبولی نیست.

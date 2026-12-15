@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "booklet_code": null,
+  "template_id": "DN-COMPETENCY-MASTER",
+  "template_version": "1.0.0",
+  "contract_repository": "mjmadani07-dotcom/DocNova",
+  "contract_commit": null,
+  "reference_or_master_sha256": null,
+  "resolved_renderer_config_sha256": null,
+  "font_availability": [],
+  "native_pack_version": null,
+  "gate_status": {
+    "MT0": {
+      "status": "NOT_RUN",
+      "evidence": [],
+      "findings": []
+    },
+    "MT1": {
+      "status": "NOT_RUN",
+      "evidence": [],
+      "findings": []
+    },
+    "MT2": {
+      "status": "NOT_RUN",
+      "evidence": [],
+      "findings": []
+    },
+    "MT3": {
+      "status": "NOT_RUN",
+      "evidence": [],
+      "findings": []
+    }
+  },
+  "structural_and_style_audit": [],
+  "index_validation": {
+    "status": "NOT_RUN",
+    "entries_checked": 0,
+    "mismatches": null
+  },
+  "page_inspection": {
+    "status": "NOT_RUN",
+    "pages_rendered": null,
+    "pages_inspected": null,
+    "evidence": []
+  },
+  "exceptions": [],
+  "output": {
+    "path": null,
+    "sha256": null,
+    "pages": null,
+    "remote_readback_sha256": null
+  },
+  "native_qa_status": "NOT_RUN",
+  "expert_approval": "NOT_RUN",
+  "note": "Starter evidence form only. Populate with actual values; null and NOT_RUN never count as passing."
+}
