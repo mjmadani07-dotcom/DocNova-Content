@@ -1,13 +1,403 @@
 {
   "schema_version": 1,
   "booklet_code": "D2T2",
-  "status": "NOT_RUN",
-  "form_hashes": [],
-  "draft_previously_opened": null,
-  "started_at": null,
-  "completed_at": null,
-  "queries": [],
-  "sources": [],
-  "gaps": [],
-  "note": "Placeholder only. Record actual search chronology and independently accessed source evidence before reliance on draft. Not a pass."
+  "date": "2026-12-15",
+  "status": "preliminary_web_research_recorded_before_current_draft_open",
+  "policy_commit": "c12c81a1348288826e93815eb40ddb6cb5d1c737",
+  "chronology": [
+    "Inventory filenames and hashes only",
+    "Recovered exact two original standards from D2 (1).zip; read all nonempty paragraphs and table cells",
+    "Derived four steps and fourteen knowledge topics from standards",
+    "Ran independent public web queries and opened 13 source pages",
+    "Persist findings before draft content access"
+  ],
+  "draft_currently_opened": false,
+  "prior_exposure": "Historical D2T2 artifacts exist in Library and archived workspace; not opened in this run. Absolute cross-session blindness not certified.",
+  "form_hashes": [
+    {
+      "role": "competency",
+      "file": "D2T2_فرم_استاندارد_شایستگی.docx",
+      "git_blob": "e2af5404bf24dd1d9248a5add65468814f543e4f",
+      "bytes": 141032,
+      "sha256": "fca4ca537eec2ef020e7d783f9c7a51d625fee0a217530b10a230f0763c292ca",
+      "local_exact": true,
+      "zip_crc": "pass"
+    },
+    {
+      "role": "assessment",
+      "file": "D2T2_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "e02e50d076ea9cee2ea5fd2be73cd9799f1da7bf",
+      "bytes": 136257,
+      "sha256": "33483d3c81d8baa58f84094f9859412d00bf52311917ac2192498055afdaedb5",
+      "local_exact": true,
+      "zip_crc": "pass"
+    }
+  ],
+  "queries": [
+    "EPA QAPP environmental data planning",
+    "USGS field measurements calibration",
+    "EPA wastewater soil and field sample custody",
+    "EPA stationary emissions measurement QA",
+    "EPA data verification and validation",
+    "Eurachem method validation detection uncertainty",
+    "USGS data lifecycle metadata and QC",
+    "Iran 1404/06/27 trusted labs regulation",
+    "OSHA hydrogen sulfide confined space safety"
+  ],
+  "sources": [
+    {
+      "id": "EPA-QAPP",
+      "issuer": "EPA",
+      "url": "https://www.epa.gov/quality/epa-quality-management-tools-projects",
+      "locator": "Oct 2025 guidance index, lines 85–87, 103",
+      "finding": "Systematic project planning and requirements for new/existing environmental data; detailed QAPP not yet read.",
+      "units": [
+        "S01-K01",
+        "S01-K03",
+        "S01-K04"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "USGS-FIELD",
+      "issuer": "USGS",
+      "url": "https://www.usgs.gov/publications/use-multiparameter-instruments-routine-field-measurements",
+      "locator": "2023-11-28, NFM A6.8 abstract, lines 14–18",
+      "finding": "Storage, maintenance, calibration, troubleshooting, measurement and reporting; natural water context; full method link unavailable.",
+      "units": [
+        "S01-K02",
+        "S02-K02",
+        "S03-K03"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EPA-FIELD",
+      "issuer": "EPA",
+      "url": "https://www.epa.gov/quality/quality-system-and-technical-procedures-lsasd-field-branches",
+      "locator": "field procedure index, line 6 and linked topics",
+      "finding": "Official directory of field sampling, measurement and QC procedures; individual approved method must be consulted.",
+      "units": [
+        "S01-K03",
+        "S02-K01",
+        "S02-K02"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EPA-AIR",
+      "issuer": "EPA",
+      "url": "https://www.epa.gov/air-emissions-monitoring-knowledge-base/basic-information-about-air-emissions-monitoring",
+      "locator": "lines 35–49, 51–62",
+      "finding": "Stationary monitoring uses parameter, technique, frequency and averaging period; distinguish continuous and periodic measurements and operational conditions.",
+      "units": [
+        "S01-K01",
+        "S01-K04",
+        "S02-K02"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EPA-COC",
+      "issuer": "EPA",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100QW2L.TXT",
+      "locator": "section 2.4.1, p. 12, lines 994–1034",
+      "finding": "Trace custody, security, transfers, identity and retention of forms; drinking-water emergency context; adapt principles only.",
+      "units": [
+        "S01-K03",
+        "S02-K01",
+        "S02-K03",
+        "S04-K01"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EPA-VALID",
+      "issuer": "EPA",
+      "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1013CPT.TXT",
+      "locator": "EPA-454/B-21-007, Aug 2021, pp. 5–6, lines 488–542",
+      "finding": "Distinguish verification from fitness-for-use validation; QC limits, precision, bias, sensitivity, representativeness, comparability, completeness; qualify rather than force acceptance.",
+      "units": [
+        "S01-K01",
+        "S03-K01",
+        "S03-K02",
+        "S03-K03",
+        "S03-K04"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EURACHEM-MV",
+      "issuer": "Eurachem",
+      "url": "https://www.eurachem.org/index.php/working-groups/3-publications/guides/144-gdmv2014",
+      "locator": "3rd edition 2025, lines 55–80",
+      "finding": "Method validation and verification, sampling, performance characteristics, detection limit and ongoing internal QC; guide overview only.",
+      "units": [
+        "S01-K02",
+        "S02-K01",
+        "S03-K02",
+        "S03-K03"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "EPA-EDD",
+      "issuer": "EPA",
+      "url": "https://www.epa.gov/choose-fish-and-shellfish-wisely/data-verification-reporting-and-validation",
+      "locator": "lines 73–88",
+      "finding": "Preserve original lab submission and add qualification flags and rationale; data schema contains method and unit.",
+      "units": [
+        "S03-K04",
+        "S04-K01",
+        "S04-K02"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "USGS-LIFE",
+      "issuer": "USGS",
+      "url": "https://www.usgs.gov/survey-manual/5026-fundamental-science-practices-scientific-data-management-lifecycle",
+      "locator": "lines 88–98",
+      "finding": "Metadata, documented QA throughout lifecycle, authoritative copies, security and backups.",
+      "units": [
+        "S04-K01",
+        "S04-K03"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "USGS-REVIEW",
+      "issuer": "USGS",
+      "url": "https://www.usgs.gov/data-management/data-quality-assessment-and-review-recommended-practices",
+      "locator": "lines 21–33",
+      "finding": "Track changes, version data, test transformations, flag anomalies and check field notes.",
+      "units": [
+        "S03-K01",
+        "S03-K04",
+        "S04-K02",
+        "S04-K03"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "USGS-QC",
+      "issuer": "USGS",
+      "url": "https://www.usgs.gov/data-management/quality-control-qc-detecting-and-repairing-data-issues-recommended-practices",
+      "locator": "updated 2024-01-02, lines 21–39",
+      "finding": "Quality criteria, tags, integrity during transformation, tracking repairs, QC samples.",
+      "units": [
+        "S03-K01",
+        "S03-K02",
+        "S03-K04",
+        "S04-K02"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "OSHA-H2S",
+      "issuer": "OSHA",
+      "url": "https://www.osha.gov/hydrogen-sulfide/evaluating-controlling-exposure",
+      "locator": "evaluating and controlling exposure, confined-space section",
+      "finding": "Safety screening, trained personnel and permit procedure; no operational exposure limits asserted.",
+      "units": [
+        "S01-K04",
+        "S02-K01"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "preliminary independent technical evidence; no blanket Iranian legal applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    },
+    {
+      "id": "IR-1404",
+      "issuer": "Iranian cabinet decision (secondary reproduction)",
+      "url": "https://hoghogh.ai/circulars/c-b8638e8d",
+      "locator": "1404/06/27, arts 1–4, lines 14–79",
+      "finding": "Definitions, trusted/partner lab roles, self-reporting and calibration oversight; primary official consolidated text and site applicability still unverified.",
+      "units": [
+        "S01-K01",
+        "S01-K02",
+        "S02-K02",
+        "S04-K01",
+        "S04-K03"
+      ],
+      "access": "opened webpage/HTML text",
+      "disposition": "provisional legal lead; not authoritative applicability",
+      "permission": "publicly accessible; paraphrase and cite, no indiscriminate republication"
+    }
+  ],
+  "coverage": [
+    {
+      "id": "S01-K01",
+      "title": "ساختار برنامه ریزی پایش و اجزای هر فعالیت اندازه‌گیری",
+      "source_ids": [
+        "EPA-QAPP",
+        "EPA-AIR",
+        "EPA-VALID",
+        "IR-1404"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S01-K02",
+      "title": "اصول عملکرد، دامنه و کالیبراسیون تجهیزات پایش محیط زیستی",
+      "source_ids": [
+        "USGS-FIELD",
+        "EURACHEM-MV",
+        "IR-1404"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S01-K03",
+      "title": "نیازمندی‌های جمع آوری داده، نمونه‌برداری",
+      "source_ids": [
+        "EPA-QAPP",
+        "EPA-FIELD",
+        "EPA-COC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S01-K04",
+      "title": "اثر شرایط محیطی و عملیاتی بر اعتبار پایش",
+      "source_ids": [
+        "EPA-QAPP",
+        "EPA-AIR",
+        "OSHA-H2S"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S02-K01",
+      "title": "روش های استاندارد نمونه‌برداری",
+      "source_ids": [
+        "EPA-FIELD",
+        "EPA-COC",
+        "EURACHEM-MV",
+        "OSHA-H2S"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S02-K02",
+      "title": "روش های اندازه گیری پارامترهای محیط زیستی",
+      "source_ids": [
+        "USGS-FIELD",
+        "EPA-FIELD",
+        "EPA-AIR",
+        "IR-1404"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S02-K03",
+      "title": "اصول نگهداری، انتقال و آماده سازی نمونه ها",
+      "source_ids": [
+        "EPA-COC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S03-K01",
+      "title": "ابعاد کیفیت داده شامل کامل‌بودن، صحت و سازگاری",
+      "source_ids": [
+        "EPA-VALID",
+        "USGS-REVIEW",
+        "USGS-QC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S03-K02",
+      "title": "معیارهای پذیرش کنترل کیفیت و حدود هشدار",
+      "source_ids": [
+        "EPA-VALID",
+        "EURACHEM-MV",
+        "USGS-QC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S03-K03",
+      "title": "حد تشخیص، عدم قطعیت و اثر کالیبراسیون بر اعتبار",
+      "source_ids": [
+        "USGS-FIELD",
+        "EPA-VALID",
+        "EURACHEM-MV"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S03-K04",
+      "title": "اصول یکپارچگی داده و مدیریت داده نامعتبر",
+      "source_ids": [
+        "EPA-VALID",
+        "EPA-EDD",
+        "USGS-REVIEW",
+        "USGS-QC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S04-K01",
+      "title": "ساختار پایگاه داده و قواعد ثبت داده محیط‌زیستی",
+      "source_ids": [
+        "EPA-COC",
+        "EPA-EDD",
+        "USGS-LIFE",
+        "IR-1404"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S04-K02",
+      "title": "تمیز سازی داده",
+      "source_ids": [
+        "EPA-EDD",
+        "USGS-REVIEW",
+        "USGS-QC"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    },
+    {
+      "id": "S04-K03",
+      "title": "کنترل دسترسی، نسخه و نگهداری سوابق",
+      "source_ids": [
+        "USGS-LIFE",
+        "USGS-REVIEW",
+        "IR-1404"
+      ],
+      "status": "preliminary_mapped_not_final_adequacy"
+    }
+  ],
+  "gaps": [
+    "Primary current Iranian regulation/implementing instructions and site-specific permits not verified",
+    "Parameter-specific approved methods, preservation temperatures/holding times, instrument acceptance limits and current official legal criteria need targeted verification",
+    "Some official pages are abstracts/indexes, not full normative method texts",
+    "Historical exposure cannot be ruled out; no draft content opened in current run"
+  ],
+  "native_qa": "not run",
+  "input_commit": "14b81e677c09b84e1e7c33b59c9bb0835b2e9eef"
 }

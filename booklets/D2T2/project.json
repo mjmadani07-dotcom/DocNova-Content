@@ -1,16 +1,42 @@
 {
   "schema_version": 1,
   "booklet_code": "D2T2",
-  "title": null,
-  "title_status": "awaiting_actual_standards",
+  "title": "اجرای برنامه پایش و صحت‌سنجی داده‌های محیط‌زیستی",
+  "title_status": "verified_against_two_exact_original_standards",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
+  "stage": "pre_draft_web_research_recorded",
   "expected_input_roles": [
     "competency",
     "assessment",
     "draft"
   ],
-  "inputs": [],
+  "inputs": [
+    {
+      "role": "competency",
+      "file": "D2T2_فرم_استاندارد_شایستگی.docx",
+      "git_blob": "e2af5404bf24dd1d9248a5add65468814f543e4f",
+      "bytes": 141032,
+      "sha256": "fca4ca537eec2ef020e7d783f9c7a51d625fee0a217530b10a230f0763c292ca",
+      "local_exact": true,
+      "zip_crc": "pass"
+    },
+    {
+      "role": "assessment",
+      "file": "D2T2_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "e02e50d076ea9cee2ea5fd2be73cd9799f1da7bf",
+      "bytes": 136257,
+      "sha256": "33483d3c81d8baa58f84094f9859412d00bf52311917ac2192498055afdaedb5",
+      "local_exact": true,
+      "zip_crc": "pass"
+    },
+    {
+      "role": "draft",
+      "file": "D2T2-review-2.2.docx",
+      "git_blob": "af9c78f6e8b623d021a900757fb6d07c6c252d37",
+      "bytes": 156142,
+      "content_opened": false
+    }
+  ],
   "target_collection_average_pages": 80,
   "template": {
     "id": "DN-COMPETENCY-MASTER",
@@ -20,12 +46,14 @@
   },
   "agent_overlay": {
     "url": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md",
-    "commit": "22f14b8fdc3f84c1a6b0d7bf188bf19c58182198"
+    "commit": "c12c81a1348288826e93815eb40ddb6cb5d1c737"
   },
   "pre_draft_research": {
-    "status": "NOT_RUN",
+    "status": "preliminary_web_research_recorded_before_current_draft_open",
+    "source_count": 13,
+    "units_mapped": 14,
     "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
-    "policy": "independent standards-based public web research before reliance on draft; no invented evidence"
+    "draft_opened": false
   },
   "historical_workspace": "D2T2 exists in inherited archived Harness; inspect actual prior outputs and checkpoints, do not overwrite, infer structure or reuse without verified authorization and revision mode",
   "github_delivery": {
@@ -34,5 +62,15 @@
     "status": "pending_no_word_generated"
   },
   "native_harness_status": "NOT_RUN",
-  "note": "Content archive scaffold only; native project schema and title must be derived from actual standards."
+  "note": "Content archive scaffold only; native project schema and title must be derived from actual standards.",
+  "requirements": {
+    "steps": 4,
+    "knowledge": 14,
+    "skills": 14,
+    "performance": 12,
+    "attitudes": 5,
+    "safety": 3,
+    "environment": 3
+  },
+  "input_commit": "14b81e677c09b84e1e7c33b59c9bb0835b2e9eef"
 }

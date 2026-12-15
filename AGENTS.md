@@ -27,3 +27,7 @@ Master v1.0.1 restores original B Lotus and Times New Roman, 13/11 pt body, 1.20
 
 
 2026-12-15 — D2T2 selected by owner. Awaiting original competency/assessment/draft under booklets/D2T2/inputs. Mandatory [Harness agent overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md) and Master Template v1.0.1 apply. Standards-based independent public web research before reliance on draft; actual web access/evidence separate from native lexical retrieval. Preserve inherited D2T2 history; do not infer title/units or claim native execution.
+
+
+## Strict PD0 — explicit owner directive
+Read the current software HARNESS-AGENT-OVERLAY.md. Before opening/parsing any author draft, read only exact standards, perform independent web research for all knowledge topics, and persist dated PRE-DRAFT-RESEARCH.json and INDEPENDENT-ANALYSIS.md. No 'where feasible' exception; if insufficient web evidence, stop before draft access. Prior exposure must be disclosed. No offline substitution without explicit owner-approved exception. Agent governance, not automated native enforcement.
