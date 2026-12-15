@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T3",
+  "title_status": "awaiting_verified_inputs",
+  "pack": "competency-training",
+  "stage": "awaiting_inputs",
+  "inputs": [],
+  "knowledge_base": "../../knowledge-base",
+  "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T3",
+  "target_collection_average_pages": 80,
+  "delivery_target": "approximately 80 rendered pages with substantive content, verified layout",
+  "execution_policy": "continue all feasible stages without unnecessary confirmation; record genuine blockers, actual reviews and release status; no fabricated human approval",
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T3 on 2026-12-15."
+}
