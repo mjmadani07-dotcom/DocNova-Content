@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "classification": "complete working educational review preview; not accepted Harness candidate or approved publication",
+  "file": "D1T4-Review.docx",
+  "bytes": 444953,
+  "sha256": "1e46c91ad6f5295da283e87bde5f3cd385f51950b23914b5ad7276a4c29c76ab",
+  "location": "conversation attachment",
+  "pages": 77,
+  "manuscript_whitespace_words": 21641,
+  "tables": 42,
+  "figures": 4,
+  "chapters": 3,
+  "knowledge_units": 7,
+  "appendices": 4,
+  "index_entries": {
+    "contents": 19,
+    "tables": 42,
+    "figures": 4,
+    "appendices": 4
+  },
+  "verification": {
+    "native_booklet_preflight": "passed",
+    "native_booklet_renderer": "executed successfully for review preview; not formal candidate/global QA",
+    "docx_zip_integrity": "passed",
+    "rendered_pdf_pages": 77,
+    "visual_review": "all pages reviewed in contact sheets; four figure pages and selected appendix pages inspected at higher resolution; not complete page-by-page full-size signoff",
+    "editorial": "one contributor credit in front matter; same table design across body and appendix; static index page numbers mapped to rendered PDF; update if reflow occurs"
+  },
+  "source_visuals": "Four original images inventoried. Organization mark omitted pending rights, gas flow redrawn, two risk matrices replaced by unified original learning example. Additional original RCA and trend graphics.",
+  "source_tables": "19 source table headings/sample rows previously examined. 42 output tables generated; complete row-level reconciliation not established.",
+  "harness_state": "Previous real unit review: S01-K01 revise (22 findings); six prepared pending. All seven written in separate preview, no new native unit review or candidate/global QA pass.",
+  "limitations": [
+    "Exact original DOCX files not bound to local runtime; verified clause extracts and limited draft extracts used.",
+    "Full source-table reconciliation, legal applicability, expert approval and complete full-scale visual review pending.",
+    "Actual binary GitHub upload/readback not completed: available connector accepts base64 string, not direct container artifact reference."
+  ],
+  "review_source_archive": {
+    "filename": "D1T4-Review-Source.zip",
+    "bytes": 828918,
+    "sha256": "65fc2aed494c30910e6f1cc2127d082e37bdf659c378cfa7758d32edee3f3c5c",
+    "contents": "review manuscript, figures, configuration, index mapping, Word preview; separate from native Harness checkpoint 01"
+  }
+}

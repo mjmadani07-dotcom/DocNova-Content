@@ -4,7 +4,7 @@
   "title": "شناسایی و ارزشیابی جنبه‌ها و پیامدهای محیط‌زیستی",
   "title_status": "verified_from_three_original_main_xml_documents",
   "pack": "competency-training",
-  "stage": "native_2_3_first_unit_review_revise_remaining_prepared",
+  "stage": "complete_word_review_preview_rendered_native_unit_and_global_qa_pending",
   "inputs": [
     {
       "file": "شایستگی D1T4-2.docx",
@@ -43,7 +43,7 @@
     "destination": "booklets/D1T4/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "pending_no_word_generated"
+    "status": "word_generated_conversation_attachment_remote_binary_pending"
   },
   "execution_policy": "Read actual original forms and draft; verify identity and content; use real current DocNova Harness; inventory and reconcile source tables and media; apply mandatory learner-ready editorial and visual gate in AGENTS.md; record genuine QA and blockers.",
   "note": "Archive manifest only, not Harness runtime schema. Owner selected D1T4 on 2026-12-15.",
@@ -64,7 +64,7 @@
     "شرح اولیه مراحل در CS با جدول تفصیلی متفاوت است؛ جدول تفصیلی هم‌راستا با AS و درفت مبنا قرار گرفت؛ نیاز به تأیید مرجع تدوین.",
     "کد و تاریخ تصویب و اعتبار تکمیل نشده؛ استاندارد عملکرد CS خالی است؛ AS دارای استاندارد عملکرد است.",
     "نسخه قابل اعمال ISO 14001، روش اجرایی مصوب سازمان و ضوابط قانونی نیازمند احراز هستند.",
-    "بازبینی واقعی چهار تصویر و تطبیق ۱۹ جدول هنوز انجام نشده است."
+    "چهار تصویر تعیین تکلیف شده‌اند؛ تطبیق سطر به سطر ۱۹ جدول و احراز مجوز نشان سازمانی باقی است."
   ],
   "checkpoint": {
     "filename": "DocNova-D1T4-Harness-checkpoint-01.zip",
@@ -74,5 +74,48 @@
     "state_sha256": "2f90a4882c9b4fc6ad99fbdb1d6cce5810a5d9e2d73897791d510acb2fea9e1e",
     "location": "conversation artifact / Library when available; not GitHub binary"
   },
-  "word_generated": false
+  "word_generated": true,
+  "review_preview": {
+    "date": "2026-12-15",
+    "classification": "complete working educational review preview; not accepted Harness candidate or approved publication",
+    "file": "D1T4-Review.docx",
+    "bytes": 444953,
+    "sha256": "1e46c91ad6f5295da283e87bde5f3cd385f51950b23914b5ad7276a4c29c76ab",
+    "location": "conversation attachment",
+    "pages": 77,
+    "manuscript_whitespace_words": 21641,
+    "tables": 42,
+    "figures": 4,
+    "chapters": 3,
+    "knowledge_units": 7,
+    "appendices": 4,
+    "index_entries": {
+      "contents": 19,
+      "tables": 42,
+      "figures": 4,
+      "appendices": 4
+    },
+    "verification": {
+      "native_booklet_preflight": "passed",
+      "native_booklet_renderer": "executed successfully for review preview; not formal candidate/global QA",
+      "docx_zip_integrity": "passed",
+      "rendered_pdf_pages": 77,
+      "visual_review": "all pages reviewed in contact sheets; four figure pages and selected appendix pages inspected at higher resolution; not complete page-by-page full-size signoff",
+      "editorial": "one contributor credit in front matter; same table design across body and appendix; static index page numbers mapped to rendered PDF; update if reflow occurs"
+    },
+    "source_visuals": "Four original images inventoried. Organization mark omitted pending rights, gas flow redrawn, two risk matrices replaced by unified original learning example. Additional original RCA and trend graphics.",
+    "source_tables": "19 source table headings/sample rows previously examined. 42 output tables generated; complete row-level reconciliation not established.",
+    "harness_state": "Previous real unit review: S01-K01 revise (22 findings); six prepared pending. All seven written in separate preview, no new native unit review or candidate/global QA pass.",
+    "limitations": [
+      "Exact original DOCX files not bound to local runtime; verified clause extracts and limited draft extracts used.",
+      "Full source-table reconciliation, legal applicability, expert approval and complete full-scale visual review pending.",
+      "Actual binary GitHub upload/readback not completed: available connector accepts base64 string, not direct container artifact reference."
+    ],
+    "review_source_archive": {
+      "filename": "D1T4-Review-Source.zip",
+      "bytes": 828918,
+      "sha256": "65fc2aed494c30910e6f1cc2127d082e37bdf659c378cfa7758d32edee3f3c5c",
+      "contents": "review manuscript, figures, configuration, index mapping, Word preview; separate from native Harness checkpoint 01"
+    }
+  }
 }
