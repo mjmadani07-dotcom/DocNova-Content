@@ -1,0 +1,27 @@
+{
+  "environment": "independent ChatGPT Linux workspace; restored user Library DocForge-Codex-Starter + original Update-2.2 and Update-2.3 using their hash-checking apply_update.py without overrides; Windows runtime not accessed or changed",
+  "pack": "competency-training 2.3",
+  "source_commit": "d9690b3adb0231bfbf8fdec786d89c535c808f55",
+  "validator": "docforge.competency.validate_allocation",
+  "validator_module_sha256": "8edd18d5afee24dc6ac26b08adc27e6be5b8a7b7e93805ef758639f0b3e2fd06",
+  "plan_git_blob": "ea4891fc7cd5de02bb639816d4729fd2705d3ee6",
+  "plan_sha256": "2f82beffd2e437cd2bace77f68e6e2a230923f7976bcc045fa2517729516acd8",
+  "allocation_git_blob_expected": "47d7a713640ad41f1de5a0402f20bbd62b6f0002",
+  "allocation_sha256_expected": "6bb2f9e5e3370a694363c1c0442a4c7811165e421c98158e33528972929c2e39",
+  "units": 8,
+  "requirements": 40,
+  "status": "pass on archived engine",
+  "negative_control": "Unallocated requirements: C01-01",
+  "targeted_tests": {
+    "competency_sources": 18,
+    "codex_workspace": 6,
+    "passed": 24
+  },
+  "full_regression": "timed out; not passed",
+  "live_harness_init": "not run",
+  "remaining": [
+    "Authorized source dispositions and research preflight",
+    "Actual prepare/review/assembly/render and QA",
+    "Windows parity, integration and installer unverified"
+  ]
+}
