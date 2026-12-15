@@ -1,14 +1,42 @@
 {
   "schema_version": 1,
   "booklet_code": "D1T3",
-  "title_status": "awaiting_verified_inputs",
+  "title_status": "verified_from_both_forms",
   "pack": "competency-training",
-  "stage": "awaiting_inputs",
-  "inputs": [],
+  "stage": "unit_review_in_progress_independent_archive",
+  "inputs": [
+    {
+      "file": "شایستگی D1T3-2.docx",
+      "role": "competency",
+      "bytes": 141123,
+      "blob": "933827010c56ecee9485c35e0c11902c101e8694",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D1T3_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "bytes": 135764,
+      "blob": "f08e9021a49c749a54a398c53d5ef13ed7910cf2",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D1T3-alahverdi.docx",
+      "role": "exclude_mismatched_booklet",
+      "bytes": 581816,
+      "blob": "c8822005ea8da807081931df9562a8795e43d57a",
+      "document_xml_crc_verified": true,
+      "actual_title": "شناسایی و ارزشیابی جنبه‌ها و پیامدهای محیط‌زیستی",
+      "actual_code": "L4D1T4"
+    }
+  ],
   "knowledge_base": "../../knowledge-base",
   "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T3",
   "target_collection_average_pages": 80,
   "delivery_target": "approximately 80 rendered pages with substantive content, verified layout",
   "execution_policy": "continue all feasible stages without unnecessary confirmation; record genuine blockers, actual reviews and release status; no fabricated human approval",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T3 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T3 on 2026-12-15.",
+  "title": "نظارت بر الزامات محیط زیستی آلودگی هوا",
+  "source_commit": "6b6aa916db079289790da2f28e32cfdf3ba3f2a7",
+  "acceptance": "plan_validated_9_prepared_first_unit_revise_wrong_draft_excluded",
+  "latest_checkpoint": "DocNova-D1T3-Harness-checkpoint-01.zip"
 }

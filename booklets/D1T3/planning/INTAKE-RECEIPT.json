@@ -1,0 +1,28 @@
+{
+  "source_commit": "6b6aa916db079289790da2f28e32cfdf3ba3f2a7",
+  "inputs": [
+    {
+      "file": "شایستگی D1T3-2.docx",
+      "role": "competency",
+      "bytes": 141123,
+      "blob": "933827010c56ecee9485c35e0c11902c101e8694",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D1T3_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "bytes": 135764,
+      "blob": "f08e9021a49c749a54a398c53d5ef13ed7910cf2",
+      "document_xml_crc_verified": true
+    },
+    {
+      "file": "D1T3-alahverdi.docx",
+      "role": "exclude_mismatched_booklet",
+      "bytes": 581816,
+      "blob": "c8822005ea8da807081931df9562a8795e43d57a",
+      "document_xml_crc_verified": true,
+      "actual_title": "شناسایی و ارزشیابی جنبه‌ها و پیامدهای محیط‌زیستی",
+      "actual_code": "L4D1T4"
+    }
+  ]
+}

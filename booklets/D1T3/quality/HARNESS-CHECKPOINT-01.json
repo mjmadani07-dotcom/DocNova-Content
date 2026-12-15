@@ -1,0 +1,27 @@
+{
+  "source_commit": "6b6aa916db079289790da2f28e32cfdf3ba3f2a7",
+  "archive": "DocNova-D1T3-Harness-checkpoint-01.zip",
+  "archive_sha256": "b2b6eb71ebdb43ec572bc00ad474348531bffda98c1ff80cd5a2b0bb77e934e3",
+  "archive_files": 100,
+  "archive_location": "Generated conversation artifact; retrieve from Library by exact filename; binary not committed",
+  "engine": "original restored competency-training 2.3, independent Linux",
+  "plan_sha256": "e30a0b2015fb003610872ba3bc4418b3688e114d44cf90eb5656b08321182057",
+  "allocation_sha256": "c202493b810bcecacb3f3e571412de22ecdb2fb76198c1daf9402ec9e7c7dbac",
+  "state_sha256": "5f8a9a7c243aaac13f100f65da7f61c814bba040857afaaccdcae69a79417b62",
+  "units": 9,
+  "requirements": 41,
+  "negative_control": "Unallocated requirements: C03-02",
+  "prepared": 9,
+  "reference_notes": 16,
+  "theory_word_target": 18200,
+  "target_pages": 80,
+  "first_draft": {
+    "unit": "S01-K01",
+    "status": "revise",
+    "words": 2397,
+    "sha256": "384d64a8d72e1a9aff5481043db4eb90159f703f0f6b6ae57eb2098bfdc43dc9",
+    "review": "Actual model review: direct health evidence and final citation definitions need improvement. Structural and word-depth machine checks passed, but semantic review rejected."
+  },
+  "other_units": "8 pending, all prepared",
+  "input_limitation": "Originals CRC-verified document.xml via native GitHub; local CS/AS core-clause transcriptions, not binary originals. Draft excluded: actual code L4D1T4. No private KB binary selected. Current official air limits, global QA and render not completed."
+}
