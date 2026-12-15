@@ -23,3 +23,8 @@
 [بارگذاری سه ورودی اصلی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D2T1/inputs)
 
 فرم شایستگی، فرم ارزشیابی و پیش‌نویس اولیه را با نام اصلی بارگذاری کنید. عنوان پس از بررسی محتوا تعیین می‌شود.
+
+## کتابچه D3T3
+[بارگذاری سه ورودی اصلی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D3T3/inputs)
+
+فرم شایستگی، فرم ارزشیابی و پیش‌نویس اولیه را با نام اصلی بارگذاری کنید. عنوان پس از بررسی محتوا تعیین می‌شود.
