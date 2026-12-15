@@ -1,0 +1,80 @@
+{
+  "archive": "DocNova-D1T2-Harness-checkpoint-cycle2.zip",
+  "archive_location": "Generated conversation artifact; not committed to GitHub; recover by exact filename through Library if available",
+  "archive_sha256": "93085df6f55d32f254072639a684d15e2128f84cd6a2c6c9832d53d1738000d9",
+  "files": 153,
+  "preview": "D1T2-eight-units-review-draft-cycle2.md",
+  "preview_sha256": "f7c5eb26c9cea3854b1d99494e813da7f70e184b0667644078506f0a3f386c68",
+  "previous_archive_sha256": "81995319b567f396edb30da00dc7d82ce34bd450375c1a3e5f2cbc547ddf555c",
+  "engine_pack_sha256": "befa3fa89e32477dce81227e951b188e9282cc26b2283de69f7d1beed82a9bdd",
+  "state_sha256": "9f30c18cc891b126d580be32c30cdeb549882fd127572173d356b0957d4a6173",
+  "state_binding_verified": true,
+  "commands": [
+    "archive-checkpoint on independent copy (2 preserved archives)",
+    "init",
+    "prepare x8",
+    "prepare-review x8",
+    "review x8",
+    "status"
+  ],
+  "units": [
+    {
+      "id": "S01-K01",
+      "status": "needs_expert",
+      "words": 1317,
+      "draft_sha256": "cc81ff089f3b71d60720f0f97f3a46135685d5ab812bd59338616eec715f93f4",
+      "attempts": 1
+    },
+    {
+      "id": "S01-K02",
+      "status": "needs_expert",
+      "words": 1452,
+      "draft_sha256": "a8cc04f59d5ca346860b1d0331fb50a316808fa4fdbf8c9593ee66cc40fa48c1",
+      "attempts": 1
+    },
+    {
+      "id": "S01-K03",
+      "status": "needs_expert",
+      "words": 1982,
+      "draft_sha256": "a77aa51ec659afcc8993e722f40669f0a4977404c40e5e3fb0b6943471598c94",
+      "attempts": 1
+    },
+    {
+      "id": "S02-K01",
+      "status": "revise",
+      "words": 1233,
+      "draft_sha256": "76f0d3f29592a75dda17bef0aa2a6b4db150a65da520cd030667b858ec10251e",
+      "attempts": 1
+    },
+    {
+      "id": "S02-K02",
+      "status": "revise",
+      "words": 998,
+      "draft_sha256": "15183810a5d661dd0f0eb8509e1dcdf5d8336bd4381da93417fb818169323afb",
+      "attempts": 1
+    },
+    {
+      "id": "S02-K03",
+      "status": "needs_expert",
+      "words": 1024,
+      "draft_sha256": "c7ca98f9891bf67bb23634febaf2f5da31fd2214a37de9b156a757af3f307325",
+      "attempts": 1
+    },
+    {
+      "id": "S03-K01",
+      "status": "revise",
+      "words": 1495,
+      "draft_sha256": "b0e3e678a985a9333e76259f1abc34241ea5a76bb3f1aea50341ba1b630ce42b",
+      "attempts": 1
+    },
+    {
+      "id": "S03-K02",
+      "status": "revise",
+      "words": 1593,
+      "draft_sha256": "91fe3adadadb9a3e7c8e354014cb1e2618cdf13c877ad6a6cd4bba3d4460588b",
+      "attempts": 1
+    }
+  ],
+  "total_words": 11094,
+  "limitations": "No expert approval, global QA, assembly or Word render. Four revise units: K21 and K22 official legal source and version, K31 official limits and decision rules, K32 direct sampling methods QA/QC and safety. No organizational KB selected. Verified core clause CS/AS extracts, original draft. Added limited public notes EPA-RISK, IFC-LAND, EIA-GAS, IFC-GTL, OSHA-HC; IUPAC unavailable/not used. Windows and original engine unchanged."
+}

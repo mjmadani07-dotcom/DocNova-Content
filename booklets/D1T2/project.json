@@ -3,7 +3,7 @@
   "booklet_code": "D1T2",
   "title_status": "verified_from_both_forms",
   "pack": "competency-training",
-  "stage": "unit_review_in_progress_independent_archive",
+  "stage": "unit_review_in_progress_independent_archive_cycle2",
   "inputs": [
     {
       "role": "competency",
@@ -26,9 +26,9 @@
   ],
   "knowledge_base": "../../knowledge-base",
   "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T2",
-  "acceptance": "plan_validated_one_unit_model_review_pass_two_revise_no_expert",
+  "acceptance": "eight_units_drafted_four_model_review_pass_four_revise_no_expert",
   "note": "Archive manifest only; not the actual Harness project schema.",
   "title": "نظارت بر الزامات محیط زیستی آلودگی خاک",
   "source_commit": "f757eb54479ad921dac1ef36c90e9ca255a7ad22",
-  "latest_checkpoint": "DocNova-D1T2-Harness-checkpoint-2026-12-15.zip"
+  "latest_checkpoint": "DocNova-D1T2-Harness-checkpoint-cycle2.zip"
 }
