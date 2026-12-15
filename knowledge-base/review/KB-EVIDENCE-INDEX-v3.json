@@ -1,0 +1,3282 @@
+{
+  "date": "2026-12-15",
+  "source_baseline": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "previous_index_blob": "0dd66707a2883779cefd14f2b0c871e60a017084",
+  "scope": "110/110 source records matched by blob, all have targeted main-story reading and documented locator and generalized finding; 8 previous and 102 current; not full document review",
+  "counts": {
+    "inventory": 110,
+    "screened": 110,
+    "targeted_review": 110,
+    "full_review_certified": 0
+  },
+  "topic_family_counts": {
+    "آموزش و ذی‌نفعان": 4,
+    "پسماند": 78,
+    "پایش و انتشار": 7,
+    "جنبه‌ها و الزامات": 7,
+    "خاک، نشت و آمادگی اضطراری": 5,
+    "ممیزی و اقدامات اصلاحی": 2,
+    "فضای سبز": 5,
+    "بهره‌وری منابع": 2
+  },
+  "booklet_candidate_index": {
+    "D3T1": [
+      "KB-001",
+      "KB-005",
+      "KB-010",
+      "KB-012",
+      "KB-016",
+      "KB-019",
+      "KB-022",
+      "KB-025",
+      "KB-029",
+      "KB-031",
+      "KB-048",
+      "KB-049",
+      "KB-055",
+      "KB-066",
+      "KB-070",
+      "KB-085",
+      "KB-086",
+      "KB-098",
+      "KB-103",
+      "KB-107",
+      "KB-108",
+      "KB-109"
+    ],
+    "D3T3": [
+      "KB-001",
+      "KB-005",
+      "KB-006",
+      "KB-007",
+      "KB-008",
+      "KB-009",
+      "KB-010",
+      "KB-011",
+      "KB-012",
+      "KB-014",
+      "KB-015",
+      "KB-017",
+      "KB-023",
+      "KB-025",
+      "KB-026",
+      "KB-028",
+      "KB-030",
+      "KB-044",
+      "KB-049",
+      "KB-061",
+      "KB-078",
+      "KB-110"
+    ],
+    "D1T5": [
+      "KB-002",
+      "KB-006",
+      "KB-011",
+      "KB-016",
+      "KB-018",
+      "KB-019",
+      "KB-020",
+      "KB-021",
+      "KB-023",
+      "KB-024",
+      "KB-029",
+      "KB-030",
+      "KB-031",
+      "KB-032",
+      "KB-033",
+      "KB-034",
+      "KB-035",
+      "KB-036",
+      "KB-037",
+      "KB-038",
+      "KB-039",
+      "KB-040",
+      "KB-041",
+      "KB-042",
+      "KB-043",
+      "KB-045",
+      "KB-046",
+      "KB-047",
+      "KB-050",
+      "KB-051",
+      "KB-052",
+      "KB-053",
+      "KB-054",
+      "KB-055",
+      "KB-056",
+      "KB-057",
+      "KB-058",
+      "KB-059",
+      "KB-060",
+      "KB-061",
+      "KB-062",
+      "KB-063",
+      "KB-064",
+      "KB-065",
+      "KB-066",
+      "KB-067",
+      "KB-068",
+      "KB-069",
+      "KB-071",
+      "KB-072",
+      "KB-073",
+      "KB-074",
+      "KB-075",
+      "KB-076",
+      "KB-077",
+      "KB-079",
+      "KB-080",
+      "KB-081",
+      "KB-082",
+      "KB-083",
+      "KB-084",
+      "KB-086",
+      "KB-087",
+      "KB-088",
+      "KB-089",
+      "KB-090",
+      "KB-091",
+      "KB-092",
+      "KB-093",
+      "KB-094",
+      "KB-095",
+      "KB-096",
+      "KB-097",
+      "KB-099",
+      "KB-100",
+      "KB-101",
+      "KB-102",
+      "KB-103",
+      "KB-104",
+      "KB-105",
+      "KB-106",
+      "KB-108"
+    ],
+    "D1T3": [
+      "KB-003",
+      "KB-004",
+      "KB-006",
+      "KB-008",
+      "KB-022",
+      "KB-025",
+      "KB-027",
+      "KB-048",
+      "KB-055",
+      "KB-061",
+      "KB-070",
+      "KB-085",
+      "KB-098",
+      "KB-109"
+    ],
+    "D2T2": [
+      "KB-003",
+      "KB-004",
+      "KB-008",
+      "KB-022",
+      "KB-025",
+      "KB-027",
+      "KB-034",
+      "KB-048",
+      "KB-053",
+      "KB-088",
+      "KB-092",
+      "KB-099"
+    ],
+    "D2T4": [
+      "KB-003",
+      "KB-004",
+      "KB-008",
+      "KB-014",
+      "KB-016",
+      "KB-018",
+      "KB-021",
+      "KB-022",
+      "KB-024",
+      "KB-025",
+      "KB-027",
+      "KB-031",
+      "KB-034",
+      "KB-038",
+      "KB-045",
+      "KB-047",
+      "KB-048",
+      "KB-053",
+      "KB-058",
+      "KB-064",
+      "KB-071",
+      "KB-075",
+      "KB-080",
+      "KB-099",
+      "KB-101",
+      "KB-107",
+      "KB-108"
+    ],
+    "D2T1": [
+      "KB-005",
+      "KB-006",
+      "KB-008",
+      "KB-009",
+      "KB-012",
+      "KB-014",
+      "KB-017",
+      "KB-019",
+      "KB-021",
+      "KB-025",
+      "KB-026",
+      "KB-028",
+      "KB-029",
+      "KB-030",
+      "KB-032",
+      "KB-044",
+      "KB-061",
+      "KB-071",
+      "KB-075",
+      "KB-080",
+      "KB-103",
+      "KB-110"
+    ],
+    "D1T1": [
+      "KB-006",
+      "KB-012",
+      "KB-022",
+      "KB-048",
+      "KB-061"
+    ],
+    "D1T4": [
+      "KB-006",
+      "KB-009",
+      "KB-017",
+      "KB-026",
+      "KB-028",
+      "KB-044",
+      "KB-055",
+      "KB-061",
+      "KB-070",
+      "KB-085",
+      "KB-098",
+      "KB-109"
+    ],
+    "D1T2": [
+      "KB-007",
+      "KB-013",
+      "KB-015",
+      "KB-019",
+      "KB-030",
+      "KB-032",
+      "KB-078",
+      "KB-110"
+    ],
+    "D2T3": [
+      "KB-007",
+      "KB-012",
+      "KB-013",
+      "KB-014",
+      "KB-015",
+      "KB-035",
+      "KB-044",
+      "KB-078",
+      "KB-110"
+    ]
+  },
+  "records": [
+    {
+      "id": "KB-001",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-001-REV00.doc",
+      "blob": "4f781f3375a59f07addc0eb37e79dcf7625b22fb",
+      "format": "doc",
+      "bytes": 239616,
+      "topic": "آموزش محیط‌زیست",
+      "topic_family": "آموزش و ذی‌نفعان",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52، 56، 71، 78–80",
+      "generalized_finding": "چرخه نیازسنجی تا سنجش اثربخشی آموزش و نظارت بر آموزش پیمانکار؛ نقش‌های آموزش و HSE تفکیک شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-002",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-002-REV00.doc",
+      "blob": "18bfd4dda21c8caf92ea9823c520074274bffdf5",
+      "format": "doc",
+      "bytes": 271360,
+      "topic": "مدیریت لامپ حاوی جیوه",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 53، 62–65",
+      "generalized_finding": "زنجیره تفکیک، نگهداری، حمل و مدیریت مجاز با نظارت بر پیمانکار؛ فناوری امحای خاص سند نسخه عمومی نیست.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-003",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-001-REV00.doc",
+      "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+      "format": "doc",
+      "bytes": 1853440,
+      "topic": "پایش هوای محیط پذیرنده",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 55–65",
+      "generalized_finding": "پایش محیط پذیرنده در پیرامون تأسیسات برای کنترل و بهبود عملکرد؛ تمایز با اندازه‌گیری خروجی دودکش. طراحی ایستگاه نیازمند مطالعه بیشتر است.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-004",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-002-REV00.doc",
+      "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+      "format": "doc",
+      "bytes": 400896,
+      "topic": "برنامه پایش محیط‌زیستی",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 61–74",
+      "generalized_finding": "تفکیک داده‌های فرایندی خروجی، کیفیت محیط پذیرنده و شرایط هواشناسی؛ ثبت داده در سامانه پایش، با لزوم بررسی کامل طراحی و موقعیت حسگر.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-005",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+      "format": "doc",
+      "bytes": 196096,
+      "topic": "ارتباط با ذی‌نفعان محیط‌زیستی",
+      "topic_family": "آموزش و ذی‌نفعان",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "مسئولیت پاسخگویی واحدهای دارای اثر محیط‌زیستی و ثبت و بررسی شکایت و پیشنهاد؛ مسیر سازمانی محلی تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D2T1",
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-006",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-005-REV01.doc",
+      "blob": "aefcebf02db6fbcf56e9b8436d2202b83cab2ece",
+      "format": "doc",
+      "bytes": 314880,
+      "topic": "شناسایی الزامات قانونی و سایر الزامات",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–50",
+      "generalized_finding": "پوشش فعالیت، محصول و خدمت در شناسایی الزامات و مشارکت واحدهای مرتبط با جنبه‌ها؛ جدول حدود تاریخی به‌عنوان قانون جاری استفاده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D1T4",
+        "D1T5",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-007",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-006-REV00.doc",
+      "blob": "f689b0cd90c2e1208cb535646708686423912894",
+      "format": "doc",
+      "bytes": 15252480,
+      "topic": "طرح واکنش به نشت نفت و میعانات",
+      "topic_family": "خاک، نشت و آمادگی اضطراری",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 67–82، 152–154",
+      "generalized_finding": "تعیین مسئول فرماندهی بر اساس منشأ رخداد و مرز عملیات خشکی و دریا، تقدم ایمنی و هماهنگی تیم‌های واکنش. فرض‌های تبخیر، آستانه حجم و روش اقدام تاریخی/محلی را به‌عنوان دستور عمومی به کار نبرید.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D2T3",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-008",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-007-REV00.doc",
+      "blob": "5177a3c3a19281b057cb00e27a70022ce58a590f",
+      "format": "doc",
+      "bytes": 472576,
+      "topic": "کنترل پیامد زیست‌محیطی عملیات دارای جریان دی‌سولفیدی",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 68، 76، 82، 100–101",
+      "generalized_finding": "در تصمیم عملیاتی، شرایط هواشناسی و مشورت تخصصی HSE لحاظ شود؛ جریان‌های فرایندی متفاوت مسیر مدیریت جدا دارند. مجوز سوزاندن و حدود محلی تعمیم داده نشوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D2T1",
+        "D2T2",
+        "D2T4",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-009",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-008-REV00.doc",
+      "blob": "0a3cc0defa486ccebb5650516e5bd0614e9d6d5e",
+      "format": "doc",
+      "bytes": 207872,
+      "topic": "شناسایی و ارزیابی جنبه‌ها",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45، 49–52",
+      "generalized_finding": "ارزیابی جنبه با مشارکت نماینده واحد، شرایط عادی و غیرعادی و اضطراری، نتایج اندازه‌گیری و بازخورد ذی‌نفعان.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-010",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-009-REV00.doc",
+      "blob": "d01a4d714123430effbbf5b2dc39a52b99bf198d",
+      "format": "doc",
+      "bytes": 233984,
+      "topic": "آموزش آگاهی محیط‌زیستی",
+      "topic_family": "آموزش و ذی‌نفعان",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52",
+      "generalized_finding": "آگاهی کارکنان از پیامد عملکرد محیط‌زیستی زمینه رفتار مسئولانه است؛ جزئیات برنامه و اثر واقعی نیازمند بررسی بیشتر.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-011",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-010-REV00.doc",
+      "blob": "79b6b209fb87684df43fef451707c6a655aba06f",
+      "format": "doc",
+      "bytes": 8600064,
+      "topic": "برنامه مدیریت پسماند",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 70، 76–82",
+      "generalized_finding": "مسئولیت چرخه بهره‌برداری و تفاوت رویکرد خطی با بازیافت چرخه‌ای؛ در انتخاب روش دفع، انتشار ثانویه نیز اهمیت دارد.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-012",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+      "format": "doc",
+      "bytes": 349184,
+      "topic": "بازرسی و ممیزی HSE",
+      "topic_family": "ممیزی و اقدامات اصلاحی",
+      "locator": "خطوط 37، 48–53، 81–97، 136–139، 168–207",
+      "generalized_finding": "ثبت مشاهده، تعیین مالک اقدام، پیگیری و بستن اقدامات؛ نمونه‌های موضوعی بازدید آبراه و نمونه‌برداری آزمایشگاه. چارچوب محلی ممیزی را به عنوان قاعده عمومی تحمیل نکنید.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T1",
+        "D2T1",
+        "D2T3",
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-013",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-012-REV00.doc",
+      "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+      "format": "doc",
+      "bytes": 240640,
+      "topic": "پاسخ به نشت مواد شیمیایی",
+      "topic_family": "خاک، نشت و آمادگی اضطراری",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 33، 43، 58، 66–68",
+      "generalized_finding": "آمادگی تجهیزات، محدودسازی محدوده و هماهنگی پاسخ و نظارت؛ روش پاسخ متناسب با ماده و طرح مصوب سایت باشد.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D2T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-014",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-013-REV00.doc",
+      "blob": "8f26b7c1144eb61acf1d3c3d719b54af2831730c",
+      "format": "doc",
+      "bytes": 540672,
+      "topic": "مدیریت رویداد و عدم انطباق HSE",
+      "topic_family": "ممیزی و اقدامات اصلاحی",
+      "locator": "خطوط 71، 88، 140–157، 176–184، 292–294، 422",
+      "generalized_finding": "تمایز پیامد واقعی و بالقوه، ثبت شبه‌حادثه و عامل زمینه‌ای، تعیین اقدام برای علت ریشه‌ای؛ شاخص‌های ایمنی سند جایگزین شاخص محیط‌زیستی نیستند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-09.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D2T1",
+        "D2T3",
+        "D2T4",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-015",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-014-REV00.doc",
+      "blob": "5b7fa774e64272543e31bcc683833a120b038b7c",
+      "format": "doc",
+      "bytes": 7573504,
+      "topic": "آمادگی و واکنش اضطراری",
+      "topic_family": "خاک، نشت و آمادگی اضطراری",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50، 56، 148–153",
+      "generalized_finding": "تعریف نقش، ارتباط با نهادهای بیرونی و تمرین آمادگی؛ انتقال به سناریوهای آموزشی با حذف سلسله‌مراتب اختصاصی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D2T3",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-016",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "format": "doc",
+      "bytes": 317952,
+      "topic": "ارزیابی شاخص پسماند صفر",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 57، 61–65",
+      "generalized_finding": "شاخص برای سنجش پیشگیری، کاهش، استفاده مجدد و بازیافت در چرخه حیات؛ اتصال پایش به مسئولیت واحدها و برنامه بهبود؛ فرمول محلی نباید بدون اعتبارسنجی تعمیم یابد.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-017",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-017-REV00.doc",
+      "blob": "4b1a175f70b32a900b1e4a85b2c7ded426ed9e4c",
+      "format": "doc",
+      "bytes": 681984,
+      "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "بندهای ۱–۳ و ۶-۱",
+      "generalized_finding": "پوشش فعالیت، محصول و خدمت، مالک به‌روزرسانی جنبه‌ها و دسترسی تیم به الزامات",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-018",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "format": "doc",
+      "bytes": 329728,
+      "topic": "مدیریت روغن و فیلتر مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 28، 35–42",
+      "generalized_finding": "ثبت جریان پسماند توسط تعمیرات، کنترل موجودی انبار موقت و نظارت محیط‌زیست بر نگهداری و تحویل.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-019",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-002-REV00.doc",
+      "blob": "ae0a323f831f84d6f781c0b3bccd08a7de6c7f84",
+      "format": "doc",
+      "bytes": 2436096,
+      "topic": "مدیریت پسماند شیمیایی",
+      "topic_family": "پسماند",
+      "locator": "بندهای ۲–۳؛ بند کاهش پسماند",
+      "generalized_finding": "کاهش و تفکیک در مبدأ و نقش کارکنان و پیمانکاران؛ عنوان رسمی نیازمند احراز",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D1T5",
+        "D2T1",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-020",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-003-REV04.docx",
+      "blob": "c1c07198ca43fa53d4c0d23150ba5ece49372e82",
+      "format": "docx",
+      "bytes": 324491,
+      "topic": "مدیریت پسماند عادی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 33–37، 48، 54–58",
+      "generalized_finding": "تفکیک نقش تولید، جمع‌آوری و حمل در زنجیره انتقال و دفع پسماند عادی؛ شواهد کاربردی تفصیلی نیازمند مطالعه بیشتر.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-021",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-004-REV00.doc",
+      "blob": "6edc238ae4285a7c89dcc3a3f81a4d97ac3a3877",
+      "format": "doc",
+      "bytes": 436224,
+      "topic": "مدیریت پسماند تعمیرات اساسی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 27–34",
+      "generalized_finding": "پیش‌بینی حجم و نوع پسماند پیش از توقف تعمیراتی، هماهنگی بهره‌برداری و نظارت بر انتقال به انبار موقت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-022",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-005-REV03.doc",
+      "blob": "ca3d9b855554b79acc323e846b8980098da73df1",
+      "format": "doc",
+      "bytes": 338432,
+      "topic": "خوداظهاری پایش و ارزیابی عملکرد",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط 31–33، 41–48، 51–61",
+      "generalized_finding": "تفکیک مسئولیت انتخاب سامانه پایش، نمونه‌برداری، دسترسی ایمن، تحلیل گزارش و اقدام اصلاحی؛ اتصال نتیجه پایش به پروژه بهبود و گزارش پیشرفت. ارجاع برنامه پنجم تاریخی است نه الزام جاری.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D2T2",
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-023",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-006-REV00.doc",
+      "blob": "a8e42ec8c24eb66c96b0dd3a40ff74d85bf012bb",
+      "format": "doc",
+      "bytes": 399872,
+      "topic": "تعیین تکلیف اقلام مازاد و ضایعات",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 43، 52، 56، 110، 125",
+      "generalized_finding": "تفکیک وظیفه تدارکات، صاحب کالا و HSE در شناسایی، نگهداری و بی‌خطرسازی ضایعات؛ رویه فروش یا فرم داخلی تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-13.json",
+        "report_blob": "499f25acfa9bff64217de9f08feb818a25b3a336",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-024",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-007-REV00.doc",
+      "blob": "ce62a18c9a2f56fcaf57140bda840077bc7554d1",
+      "format": "doc",
+      "bytes": 355328,
+      "topic": "فیلترهای هیدروکربنی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 31، 39–49",
+      "generalized_finding": "ثبت جریان تولید، تفکیک در مبدأ، ظرف مناسب و انبارش ایمن همراه کنترل موجودی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-025",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "format": "doc",
+      "bytes": 239104,
+      "topic": "نظارت و پایش عملکرد محیط‌زیستی",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 66، 72–83، 94–97",
+      "generalized_finding": "نظارت چندسطحی، گزارش عدم انطباق در بازنگری مدیریت، تعیین پاسخگویی و اتصال جنبه به پایش.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-10.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D2T1",
+        "D2T2",
+        "D2T4",
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-026",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-009-REV03.doc",
+      "blob": "5adbf11938297752093e093b8e050c16a372e635",
+      "format": "doc",
+      "bytes": 778752,
+      "topic": "شناسایی جنبه‌های محیط‌زیستی",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "بند دامنه، مسئولیت‌ها و شرایط عملیاتی؛ خطوط استخراج ۱۳۰–۱۳۱",
+      "generalized_finding": "پوشش فعالیت‌های گذشته، حال و آتی؛ شرایط عادی، غیرعادی و اضطراری؛ نسخه استاندارد تاریخی",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-027",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-010-REV00.docx",
+      "blob": "86da9321a182dad92ce581a40e71493f38429876",
+      "format": "docx",
+      "bytes": 136433,
+      "topic": "محاسبه انتشار دی‌اکسید گوگرد",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50، 54–67",
+      "generalized_finding": "تعیین مرز جریان‌های گوگردی و تفکیک منابع انتشار؛ تحلیل محیط‌زیست و بازبینی مهندسی فرایند. مدل و روابط محاسبه باید مستقلاً بررسی شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-028",
+      "path": "knowledge-base/inbox/SPGC-P01-PR-HSE-ENV-001-REV00.doc",
+      "blob": "ce8101b4306b126409e5236ff13b7e76858688b3",
+      "format": "doc",
+      "bytes": 637440,
+      "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی در سطح پالایشگاه",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "بندهای ۱–۳ و ۶-۱",
+      "generalized_finding": "نقش مالک به‌روزرسانی و تیم ارزیابی؛ مقایسه با سند مجتمع KB-017، بدون فرض همسانی کامل",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-029",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-001-REV01.doc",
+      "blob": "c01b00a94ce911d7bd9e179bdccff2ba97a717f9",
+      "format": "doc",
+      "bytes": 180224,
+      "topic": "جمع‌آوری و بازیافت کاغذ و ظروف",
+      "topic_family": "پسماند",
+      "locator": "بندهای ۱–۳",
+      "generalized_finding": "جمع‌آوری تفکیکی، انبارش موقت، تحویل به مقصد بازیافت؛ تفکیک نقش اجرا و نظارت",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-030",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-002-REV01.doc",
+      "blob": "6419aac4fa78b4da7ffb44cf0a2d211e207529ac",
+      "format": "doc",
+      "bytes": 251392,
+      "topic": "مدیریت پسماند صنعتی و ویژه",
+      "topic_family": "پسماند",
+      "locator": "بندهای ۱–۳، ۳-۳ و ۳-۴",
+      "generalized_finding": "تفکیک تولیدکننده، جمع‌آوری‌کننده، ناظر و حمل‌کننده واجد صلاحیت؛ زنجیره تحویل و مجوز",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D1T5",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-031",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-003-REV00.doc",
+      "blob": "d78c468353b024890f37f68d4878691c344daa5a",
+      "format": "doc",
+      "bytes": 185856,
+      "topic": "مدیریت پسماند خشک",
+      "topic_family": "پسماند",
+      "locator": "بند ۱ و سرفصل مسئولیت‌ها",
+      "generalized_finding": "خالص‌سازی جریان پسماند خشک، بازیافت، کاهش دفن و فرهنگ‌سازی",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-032",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-004-REV00.doc",
+      "blob": "9300477b83c39ed42fd6af50f89637375b4ffb34",
+      "format": "doc",
+      "bytes": 231424,
+      "topic": "مدیریت لامپ‌های حاوی جیوه",
+      "topic_family": "پسماند",
+      "locator": "بندهای ۱–۳ و وظایف نگهداری تجهیز",
+      "generalized_finding": "تفکیک، جمع‌آوری، حمل و انبارش کنترل‌شده؛ مسئولیت نگهداری تجهیز؛ روش امحای خاص سایت تعمیم داده نشود",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+        "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-01.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D1T5",
+        "D2T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-033",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-005-REV00.doc",
+      "blob": "3e5ecf5fa5586ec1e93778facd0fb2b2a07035fe",
+      "format": "doc",
+      "bytes": 217088,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–56",
+      "generalized_finding": "نظارت بر چرخه تولید تا بازیافت یا دفع و کنترل آلودگی ناشی از عملیات مدیریت پسماند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-034",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-006-REV00.doc",
+      "blob": "006bc8b2ad3652bc4fa1db88e7aa006c88f2bc64",
+      "format": "doc",
+      "bytes": 232448,
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–57",
+      "generalized_finding": "پایش طبقه‌بندی و نگهداری، کنترل نوع و حجم در مبدأ و انتقال، نظارت بر پیمانکار و انبار موقت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-035",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-001-REV00.doc",
+      "blob": "594f8816080c6e9ded7d78b09c2bc87b2298f9fe",
+      "format": "doc",
+      "bytes": 374784,
+      "topic": "دفع پسماند صنعتی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–53",
+      "generalized_finding": "تمایز ویژگی خطرناک جریان صنعتی از پسماند عادی؛ تفکیک، برچسب و بسته‌بندی قبل از انتقال.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-036",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-002-REV00.doc",
+      "blob": "8e50989ffabc2ea11a722576b093612905f8b210",
+      "format": "doc",
+      "bytes": 192512,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 44–53",
+      "generalized_finding": "تفکیک جریان روغن پخت‌وپز از سایر ضایعات و تعیین مسئول جمع‌آوری و تحویل بازیافت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-037",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-003-REV00.docx",
+      "blob": "0a277e4714e2af8e90f551c38be817a3760c9ab2",
+      "format": "docx",
+      "bytes": 214536,
+      "topic": "بازیافت پسماند عادی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 44–55",
+      "generalized_finding": "مسیر مجزای کاغذ و ظروف قابل بازیافت در سایت صنعتی و غیرصنعتی؛ نقش پیمانکاران خدمات.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-038",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-003-REV01.docx",
+      "blob": "e0f8f166756a8471dda7a32e836d9a7b634073ed",
+      "format": "docx",
+      "bytes": 228449,
+      "topic": "تفکیک و گزارش پسماند عادی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–56",
+      "generalized_finding": "حفظ تفکیک در تمام زنجیره و ثبت مقدار تولید؛ تناوب گزارش محلی قابل تعمیم نیست.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-039",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-004-REV00.doc",
+      "blob": "ce16ce88df272ce6a17fb4ccbc9c441451ac0ae9",
+      "format": "doc",
+      "bytes": 239104,
+      "topic": "پسماند لامپ جیوه‌ای",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–56",
+      "generalized_finding": "ارتباط مسئول تعویض لامپ با نگهداری ایمن و نظارت بر دفع؛ هم‌پوشانی KB-002.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-02.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-040",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-005-REV00.doc",
+      "blob": "4eda22c439c1bdf62a24e374a64089fbfae4c6cb",
+      "format": "doc",
+      "bytes": 247808,
+      "topic": "مدیریت باتری مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–60",
+      "generalized_finding": "تفکیک باتری، ظرف مشخص، برچسب و مستند تحویل به عامل مجاز.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-041",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-006-REV00.doc",
+      "blob": "8f84b0dc4f017ad33c19553aec3456a628c7bcb3",
+      "format": "doc",
+      "bytes": 283648,
+      "topic": "پسماند تجهیزات الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–57",
+      "generalized_finding": "فهرست تجهیزات مستعمل توسط واحد تولیدکننده و جداسازی در مبدأ؛ هم‌پوشانی KB-033.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-042",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-006-REV01.doc",
+      "blob": "24c0157dfa5d272bb34c442f63c1063137b2dfd2",
+      "format": "doc",
+      "bytes": 288768,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 56–68",
+      "generalized_finding": "ثبت فهرست، تفکیک و نگهداری در ظرف مناسب؛ هم‌پوشان KB-041، مقایسه کامل نسخه‌ها لازم است.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-043",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-007-REV00.docx",
+      "blob": "805064504d3b691612d72c6b3921c7e89b401313",
+      "format": "docx",
+      "bytes": 173002,
+      "topic": "پسماند تر و خشک اداری",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50–67",
+      "generalized_finding": "جداسازی جریان تر و خشک و تفکیک مسئولیت خدمات اداری و رستوران؛ مقصد محلی و نام پیمانکار حذف شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-044",
+      "path": "knowledge-base/inbox/SPGC-P03-PR-HSE-ENV-001-REV00.doc",
+      "blob": "19a8b470a62c3f9f930c072bd9a744494726e9ab",
+      "format": "doc",
+      "bytes": 851968,
+      "topic": "جنبه و پیامد محیط‌زیستی",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42، 55–59، 83–85",
+      "generalized_finding": "پیوند نقص عملکرد، جنبه و پیامد؛ دسترسی تیم به الزامات و پیگیری عدم انطباق و کنترل جنبه بارز.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D2T3",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-045",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-001-REV01.doc",
+      "blob": "56446253ec3fff9404fa3f753c689bdf20672446",
+      "format": "doc",
+      "bytes": 2689024,
+      "topic": "پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 29–40",
+      "generalized_finding": "انبار موقت ایمن، پایش پیمانکار و گزارش موجودی؛ هم‌پوشان KB-034 و KB-053.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-046",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-002-REV00.doc",
+      "blob": "15a74392de68c516513b05eb1b51d6b85d9a9130",
+      "format": "doc",
+      "bytes": 669696,
+      "topic": "پسماند لامپ فلورسنت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 29–42",
+      "generalized_finding": "کنترل موجودی، انبارش و انتقال به بازیافت و نظارت بر پیمانکار؛ تفاوت مسیر دفع با KB-039 نباید حذف شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-14.json",
+        "report_blob": "9acde93c3bcf84798efac5d55328ddc1b2a71789",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-047",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-003-REV00.doc",
+      "blob": "07bfd8245f542aae777b5d72663aab2034cba9af",
+      "format": "doc",
+      "bytes": 577024,
+      "topic": "پسماند الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 29، 37–40",
+      "generalized_finding": "ثبت موجودی انبار موقت و نظارت بر پیمانکار در جمع‌آوری، تفکیک و انتقال؛ فروش مسیر همگانی نیست.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-048",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-004-REV00.doc",
+      "blob": "3534bdb6ab88bc588df946ce73a55aeadd3d025f",
+      "format": "doc",
+      "bytes": 514048,
+      "topic": "خوداظهاری پایش پالایشگاه",
+      "topic_family": "پایش و انتشار",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42–57",
+      "generalized_finding": "پیوند پایش لحظه‌ای و اقدامات اصلاحی، تفکیک مسئولیت مدیریت و محیط‌زیست؛ با KB-022 هم‌پوشان و ارجاعات قانونی تاریخی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D2T2",
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-049",
+      "path": "knowledge-base/inbox/SPGC-P04-PR-HSE-ENV-001-REV00.doc",
+      "blob": "057776de0cfa64dadd85ce558d6b8cfcd3764e47",
+      "format": "doc",
+      "bytes": 236544,
+      "topic": "آموزش محیط‌زیست",
+      "topic_family": "آموزش و ذی‌نفعان",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 33، 37، 52، 59",
+      "generalized_finding": "نیازسنجی تا ارزیابی اثربخشی، همکاری آموزش و محیط‌زیست و آموزش پیمانکار؛ هم‌پوشانی KB-001.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D3T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-050",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-001-REV00.doc",
+      "blob": "8fdb0b3719777f582e70ab54ca18b67ec2e32db8",
+      "format": "doc",
+      "bytes": 230400,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 29–36",
+      "generalized_finding": "جداسازی روغن، برچسب شناسایی و کنترل ثانویه ریزش؛ ظرفیت ظرف محلی تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-051",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-002-REV00.doc",
+      "blob": "ba4d0cdafc697a9427c35681d8accf1b0aae7e41",
+      "format": "doc",
+      "bytes": 236032,
+      "topic": "پسماند لامپ جیوه‌ای",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 30–35",
+      "generalized_finding": "فراهم‌کردن زیرساخت توسط برق و خدمات با هماهنگی محیط‌زیست، ثبت تحویل و انتقال؛ مسیر بین سایت‌ها محلی است.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-03.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-052",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-003-REV00.docx",
+      "blob": "c09f596a672b9c49fa5a98088ad2ac447e421e1b",
+      "format": "docx",
+      "bytes": 130608,
+      "topic": "پسماند خشک و آلی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 39–46",
+      "generalized_finding": "تفکیک مبدأ و نظارت پیمانکار بر جریان غذایی و باغبانی؛ هم‌پوشانی KB-066 و KB-086.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-053",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-004-REV00.doc",
+      "blob": "87d7c78e20d83ac52643eb3db6a6e42aca230c01",
+      "format": "doc",
+      "bytes": 2425344,
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 31–45",
+      "generalized_finding": "زیرساخت انبار ایمن، همکاری HSE و پیمانکار، آمار موجودی و نظارت؛ هم‌پوشان با دیگر رویه‌های آزمایشگاهی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-054",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-005-REV00.docx",
+      "blob": "5150ec4e95139a956563c7294821830c13efde1b",
+      "format": "docx",
+      "bytes": 134369,
+      "topic": "پسماند الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 39–45",
+      "generalized_finding": "اولویت بررسی استفاده مجدد قطعات و تفکیک و برچسب‌گذاری قبل از تحویل بازیافت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-055",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-006-REV00.doc",
+      "blob": "74abf7762df9f2ae64116e742442c91f4c1c2878",
+      "format": "doc",
+      "bytes": 243200,
+      "topic": "مدیریت فضای سبز صنعتی",
+      "topic_family": "فضای سبز",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 31، 63–66، 84، 95",
+      "generalized_finding": "انتخاب پوشش گیاهی سازگار با اقلیم و کنترل پسماند ظروف سموم؛ ادعای حد قانونی تاریخی و اثربخشی گیاهان باید مستقل بررسی شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D1T5",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-056",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-007-REV00.docx",
+      "blob": "b6f50171b87296feb20607e57fb792115ad257f4",
+      "format": "docx",
+      "bytes": 509885,
+      "topic": "مدیریت پسماند",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 40–47",
+      "generalized_finding": "شناسایی و تفکیک مبدأ بر مبنای ویژگی خطر؛ ملاحظات منابع، بهداشت و محیط‌زیست در انتخاب مدیریت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-057",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-008-REV00.doc",
+      "blob": "2f982c76be1c246d9d3c408da4c8891d731465a0",
+      "format": "doc",
+      "bytes": 251904,
+      "topic": "بازیافت کاغذ و بطری",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 30–37",
+      "generalized_finding": "تفکیک مبدأ، جمع‌آوری و نگهداری موقت و تحویل به بازیافت؛ تفکیک نقش تولید و جمع‌آوری.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-058",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-001-REV03.doc",
+      "blob": "c97194e1afd63feebf02b009884e1770a60a8343",
+      "format": "doc",
+      "bytes": 1318400,
+      "topic": "مدیریت پسماند صنعتی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52–67",
+      "generalized_finding": "پوشش کارگاه‌های صنعتی و جریان‌های عادی و ویژه، تعیین مسئول عملیات و ثبت انتقال و گزارش؛ فرم‌ها و نقشه‌های داخلی بازتولید نشوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-059",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-003-REV00.doc",
+      "blob": "1a690929b9b7f34bcb673d9b5e8cf10b13b28d25",
+      "format": "doc",
+      "bytes": 187904,
+      "topic": "پسماند عفونی کلینیک",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "تفکیک عفونی، تیزوبرنده و دارویی در مبدأ، رسید تحویل و مستندات؛ روش دفع نیازمند مرجع معتبر مستقل.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-060",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-004-REV02.doc",
+      "blob": "940946b48d706134f24d30936bdbfca7b90d9b5a",
+      "format": "doc",
+      "bytes": 202240,
+      "topic": "پسماند عادی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52–61",
+      "generalized_finding": "دامنه تفکیک جریان عادی در واحد صنعتی، اداری و رستوران؛ نقش کارکنان پیمانکار در مبدأ.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-061",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-005-REV00.docx",
+      "blob": "246ca94056f5a5a45879445fc0e4ced83a5f9f7d",
+      "format": "docx",
+      "bytes": 236588,
+      "topic": "الزامات محیط‌زیستی فعالیت‌ها و پروژه‌ها",
+      "topic_family": "جنبه‌ها و الزامات",
+      "locator": "خطوط غیرخالی متن اصلی 42، 78، 89، 92، 96، 133، 210",
+      "generalized_finding": "کنترل محیط‌زیستی در طراحی و بهره‌برداری پروژه؛ پیش‌بینی دسترسی نمونه‌گیری دودکش، طراحی تصفیه پساب و مسئولیت چرخه پسماند. برای حدود انتشار به منبع رسمی مستقل رجوع شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D1T4",
+        "D1T5",
+        "D2T1",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-062",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-006-REV02.docx",
+      "blob": "b78d25535cf6e1aa703473f72e67c2d3941e5166",
+      "format": "docx",
+      "bytes": 124400,
+      "topic": "پسماند بطری پلاستیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 55–62",
+      "generalized_finding": "انتخاب و جانمایی ظرف، برچسب، نظارت بر جمع‌آوری و یافتن عامل ذی‌صلاح بازیافت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-063",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-007-REV02.doc",
+      "blob": "02eb8a54198a3f315cb8805d9412d0c6dc3316de",
+      "format": "doc",
+      "bytes": 189440,
+      "topic": "پسماند لامپ فلورسنت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–56",
+      "generalized_finding": "تفکیک در مبدأ، زیرساخت جمع‌آوری و ثبت انتقال با همکاری برق و محیط‌زیست؛ روش امحای محلی تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-04.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-064",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-008-REV02.docx",
+      "blob": "91724a262817b6cbcfee5620e724e0e0957c39aa",
+      "format": "docx",
+      "bytes": 127177,
+      "topic": "ظروف نگهداری پسماند",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52–58",
+      "generalized_finding": "انتخاب ظرف متناسب با نوع و مقدار، تعیین محل، برچسب‌گذاری و تقسیم مسئولیت طراحی و استقرار.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-065",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-010-REV01.doc",
+      "blob": "37f463f7b3c14e7860aafb325d786d4e3bc979d3",
+      "format": "doc",
+      "bytes": 184832,
+      "topic": "روغن پخت‌وپز",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52–58",
+      "generalized_finding": "تفکیک مسئول تهیه ظرف و نقش آموزش و برچسب محیط‌زیست؛ ظرفیت محلی نباید الزام تلقی شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-066",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-011-REV01.docx",
+      "blob": "edcf1b2903b890a4e5be5c40af7f89b719b82b67",
+      "format": "docx",
+      "bytes": 118744,
+      "topic": "تفکیک پسماند خشک و آلی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52، 57–60",
+      "generalized_finding": "تفکیک مبدأ، نظارت بر خدمات پیمانکار، مسیر مجزای پسماند غذایی و باغبانی؛ تشابه محتوایی با KB-086 بدون ادعای یکسانی کامل.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-067",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-012-REV01.docx",
+      "blob": "34eab352d58093cd87306fb1669cef216aa21b58",
+      "format": "docx",
+      "bytes": 118236,
+      "topic": "پسماند الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50–58",
+      "generalized_finding": "لزوم منابع و زیرساخت مدیریت پسماند و حصول اطمینان از اجرای رویه توسط تولیدکننده.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-068",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-013-REV00.docx",
+      "blob": "7d25c6d7916c7e0a1389d045e00a11c08e297ed8",
+      "format": "docx",
+      "bytes": 148836,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "بررسی قابلیت استفاده مجدد، تفکیک، نگهداری برچسب‌دار و هماهنگی بازیافت؛ هم‌پوشان KB-054.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-069",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-013-REV01.docx",
+      "blob": "d65ff6c622a9bf48c85c96758fb272e58706e219",
+      "format": "docx",
+      "bytes": 113674,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 49–58",
+      "generalized_finding": "برنامه‌ریزی برای کاهش در مبدأ در کنار مدیریت چرخه نگهداری، بازیافت و دفع.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-15.json",
+        "report_blob": "f16227218bddf01bd9807008246c978414b13453",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-070",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-014-REV02.docx",
+      "blob": "f96cd4b54d2bb7e3d5a603febcbc79db529ff297",
+      "format": "docx",
+      "bytes": 1843069,
+      "topic": "فضای سبز صنعتی",
+      "topic_family": "فضای سبز",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 56، 73–75",
+      "generalized_finding": "دامنه فضای سبز صنعتی و غیرصنعتی و ارتباط با رواناب و گرما؛ ادعاهای اثر و قانون تاریخی مستقل بررسی شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-071",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-015-REV00.docx",
+      "blob": "a9b48f987fa13f2a53ad5618342fb0f91305a09f",
+      "format": "docx",
+      "bytes": 153580,
+      "topic": "اقلام اسقاط و ضایعات",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 54، 114، 120، 128",
+      "generalized_finding": "مسئولیت زیرساخت جمع‌آوری، نظارت و بی‌خطرسازی، نگهداری تا تحویل و ثبت زنجیره انتقال.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-072",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-001-REV00.doc",
+      "blob": "835dec25fdb54b01f8faa33f5e052a4865184720",
+      "format": "doc",
+      "bytes": 185344,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42–48",
+      "generalized_finding": "جداسازی جریان روغن از سایر ضایعات، ظروف برچسب‌دار و تحویل بازیافت؛ ظرفیت محلی تعمیم نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-073",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-002-REV00.doc",
+      "blob": "562ec08d8f95c7cd7374137d627188805edd74b8",
+      "format": "doc",
+      "bytes": 401408,
+      "topic": "کاغذ و ظروف قابل بازیافت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42، 49–50",
+      "generalized_finding": "تداوم تفکیک در مبدأ و تقسیم وظیفه جمع‌آوری و انتقال به نگهداری موقت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-074",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-003-REV00.docx",
+      "blob": "642ce7d7df4c694e6e9bca4189805334cfa6d745",
+      "format": "docx",
+      "bytes": 123238,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42–48",
+      "generalized_finding": "تفکیک باتری و نگهداری برچسب‌دار و تحویل مستند، آموزش کارکنان.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-075",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-004-REV00.doc",
+      "blob": "5df77e0e8161c0238ddd87471795c5698e42ae15",
+      "format": "doc",
+      "bytes": 771584,
+      "topic": "مدیریت پسماند صنعتی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–53",
+      "generalized_finding": "همکاری چندواحدی، بودجه و زیرساخت نگهداری و کاهش ضایعات، نظارت بهره‌برداری بر پیمانکار.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-05.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-076",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-005-REV00.doc",
+      "blob": "338747bd19efdead0ba7e834577caa44f3bf52e3",
+      "format": "doc",
+      "bytes": 235520,
+      "topic": "لامپ جیوه‌ای مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42، 51–54",
+      "generalized_finding": "جمع‌آوری و نگهداری ایمن، نظارت بر پیمانکار و کنترل مسیر مدیریت؛ فناوری محلی تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-077",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-006-REV00.doc",
+      "blob": "98dd3242283e8006745bb1b93d69dab5b63f9fdc",
+      "format": "doc",
+      "bytes": 403456,
+      "topic": "بطری‌های PET",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42–44",
+      "generalized_finding": "تفکیک و جمع‌آوری جریان مشخص بطری در واحدهای صنعتی، اداری و خدماتی، بدون اختلاط دامنه.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-078",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-007-REV00.docx",
+      "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+      "format": "docx",
+      "bytes": 543982,
+      "topic": "پیشگیری و مدیریت آلودگی خاک",
+      "topic_family": "خاک، نشت و آمادگی اضطراری",
+      "locator": "خطوط 57–65، 84–88، 118",
+      "generalized_finding": "نظارت مستمر، نقش مهندسی در زیرساخت نگهداری موقت و انتخاب مدیریت در سایت یا تحویل به عامل ذی‌صلاح؛ الزامات قانونی نقل‌شده نیازمند کنترل مستقل هستند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D2T3",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-079",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-001-REV00.docx",
+      "blob": "60c26c4500102e6acc4ac2a27d2420b4b2fde089",
+      "format": "docx",
+      "bytes": 410133,
+      "topic": "پسماند عادی و برون‌سپاری",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 37، 61–64",
+      "generalized_finding": "تعریف نقش قراردادی عامل برون‌سپاری در جمع‌آوری و مدیریت پسماند؛ مسئولیت قانونی مالک مستقل بررسی شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-080",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-002-REV00.doc",
+      "blob": "bb3e2f7b6a923e2cff99c66eb2f35ea4a536f605",
+      "format": "doc",
+      "bytes": 606208,
+      "topic": "پسماند صنعتی و ویژه",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 48، 52–58",
+      "generalized_finding": "هزینه مدیریت پسماند در کنار تولید و تعیین مالک جریان در واحد مولد و مسئول اجرایی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-081",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-003-REV00.doc",
+      "blob": "71518c5f89e727c72e708d4653ed317c48e64cfd",
+      "format": "doc",
+      "bytes": 272384,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 47–52",
+      "generalized_finding": "آموزش کارکنان خدمات توسط پیمانکار و کارشناس، تفکیک و برچسب‌گذاری.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-082",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-004-REV00.doc",
+      "blob": "03c87815b7a7c36fb430d5d5ad311879e9479e48",
+      "format": "doc",
+      "bytes": 280576,
+      "topic": "لامپ فلورسنت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 43–48",
+      "generalized_finding": "هماهنگی برق و خدمات برای تأمین زیرساخت، ثبت تحویل و انتقال به مسئول مدیریت پسماند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-083",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-005-REV00.docx",
+      "blob": "6a5e66011e5824ee6b63e9a51bbfc912be1e428d",
+      "format": "docx",
+      "bytes": 203328,
+      "topic": "پسماند الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 47–56",
+      "generalized_finding": "بررسی امکان استفاده مجدد و تفکیک، برچسب، آموزش و هماهنگی بازیافت؛ شاهد هم‌پوشان.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-084",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-006-REV00.doc",
+      "blob": "fac2adbea91d28167d9b6d74b569ae5f06ddb0dd",
+      "format": "doc",
+      "bytes": 424448,
+      "topic": "پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 48–55",
+      "generalized_finding": "پوشش کارکنان و پیمانکاران، برنامه‌ریزی و همکاری با HSE در چرخه جمع‌آوری و دفع.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-085",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-001-REV00.docx",
+      "blob": "0148ca5d4753af069fb0c60bb5b2bb5815ca759f",
+      "format": "docx",
+      "bytes": 187214,
+      "topic": "فضای سبز صنعتی",
+      "topic_family": "فضای سبز",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 47، 65–67",
+      "generalized_finding": "دامنه مدیریت فضای سبز و اهداف کنترل فرسایش و شرایط محیطی؛ ادعاهای علمی و حد تاریخی مستقل بررسی شوند.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-086",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-002-REV00.docx",
+      "blob": "2c642af42b2664f6e3766cd607dd365ce3538735",
+      "format": "docx",
+      "bytes": 191088,
+      "topic": "تفکیک پسماند خشک و آلی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45، 50–53",
+      "generalized_finding": "هماهنگی نظارت و عملیات در تفکیک و بازیافت جریان غذایی و باغبانی؛ شاهد هم‌پوشان KB-066.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-087",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-003-REV00.docx",
+      "blob": "e3234d52e23cd1590218424331099efd01522306",
+      "format": "docx",
+      "bytes": 187177,
+      "topic": "پسماند الکترونیکی و باتری",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "تفکیک باتری، ظرف برچسب‌دار، ثبت تحویل و آموزش؛ هم‌پوشان KB-074.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-06.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-088",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-004-REV00.docx",
+      "blob": "1d842d92b270748f7838f794037cc645d90341e1",
+      "format": "docx",
+      "bytes": 204832,
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–57",
+      "generalized_finding": "نظارت بر پیمانکار، طبقه‌بندی، زنجیره ذخیره و تحویل، کنترل نوع و حجم؛ هم‌پوشانی با KB-034.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-089",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-005-REV00.docx",
+      "blob": "e6aef074f95f2b3bf50ddf4702d32f1728c699b2",
+      "format": "docx",
+      "bytes": 192825,
+      "topic": "پسماند الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "استفاده مجدد قطعات، تفکیک و نگهداری و آموزش؛ هم‌پوشان KB-083.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-090",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-001-REV00.doc",
+      "blob": "74c61c2efdaeea473e35365a7d2b4842808cb9d3",
+      "format": "doc",
+      "bytes": 163328,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 39–46",
+      "generalized_finding": "نگهداری برچسب‌دار همراه کنترل ثانویه ریزش و تقسیم مسئولیت خدمات و محیط‌زیست؛ ظرفیت محلی حذف شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-16.json",
+        "report_blob": "5752031596cb379506630fc1d53e0554d57a7e93",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-091",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-002-REV00.docx",
+      "blob": "9205ce5d71514b6fea5ac9fd3d30b47e9c506251",
+      "format": "docx",
+      "bytes": 141216,
+      "topic": "پسماند باتری",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–56",
+      "generalized_finding": "تفکیک و مدیریت چرخه باتری همراه رعایت ایمنی در جمع‌آوری و انتقال.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-092",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-003-REV00.docx",
+      "blob": "438cfc1b9b8921ca2b33cb1a7885d7b666434390",
+      "format": "docx",
+      "bytes": 359195,
+      "topic": "پسماندهای آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط 48، 57، 99",
+      "generalized_finding": "تفکیک پسماند نمونه‌برداری و آزمون از سایر جریان‌ها و اولویت کاهش و تفکیک در مبدأ؛ برای جزئیات طبقه‌بندی و امحا مطالعه بیشتر و مرجع مستقل لازم است.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-093",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-004-REV00.docx",
+      "blob": "f16f04016413a05ff058dfc7a8225a0b44747fcd",
+      "format": "docx",
+      "bytes": 159601,
+      "topic": "پسماند فلورسنت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 49–60",
+      "generalized_finding": "ثبت موجودی موقت و نظارت بر پیمانکار و تحویل به مقصد مجاز؛ امحای خاص سایت تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-094",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-005-REV00.docx",
+      "blob": "9deee8ad16026062b5653aa45b2d29eb143c2319",
+      "format": "docx",
+      "bytes": 237306,
+      "topic": "پسماند صنعتی و ویژه",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 40–48",
+      "generalized_finding": "تفاوت جریان صنعتی و ویژه با عادی، کنترل برچسب و بسته‌بندی قبل از انبارش موقت و انتقال.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-095",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b3126d4150c39a6f735cda624bf6397cc440b6b4",
+      "format": "doc",
+      "bytes": 2377216,
+      "topic": "پسماند لامپ جیوه‌ای",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–61",
+      "generalized_finding": "شناسایی واحد مولد و نظارت بر پیمانکار تعویض و جمع‌آوری، مسیر نگهداری و دفع.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-096",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-002-REV00.doc",
+      "blob": "da1d285a3101c6cd3019433f28be701d857db157",
+      "format": "doc",
+      "bytes": 424960,
+      "topic": "پسماند عفونی کلینیک",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–61",
+      "generalized_finding": "تفکیک در مبدأ توسط کارکنان کلینیک، رسید تحویل و ثبت مستندات در زمان بارگیری.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-097",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-003-REV00.doc",
+      "blob": "b62210c7d4f2af640e9a27746b2049b971c1eb1a",
+      "format": "doc",
+      "bytes": 175616,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–57",
+      "generalized_finding": "ظرف برچسب‌دار و کنترل ثانویه ریزش، جمع‌آوری جداگانه و انتقال؛ حجم ظرف محلی حذف شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-098",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-004-REV00.doc",
+      "blob": "05a94348b52f274a57437ec3d2409d790dbd3847",
+      "format": "doc",
+      "bytes": 1347584,
+      "topic": "فضای سبز صنعتی",
+      "topic_family": "فضای سبز",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 53، 80–83",
+      "generalized_finding": "پوشش سایت و کمپ و توجه به شرایط محیطی؛ بررسی مستقل ادعاهای کاهش آلاینده و اعتبار قانونی پیش از استفاده.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-099",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-001-REV00.doc",
+      "blob": "1a6f702eec91f867219c982010f6d0e17969e42d",
+      "format": "doc",
+      "bytes": 412160,
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 47–59",
+      "generalized_finding": "نقش مدیریت در فراهم کردن انبار موقت ایمن و دریافت آمار؛ هماهنگی انتقال و نظارت HSE؛ نام مقصد محلی حذف شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-12.json",
+        "report_blob": "905198c69537e57c9812e8a0dfbf9432a5ca8531",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-07.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-100",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-002-REV00.docx",
+      "blob": "4ddc8631600d4c7594c154c9c2ddaaf7ff68c50e",
+      "format": "docx",
+      "bytes": 149988,
+      "topic": "پسماند فلورسنت",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46، 51–55",
+      "generalized_finding": "کنترل طبقه‌بندی، نگهداری و نظارت بر پیمانکار در کل زنجیره؛ روش محلی امحا تعمیم داده نشود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-101",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-003-REV00.docx",
+      "blob": "5af16c5206953f9099ccc06ea2b618b439d765cb",
+      "format": "docx",
+      "bytes": 788130,
+      "topic": "پسماند برقی و الکترونیکی",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–54",
+      "generalized_finding": "تهیه فهرست جریان مستعمل توسط واحدهای مولد و تحویل اطلاعات به مجری و ناظر.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-102",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-004-REV00.doc",
+      "blob": "dae25bf7499f7e1d97f8af3b02fe3fe9d5c6f224",
+      "format": "doc",
+      "bytes": 189952,
+      "topic": "روغن خوراکی مستعمل",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "تفکیک جریان روغن و تأمین زیرساخت ظرف برچسب‌دار توسط خدمات؛ ظرفیت محلی الزام عمومی نیست.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-103",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-005-REV00.docx",
+      "blob": "e015f766ffb7f514e2b65d425e4297c16ef57b55",
+      "format": "docx",
+      "bytes": 336404,
+      "topic": "پسماند صنعتی و ویژه",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 48–55",
+      "generalized_finding": "تعریف مسئول اجرا و نظارت، منابع و همکاری بخش‌ها برای کاهش ضایعات فرایندی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-104",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-006-REV00.docx",
+      "blob": "d1b036a56f8cb26904bf1ef3aa3a740e27670e89",
+      "format": "docx",
+      "bytes": 128986,
+      "topic": "پسماند PET و کاغذ",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–53",
+      "generalized_finding": "تداوم تفکیک از مبدأ و تفکیک وظیفه تولید و جمع‌آوری و انتقال به انبار موقت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-105",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-007-REV00.docx",
+      "blob": "fcfdae630b53726f7607d2c803189dbe5cd2c546",
+      "format": "docx",
+      "bytes": 129554,
+      "topic": "پسماند خشک و تر",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "generalized_finding": "خالص‌سازی جریان قابل بازیافت، تفکیک مواد آلی و نگهداری متناسب با فسادپذیری.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-106",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-008-REV00.docx",
+      "blob": "1d3f5ee90029ae970da576b61c8739bade7bb52a",
+      "format": "docx",
+      "bytes": 351383,
+      "topic": "پسماند عفونی کلینیک",
+      "topic_family": "پسماند",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–52",
+      "generalized_finding": "جداسازی جریان عفونی، تیزوبرنده، دارویی و شیمیایی از مبدأ و مدیریت اختصاصی.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-107",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-009-REV00.docx",
+      "blob": "581fe3be9e60b6fe588ca332ed08ca483593a754",
+      "format": "docx",
+      "bytes": 122166,
+      "topic": "کاهش مصرف برق",
+      "topic_family": "بهره‌وری منابع",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–47",
+      "generalized_finding": "ارتباط بهره‌وری انرژی با پیامد غیرمستقیم تولید برق؛ کمی‌سازی انتشار با ضریب معتبر مستقل.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-108",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-010-REV00.docx",
+      "blob": "f9a28a9f1fc2d8c76a102d36077875804d565240",
+      "format": "docx",
+      "bytes": 1277340,
+      "topic": "کاهش مصرف کاغذ",
+      "topic_family": "بهره‌وری منابع",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–47، 58",
+      "generalized_finding": "پیشگیری از مصرف منابع و تفکیک پسماند کاغذی؛ پیوند هدف کاهش مصرف با جریان قابل بازیافت.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-109",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-011-REV00.docx",
+      "blob": "894f57fc1f4d72e84c9360ad528faa3e5889ae52",
+      "format": "docx",
+      "bytes": 1850142,
+      "topic": "فضای سبز صنعتی",
+      "topic_family": "فضای سبز",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–48، 70–72",
+      "generalized_finding": "دامنه فضای سبز و اهداف کاهش تنش محیطی؛ اعتبار ادعای قانونی و اثرگذاری باید مستقلاً بررسی شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-17.json",
+        "report_blob": "a3f0e4ede456cb8e962a7820eb9842774459ab48",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    },
+    {
+      "id": "KB-110",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-012-REV00.docx",
+      "blob": "f981d4114228c2e34d27945332e97be1ce8c357a",
+      "format": "docx",
+      "bytes": 247455,
+      "topic": "مدیریت و پاکسازی خاک آلوده",
+      "topic_family": "خاک، نشت و آمادگی اضطراری",
+      "locator": "خطوط 48، 59–71، 91–100، 106",
+      "generalized_finding": "تفکیک شناسایی، برآورد گستره آلودگی، پیشگیری از ریزش، انتخاب پاکسازی در محل یا خارج محل و هماهنگی اجرا و نظارت. تصمیم روش بر اساس ویژگی آلودگی؛ نام فرم و منطقه داخلی حذف شود.",
+      "review_status": "targeted_main_story_review_documented",
+      "evidence": {
+        "report": "knowledge-base/review/KB-TARGETED-REVIEW-BATCH-11.json",
+        "report_blob": "c3e43b27b08ce4735151e2f87912feb6576092a8",
+        "prior_screening_reports": [
+          "knowledge-base/review/KB-SCREENING-BATCH-08.json"
+        ]
+      },
+      "candidate_booklets": [
+        "D1T2",
+        "D2T1",
+        "D2T3",
+        "D3T3"
+      ],
+      "candidate_status": "title-based lead only; not a per-unit relevance decision",
+      "official_title_edition_status": "not independently verified; topic is descriptive, not official title",
+      "permission": "owner supplied for private review; republication rights unverified; no restricted text or forms",
+      "limitations": "targeted purpose/roles/selected clauses, not complete document or legal/scientific validation"
+    }
+  ],
+  "limits": [
+    "Topic descriptions are not certified official titles.",
+    "Candidate mappings are provisional, corrected using project titles: D1T2 soil; D1T4 environmental aspects. They are not dispositions or verified unit applicability.",
+    "Overlapping site-specific procedures are not independent technical validation; no historical legal limits, proprietary procedures or restricted forms used as generic requirements.",
+    "Per-unit review, applicable current edition, permissions and official legal sources, Word evidence and KB0/KB1 remain pending."
+  ]
+}
