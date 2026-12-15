@@ -4,7 +4,7 @@
   "title": "تدوین، بررسی و تحلیل شاخص ها و اهداف محیط زیستی و ارائه راهکار",
   "title_status": "CS_title_verified_summary_discrepancy_pending",
   "pack": "competency-training",
-  "stage": "pd0_recorded_draft_intake_and_native_allocation_validated",
+  "stage": "review_preview_rendered",
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -32,7 +32,8 @@
       "bytes": 841054,
       "content_opened": true,
       "main_xml_crc_verified": true,
-      "local_binary_bound": false
+      "local_binary_bound": true,
+      "sha256": "89b2c1034a3350a63f83d1b8b76c866668f6ec3a5a93871a40eaa4211b56fbe0"
     }
   ],
   "target_collection_average_pages": 80,
@@ -56,9 +57,9 @@
   "github_delivery": {
     "required": true,
     "destination": "booklets/D3T1/output/",
-    "status": "pending_no_word_generated"
+    "status": "pending_binary_transfer_receipt_recorded"
   },
-  "native_harness_status": "allocation_pass_init_not_run",
+  "native_harness_status": "11_prepared_and_review_bound_deterministic_diagnostics_pass_formal_acceptance_pending",
   "note": "Archive scaffold only. No title or structure inferred. Preserve all prior projects.",
   "input_commit": "fde9d9a7a6011be6b03ac2f0a0cfa1239299015e",
   "requirements": {
@@ -79,8 +80,72 @@
     "media": 2
   },
   "blockers": [
-    "Original draft DOCX not locally bound; supported connector returned base64 and verified document.xml CRC, but no file-reference transfer to local native runtime established.",
-    "Full paragraph and row reconciliation, image inspection, per-unit research and native init/prepare/review pending.",
-    "Target fonts and current site-specific rules require verification."
-  ]
+    "Native formal semantic acceptance and global QA not completed.",
+    "Target fonts unavailable; actual Word pagination may differ.",
+    "Current Iranian legal applicability and full ISO normative text not independently verified.",
+    "The competency form summary lists three stages; four detailed stages retained based on competency and assessment tables.",
+    "Original draft attribution surname from filename; full name unconfirmed.",
+    "GitHub binary transfer pending."
+  ],
+  "review_preview": {
+    "date": "2026-12-15",
+    "booklet": "D3T1",
+    "version": "2.0",
+    "status": "review_preview_not_formal_acceptance",
+    "docx": {
+      "file": "D3T1.docx",
+      "sha256": "387723870214f204be6fa896add6ffdeb29e957d0da699f281906072916d6884",
+      "bytes": 336690,
+      "pages": 83,
+      "manuscript_words_whitespace": 27793,
+      "tables": 34,
+      "figures": 3,
+      "index_entries": 75,
+      "index_pages_match": true,
+      "crc_ok": true
+    },
+    "checkpoint": {
+      "file": "D3T1-Harness.zip",
+      "sha256": "cfe906e22a2029ccc37f774fb24cb7ed982c2b1309bae810374a47b573eb5267",
+      "bytes": 6112245,
+      "entries": 198,
+      "crc_ok": true
+    },
+    "harness": {
+      "version": "2.3",
+      "requirements": 46,
+      "units": 11,
+      "prepare": 11,
+      "review_binding": 11,
+      "deterministic_diagnostics_issues": 0,
+      "formal_accepted_units": 0,
+      "global_qa": "not_run",
+      "expert_acceptance": false
+    },
+    "pd0_commit": "6c495cf0e700879fec6db694361b573b7d6c28e2",
+    "visuals": {
+      "source_logos_held": 2,
+      "new_charts": 3,
+      "overview_all_pages_before_final_alignment": true,
+      "final_index_alignment_sample": true,
+      "full_size_all_page_inspection": false
+    },
+    "master": {
+      "version": "1.0.1",
+      "requested_fonts": [
+        "B Lotus",
+        "Times New Roman"
+      ],
+      "target_fonts_available": false,
+      "render_fallback": true
+    },
+    "limitations": [
+      "Native formal semantic acceptance and global QA not completed.",
+      "Target fonts unavailable; actual Word pagination may differ.",
+      "Current Iranian legal applicability and full ISO normative text not independently verified.",
+      "The competency form summary lists three stages; four detailed stages retained based on competency and assessment tables.",
+      "Original draft attribution surname from filename; full name unconfirmed.",
+      "GitHub binary transfer pending."
+    ]
+  }
 }

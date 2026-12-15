@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-15",
+  "booklet": "D3T1",
+  "version": "2.0",
+  "status": "review_preview_not_formal_acceptance",
+  "docx": {
+    "file": "D3T1.docx",
+    "sha256": "387723870214f204be6fa896add6ffdeb29e957d0da699f281906072916d6884",
+    "bytes": 336690,
+    "pages": 83,
+    "manuscript_words_whitespace": 27793,
+    "tables": 34,
+    "figures": 3,
+    "index_entries": 75,
+    "index_pages_match": true,
+    "crc_ok": true
+  },
+  "checkpoint": {
+    "file": "D3T1-Harness.zip",
+    "sha256": "cfe906e22a2029ccc37f774fb24cb7ed982c2b1309bae810374a47b573eb5267",
+    "bytes": 6112245,
+    "entries": 198,
+    "crc_ok": true
+  },
+  "harness": {
+    "version": "2.3",
+    "requirements": 46,
+    "units": 11,
+    "prepare": 11,
+    "review_binding": 11,
+    "deterministic_diagnostics_issues": 0,
+    "formal_accepted_units": 0,
+    "global_qa": "not_run",
+    "expert_acceptance": false
+  },
+  "pd0_commit": "6c495cf0e700879fec6db694361b573b7d6c28e2",
+  "visuals": {
+    "source_logos_held": 2,
+    "new_charts": 3,
+    "overview_all_pages_before_final_alignment": true,
+    "final_index_alignment_sample": true,
+    "full_size_all_page_inspection": false
+  },
+  "master": {
+    "version": "1.0.1",
+    "requested_fonts": [
+      "B Lotus",
+      "Times New Roman"
+    ],
+    "target_fonts_available": false,
+    "render_fallback": true
+  },
+  "limitations": [
+    "Native formal semantic acceptance and global QA not completed.",
+    "Target fonts unavailable; actual Word pagination may differ.",
+    "Current Iranian legal applicability and full ISO normative text not independently verified.",
+    "The competency form summary lists three stages; four detailed stages retained based on competency and assessment tables.",
+    "Original draft attribution surname from filename; full name unconfirmed.",
+    "GitHub binary transfer pending."
+  ]
+}
