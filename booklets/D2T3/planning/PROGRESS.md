@@ -1,0 +1,3 @@
+# D2T3 — Progress
+
+2026-12-15: Owner explicitly selected D2T3. Archive scaffold created; awaiting three original files. Official title, source identities, requirements, runtime state and production not verified. Next: pin uploaded commit; verify originals and hashes; inventory and reconcile source visuals; inspect actual current DocNova Harness and applicable rules; plan substantive depth (~80 rendered pages); screen authorized shared KB; continue feasible stages. Record real review/gate and render evidence, preserve originals, commit actual versioned Word and verify remote SHA-256. No gate passes or output claimed.
