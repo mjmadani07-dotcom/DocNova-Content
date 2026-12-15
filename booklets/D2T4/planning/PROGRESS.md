@@ -1,0 +1,3 @@
+# D2T4 progress
+
+2026-12-15 — Owner explicitly selected D2T4. Created independent archive scaffold; awaiting original inputs. No title, Step/Knowledge counts, requirements or permissions inferred. No actual Harness execution yet. D1T2 and D1T3 files and checkpoints preserved. Verify internal title/code of each upload before drafting. Target approximately 80 rendered pages, substantive depth, autonomous feasible execution with real gate evidence. Use original archived Harness recovery as documented when available; no bypass of blocked operations. No simulated human approval; label review edition honestly.
