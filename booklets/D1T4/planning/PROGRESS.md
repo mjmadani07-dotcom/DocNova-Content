@@ -1,0 +1,3 @@
+# D1T4 — Progress
+
+2026-12-15: Owner explicitly selected D1T4. Independent archive scaffold prepared; awaiting three original Word inputs. No source extraction, title verification, Harness execution, or booklet production started. Preserve prior projects. After uploads, pin source commit, verify identity and hashes, reconcile forms and draft, plan substantive ~80-page output, inventory tables and images, use current actual Harness and document genuine gates. Apply mandatory learner-ready editorial/visual consistency and GitHub delivery policies in root AGENTS.md. No unverified title, counts or approvals.

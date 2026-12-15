@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T4",
+  "title": null,
+  "title_status": "unverified_pending_original_inputs",
+  "pack": "competency-training",
+  "stage": "awaiting_original_inputs",
+  "inputs": [],
+  "expected_input_roles": [
+    "competency",
+    "assessment",
+    "draft"
+  ],
+  "knowledge_base": "../../knowledge-base",
+  "knowledge_base_policy": "screen authorized relevant sources; generalize examples; preserve provenance",
+  "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T4",
+  "target_collection_average_pages": 80,
+  "delivery_target": "approximately 80 rendered pages with substantive content and verified layout",
+  "github_delivery": {
+    "required": true,
+    "destination": "booklets/D1T4/output/",
+    "format": "versioned DOCX",
+    "verification": "remote readback SHA-256",
+    "status": "pending_no_word_generated"
+  },
+  "execution_policy": "Read actual original forms and draft; verify identity and content; use real current DocNova Harness; inventory and reconcile source tables and media; apply mandatory learner-ready editorial and visual gate in AGENTS.md; record genuine QA and blockers.",
+  "note": "Archive manifest only, not Harness runtime schema. Owner selected D1T4 on 2026-12-15."
+}
