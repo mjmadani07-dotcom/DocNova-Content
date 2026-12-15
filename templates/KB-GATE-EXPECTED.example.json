@@ -1,0 +1,7 @@
+{
+  "booklet_code": null,
+  "catalog_commit": null,
+  "catalog_ids": [],
+  "knowledge_ids": [],
+  "note": "Derive independently from pinned actual catalog and native plan. Do not copy IDs from report to make validation pass."
+}

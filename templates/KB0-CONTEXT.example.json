@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "booklet_code": null,
+  "status": "NOT_RUN",
+  "catalog_commit": null,
+  "catalog_sha256": null,
+  "catalog_dispositions": [],
+  "inventory_reconciled": false,
+  "uncatalogued_dispositions": [],
+  "selected_sources": [],
+  "unit_context": [],
+  "gaps": [],
+  "native_binding_planned": false,
+  "chronology": {
+    "standards_analysis_at": null,
+    "kb0_completed_at": null,
+    "draft_opened_this_cycle": null,
+    "pd0_started_this_cycle": null,
+    "prior_draft_exposure": null
+  },
+  "note": "Populate from actual evidence; not a pass. Disposition fields: source_id, disposition, reason, evidence_locator, material_gap. Selected fields: source_id,path,identity_hash,verified_title,edition_status,owner,scope,locator,generalized_finding,limits,use_decision,content_read,context_permission_verified,site_specific_not_universal,confidentiality_checked. Per unit: knowledge_id,source_ids,application,no_specific_context_reason."
+}

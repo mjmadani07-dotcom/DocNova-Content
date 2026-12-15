@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "booklet_code": null,
+  "status": "NOT_RUN",
+  "artifact_sha256": null,
+  "native_sources_bound": false,
+  "unit_review": [],
+  "findings": [],
+  "note": "Per unit: knowledge_id,source_ids,artifact_locator,actual_application,generalization_checked,privacy_checked,technical_validity_checked,status,no_specific_context_reason. No fabricated PASS."
+}

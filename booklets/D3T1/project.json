@@ -85,7 +85,8 @@
     "Current Iranian legal applicability and full ISO normative text not independently verified.",
     "The competency form summary lists three stages; four detailed stages retained based on competency and assessment tables.",
     "Original draft attribution surname from filename; full name unconfirmed.",
-    "GitHub binary transfer pending."
+    "GitHub binary transfer pending.",
+    "KB0/KB1 contextual compliance not established for v2."
   ],
   "review_preview": {
     "date": "2026-12-15",
@@ -147,5 +148,12 @@
       "Original draft attribution surname from filename; full name unconfirmed.",
       "GitHub binary transfer pending."
     ]
+  },
+  "context_compliance": {
+    "kb0": "NOT_RUN_IN_V2_PRODUCTION",
+    "kb1": "NOT_RUN_IN_V2_PRODUCTION",
+    "finding": "No documented substantive shared KB use in v2; contextual conformance not established",
+    "next": "Reconstruct context from actual authorized sources and audit v2 per unit; create revision only when explicitly requested; do not retrospectively claim pre-draft sequence",
+    "policy_commit": "6593935cf9ad86e83a287a340589f3d8cbb60556"
   }
 }
