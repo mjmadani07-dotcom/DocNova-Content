@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "status": "binary_upload_pending",
+  "records": [
+    {
+      "code": "D1T2",
+      "file": "D1T2-Booklet-Review-v2.docx",
+      "pages": 49,
+      "bytes": 154446,
+      "sha256": "de0bcdae0ce04b725bd352cb41e265c7ef23fcf8fdf60579f1ae8265edeab5c9",
+      "status": "superseded review",
+      "destination": "booklets/D1T2/output/D1T2-Booklet-Review-v2.docx",
+      "github_binary_delivery": "pending"
+    },
+    {
+      "code": "D1T2",
+      "file": "D1T2-Booklet-Review-v3.docx",
+      "pages": 81,
+      "bytes": 193417,
+      "sha256": "f4b2f479885c1e9560d6305cb34bbca11345c91ef33cd5a0bbed2a680a91eb08",
+      "status": "latest review",
+      "destination": "booklets/D1T2/output/D1T2-Booklet-Review-v3.docx",
+      "github_binary_delivery": "pending"
+    },
+    {
+      "code": "D2T4",
+      "file": "D2T4-Booklet-Review-v2.docx",
+      "pages": 79,
+      "bytes": 200617,
+      "sha256": "b7c98e4abe0d89e165c99a0062cf230bcb4d3486cef07c34fdcab8c2dbbd6057",
+      "status": "latest review",
+      "destination": "booklets/D2T4/output/D2T4-Booklet-Review-v2.docx",
+      "github_binary_delivery": "pending"
+    },
+    {
+      "code": "D2T1",
+      "file": "D2T1-Booklet-Review-v1.docx",
+      "pages": 87,
+      "bytes": 268721,
+      "sha256": "45c28a0ebbe00e9877ce99d9b7cb16e5f60e75cb6040b7c47e4f72a96e5f91a6",
+      "status": "latest review",
+      "destination": "booklets/D2T1/output/D2T1-Booklet-Review-v1.docx",
+      "github_binary_delivery": "pending"
+    }
+  ],
+  "not_available": [
+    {
+      "code": "D1T3",
+      "reason": "no complete Word deliverable"
+    }
+  ],
+  "bundle": "DocNova-Booklets-GitHub-Outputs.zip",
+  "verification": "local SHA-256 matches prior receipts; remote binary not uploaded"
+}
