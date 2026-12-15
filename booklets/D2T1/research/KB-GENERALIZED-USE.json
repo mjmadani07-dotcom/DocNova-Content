@@ -1,0 +1,36 @@
+{
+  "authorization": "Owner explicitly requested generalized industrial examples without refinery-specific scope; no original document publication authorized.",
+  "total": 110,
+  "screened": 6,
+  "selected": 4,
+  "not_selected_after_screening": 2,
+  "unread": 104,
+  "method": "Legacy Word CFB/CLX text reviewed through native GitHub connector; only generalized analytical notes used.",
+  "sources": [
+    {
+      "id": "KB-CHECK",
+      "file": "SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+      "topic": "inspection checklist topics and observable criteria"
+    },
+    {
+      "id": "KB-MON",
+      "file": "SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "topic": "performance monitoring, review, corrective action"
+    },
+    {
+      "id": "KB-OIL",
+      "file": "SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "topic": "used oil and filter traceability, storage and transfer"
+    },
+    {
+      "id": "KB-WASTE",
+      "file": "SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "topic": "waste prevention and reduction, cross-functional improvement"
+    }
+  ],
+  "boundary": "No facility names, actual performance data, proprietary criteria, weights or frequencies transferred into learner examples. Synthetic scenario data. Private originals remain unchanged."
+}

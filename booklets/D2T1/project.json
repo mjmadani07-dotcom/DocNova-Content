@@ -4,7 +4,7 @@
   "title": "اجرای بازرسی‌ها و ممیزی‌های محیط‌زیستی دوره‌ای و موردی",
   "title_status": "verified_from_both_forms_and_draft",
   "pack": "competency-training",
-  "stage": "unit_01_review_revise_eight_prepared",
+  "stage": "complete_word_review_preview_delivered",
   "inputs": [
     {
       "file": "شایستگی D2T1docx.docx",
@@ -46,6 +46,8 @@
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers",
   "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T1 on 2026-12-15.",
   "source_commit": "997427b14ae1d8c6fc5e1380a2b0e208ccab88ce",
-  "latest_checkpoint": "DocNova-D2T1-Harness-checkpoint-01.zip",
-  "acceptance": "native_plan_validated_9_38; first unit revise; remaining eight pending"
+  "latest_checkpoint": "DocNova-D2T1-Harness-checkpoint-02.zip",
+  "acceptance": "full Word review preview; native semantic review/candidate/global QA pending",
+  "latest_word_review": "D2T1-Booklet-Review-v1.docx",
+  "review_pages": 87
 }
