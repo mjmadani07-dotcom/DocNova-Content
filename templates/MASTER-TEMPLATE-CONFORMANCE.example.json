@@ -2,7 +2,7 @@
   "schema_version": 1,
   "booklet_code": null,
   "template_id": "DN-COMPETENCY-MASTER",
-  "template_version": "1.0.0",
+  "template_version": "1.0.1",
   "contract_repository": "mjmadani07-dotcom/DocNova",
   "contract_commit": null,
   "reference_or_master_sha256": null,
@@ -52,5 +52,13 @@
   },
   "native_qa_status": "NOT_RUN",
   "expert_approval": "NOT_RUN",
-  "note": "Starter evidence form only. Populate with actual values; null and NOT_RUN never count as passing."
+  "note": "Starter evidence form only. Populate with actual values; null and NOT_RUN never count as passing.",
+  "target_font_verification": {
+    "required": [
+      "B Lotus",
+      "Times New Roman"
+    ],
+    "status": "NOT_RUN",
+    "preview_substitutions": []
+  }
 }
