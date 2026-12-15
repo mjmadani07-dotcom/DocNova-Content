@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-15",
+  "version": "3.0",
+  "status": "limited_context_remediation_review_not_gate_pass",
+  "previous": "V2 preserved",
+  "word": {
+    "filename": "D3T1-v3.docx",
+    "sha256": "6a63643ff078eae01c3131fb2166f7da82b579fcf36fda7c36e1b273676a2718",
+    "bytes": 339891,
+    "pages": 85,
+    "tables": 34,
+    "figures": 3,
+    "index_cached_references_updated": 75
+  },
+  "catalog": {
+    "git_blob": "2677672f29e985d71deea1578ce2aa4912be5695",
+    "records": 110,
+    "selected": 5,
+    "not_fully_dispositioned": 105
+  },
+  "selected_sources": [
+    {
+      "id": "KB-025",
+      "file": "SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "locator": "بخش‌های ۳ و ۶، به‌ویژه ۶-۱ و ۶-۲",
+      "finding": "تفکیک مسئولیت نظارت، پایش محلی و اقدام عملیاتی؛ بررسی کنترل‌ها و نتایج و پیگیری انحراف.",
+      "use": "generalized contextual evidence only",
+      "publication_rights": "not established",
+      "current_edition": "not verified"
+    },
+    {
+      "id": "KB-016",
+      "file": "SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "locator": "بخش‌های ۱ تا ۳",
+      "finding": "کاهش پسماند در مبدأ، بازیابی و مشارکت بین واحدها؛ عدم تعمیم شاخص امتیازدهی محلی.",
+      "use": "generalized contextual evidence only",
+      "publication_rights": "not established",
+      "current_edition": "not verified"
+    },
+    {
+      "id": "KB-018",
+      "file": "SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "locator": "بخش ۳ و ۶-۲",
+      "finding": "کنترل تحویل، جلوگیری از اختلاط و ریزش روغن کارکرده؛ نقش تعمیرات و محیط‌زیست.",
+      "use": "generalized contextual evidence only",
+      "publication_rights": "not established",
+      "current_edition": "not verified"
+    },
+    {
+      "id": "KB-005",
+      "file": "SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+      "locator": "بخش‌های ۳ و ۵-۱ و ۵-۲",
+      "finding": "ثبت درخواست، ارجاع به مسئول، پاسخ و پیگیری ذی‌نفعان؛ سند تاریخی.",
+      "use": "generalized contextual evidence only",
+      "publication_rights": "not established",
+      "current_edition": "not verified"
+    },
+    {
+      "id": "KB-003",
+      "file": "SPGC-GEN-PR-HSE-ENV-001-REV00.doc",
+      "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+      "locator": "بخش ۵؛ Objective, Data acquisition, General Organisation, Technical support",
+      "finding": "رابطه پایش هوا با شرایط عملیاتی و هواشناسی، ثبت داده، نگهداری و آموزش؛ مشخصات تاریخی و محلی تجویز نشد.",
+      "use": "generalized contextual evidence only",
+      "publication_rights": "not established",
+      "current_edition": "not verified"
+    }
+  ],
+  "unit_review": [
+    {
+      "knowledge_id": "S01-K01",
+      "source_ids": [
+        "KB-025",
+        "KB-016"
+      ],
+      "application": "داشبورد متوازن، مالکیت داده و اقدام در پسماند",
+      "artifact_locator": "Heading 2 #1; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S01-K02",
+      "source_ids": [
+        "KB-025",
+        "KB-016"
+      ],
+      "application": "هدف کاهش واقعی تولید پسماند و مشارکت عملیاتی",
+      "artifact_locator": "Heading 2 #2; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S02-K01",
+      "source_ids": [
+        "KB-003",
+        "KB-025"
+      ],
+      "application": "تحلیل غلظت با سوابق عملیات، اعتبار داده و هواشناسی",
+      "artifact_locator": "Heading 2 #3; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S02-K02",
+      "source_ids": [
+        "KB-025",
+        "KB-016"
+      ],
+      "application": "تفکیک نرخ تکمیل اقدام از اثربخشی و بازگشایی موارد تکراری",
+      "artifact_locator": "Heading 2 #4; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S03-K01",
+      "source_ids": [
+        "KB-018",
+        "KB-005"
+      ],
+      "application": "تحلیل اختلاف تراز تحویل روغن و پیگیری علت",
+      "artifact_locator": "Heading 2 #5; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S03-K02",
+      "source_ids": [
+        "KB-003",
+        "KB-016"
+      ],
+      "application": "هزینه چرخه عمر و کیفیت داده در انتخاب گزینه",
+      "artifact_locator": "Heading 2 #6; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S03-K03",
+      "source_ids": [
+        "KB-016",
+        "KB-018"
+      ],
+      "application": "ردیابی جریان پسماند و نسبت بازیابی اثبات‌شده",
+      "artifact_locator": "Heading 2 #7; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S04-K01",
+      "source_ids": [
+        "KB-005",
+        "KB-025"
+      ],
+      "application": "ثبت و تعیین تکلیف نظرهای ذی‌نفعان",
+      "artifact_locator": "Heading 2 #8; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S04-K02",
+      "source_ids": [
+        "KB-003",
+        "KB-025"
+      ],
+      "application": "کفایت پوشش ایستگاه و داده در شرایط غیرعادی",
+      "artifact_locator": "Heading 2 #9; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S04-K03",
+      "source_ids": [
+        "KB-025",
+        "KB-005"
+      ],
+      "application": "کنترل نسخه، تصویب، ابلاغ و بازتولید گزارش",
+      "artifact_locator": "Heading 2 #10; first theory paragraph",
+      "actual_content_presence_verified": true
+    },
+    {
+      "knowledge_id": "S04-K04",
+      "source_ids": [
+        "KB-025",
+        "KB-016",
+        "KB-005"
+      ],
+      "application": "بازنگری هدف پس از تغییر شرایط و مقصد پسماند",
+      "artifact_locator": "Heading 2 #11; first theory paragraph",
+      "actual_content_presence_verified": true
+    }
+  ],
+  "kb0": "BLOCKED_FULL_CATALOG_RECONCILIATION",
+  "kb1": "PARTIAL_CONTEXT_APPLICATION_VERIFIED_NOT_ACCEPTANCE",
+  "chronology": "Prior draft already read and V2 produced; no retroactive blind-first claim",
+  "native_rebind": "NOT_RUN",
+  "limitations": [
+    "No complete catalog reconciliation or actual native acceptance",
+    "Target fonts unavailable, preview pagination",
+    "Overview inspected all 85 pages; detailed full-size QA incomplete; cached field update performed after overview",
+    "Current editions and rights of internal sources not independently certified; no raw forms, site limits or identifiers published in learner text",
+    "Actual GitHub binary upload/readback pending"
+  ]
+}
