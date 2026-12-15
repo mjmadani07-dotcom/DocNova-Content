@@ -4,7 +4,7 @@
   "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
   "title_status": "verified_against_three_original_inputs",
   "pack": "competency-training",
-  "stage": "intake_validated_partial_native_prepare",
+  "stage": "native_prepare_complete_pending_original_binary_binding",
   "inputs": [
     {
       "role": "competency",
@@ -68,24 +68,28 @@
   "harness": {
     "version": "2.3",
     "init": "pass",
-    "prepare_success": 10,
-    "prepare_blocked": [
-      "S03-K02"
-    ],
+    "prepare_success": 11,
+    "prepare_blocked": [],
     "authored_units": 0,
-    "accepted_units": 0
+    "accepted_units": 0,
+    "research_prepared_not_accepted": true
   },
   "checkpoint": {
-    "file": "D1T1_Intake_Checkpoint.zip",
-    "sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
-    "bytes": 714895,
+    "file": "D1T1_Checkpoint_02.zip",
+    "sha256": "72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d",
+    "bytes": 799749,
     "remote_binary_uploaded": false
   },
   "blockers": [
     "original DOCX binaries not bound to local runtime",
     "official current effluent limits and site permit not verified",
-    "S03-K02 IR-INDEX excerpt retrieval failed",
     "table row-level reconciliation pending",
     "figure replacements and reuse rights pending"
-  ]
+  ],
+  "checkpoint_previous": {
+    "file": "D1T1_Intake_Checkpoint.zip",
+    "sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
+    "bytes": 714895,
+    "remote_binary_uploaded": false
+  }
 }

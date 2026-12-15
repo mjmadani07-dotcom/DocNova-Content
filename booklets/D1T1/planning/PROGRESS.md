@@ -8,3 +8,9 @@
 - Original DOCX binaries not locally bound. Native state remains 11 pending. No manuscript, candidate, global QA, rendered Word, or verified binary GitHub delivery.
 - Recovery ZIP is a local downloadable checkpoint, not a remotely archived binary. SHA-256 e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d.
 - Next: bind originals, resolve legal retrieval and applicability, reconcile table rows, author/review units, rebuild figures, assemble, render and inspect all pages. Preserve previous booklets.
+
+## Resume checkpoint 02 — 2026-12-15
+- Restored the exact prior checkpoint from Library (SHA-256 verified); isolated native Harness 2.3 restored using both official updates without overrides.
+- Archived previous checkpoint in the isolated copy, revised research queries and expanded legal evidence. Native init and prepare succeeded for all 11 units (all states still pending; zero authored/accepted).
+- Original binary binding, 32-table row reconciliation, legal limit applicability, full drafting, Word render and verified binary GitHub delivery remain pending.
+- New local recovery ZIP: D1T1_Checkpoint_02.zip, 799749 bytes, SHA-256 72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d. Remote binary not uploaded. Prior checkpoint preserved.

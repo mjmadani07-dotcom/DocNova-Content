@@ -1,0 +1,7 @@
+# D1T1 — legal evidence follow-up, 2026-12-15
+
+- Water pollution bylaw, art. 5 and 14: https://www.abfa-ilam.ir/pages/laws/?n=16&sec=show .
+- Cabinet decision 1401/12/21, 241670/T59793H, art. 2(3), refers to effluent standards 1527-32 of 1373/05/30: https://hoghogh.ai/circulars/c-74feff89 .
+- Amendment 1403/08/20, 127938/T63045H, issued 1403/08/23, adds marine and wetland provisions to article 2: https://hoghogh.ai/circulars/c-376a6bb8 ; parliamentary print reproduction https://faolex.fao.org/docs/pdf/ira235035.pdf p. 2; primary Parliament URL inaccessible; screenshot unavailable for FAOLEX copy. The parliamentary print text cites wetland table 2 and amendment 1400/12/01, preferred over inconsistent secondary reproductions pending official verification.
+- Marine standard 1399 cover and p. 3 inspected visually, arts. 3–6 text inspected: https://www.zslotus.com/wp-content/uploads/2024/08/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF%D8%AA%D8%AE%D9%84%D9%8A%D9%87%D8%A8%D9%87%D8%AF%D8%B1%D9%8A%D8%A7%D9%87%D8%A7%D9%8A%D8%A7%D9%8A%D8%B1%D8%A7%D9%86.pdf . Match 1399 text to 1400 promulgation and subsequent amendments before asserting numeric criteria.
+- Revised S03-K02 queries and expanded IR-INDEX note; native prepare succeeded, retrieving five evidence items across four sources. Legal evidence remains classified unverified_applicability. No numeric limit or actual site permit accepted. Assess destination, applicable legal instrument, receptor category, measurement point, parameter, unit, time basis and method before compliance conclusion.

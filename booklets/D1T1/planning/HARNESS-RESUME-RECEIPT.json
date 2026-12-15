@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-15",
+  "stage": "native_prepare_complete_not_authored",
+  "version": "2.3",
+  "original_checkpoint_sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
+  "restoration": {
+    "update_2_2": "pass (14 files)",
+    "update_2_3": "pass (21 files)",
+    "pack_version": "2.3",
+    "original_checkpoint_preserved": true
+  },
+  "native_init": "pass",
+  "native_prepare": [
+    {
+      "unit": "S01-K01",
+      "exit_code": 0,
+      "evidence_count": 3,
+      "evidence_sha256": "4ffdfc8b70d07004b3dcc469424b9f72d7ffb395ac43000387e06f42ecaae27e"
+    },
+    {
+      "unit": "S01-K02",
+      "exit_code": 0,
+      "evidence_count": 3,
+      "evidence_sha256": "621abf10eada4c1dd6ab39baf11eef36dc131aed028f175273637fde50631b69"
+    },
+    {
+      "unit": "S01-K03",
+      "exit_code": 0,
+      "evidence_count": 2,
+      "evidence_sha256": "afb2469e6f32b7cec55afde3763b760af3e09885640420e29add149015f7d075"
+    },
+    {
+      "unit": "S01-K04",
+      "exit_code": 0,
+      "evidence_count": 2,
+      "evidence_sha256": "fe9f6d85c10b1534703d12ac22fa1b8585f7d94107a9bba1550ec9eae0ac96e3"
+    },
+    {
+      "unit": "S02-K01",
+      "exit_code": 0,
+      "evidence_count": 5,
+      "evidence_sha256": "d2cabb05570ba99d6a08e63b35222d356b8c48fb9ad335de04a1c5af5927c011"
+    },
+    {
+      "unit": "S02-K02",
+      "exit_code": 0,
+      "evidence_count": 5,
+      "evidence_sha256": "08d3ea2e57d2e822a637d77478ff33f0080a287f044ae04aba65e4314373e4bd"
+    },
+    {
+      "unit": "S02-K03",
+      "exit_code": 0,
+      "evidence_count": 3,
+      "evidence_sha256": "03d3ce74db7c66f608769f65f513375b263281a372ec36c147082dbeb68b143d"
+    },
+    {
+      "unit": "S03-K01",
+      "exit_code": 0,
+      "evidence_count": 3,
+      "evidence_sha256": "04ec21dea1b3c74d0e006aee467e12e967ec31f47b7edc6641d92e1fea5b0c4b"
+    },
+    {
+      "unit": "S03-K02",
+      "exit_code": 0,
+      "evidence_count": 5,
+      "evidence_sha256": "713964814e7d9472b374a7d4334e7f04a465a4bca41aed419bc04c6eb04b245d"
+    },
+    {
+      "unit": "S03-K03",
+      "exit_code": 0,
+      "evidence_count": 3,
+      "evidence_sha256": "501d1a2b16e0cadb8f6d83ff7ea97ef3d10340e8ec77db34be8b3d44b96f66fc"
+    },
+    {
+      "unit": "S03-K04",
+      "exit_code": 0,
+      "evidence_count": 4,
+      "evidence_sha256": "f42b5d34e8b83a68a2028a45bfaff450e3cb63211fe2de31259f04db140c3b65"
+    }
+  ],
+  "authored_units": 0,
+  "accepted_units": 0,
+  "legal_applicability": "unverified",
+  "original_local_binary_binding": "pending",
+  "table_reconciliation": "pending",
+  "word_render": "not run",
+  "checkpoint": {
+    "file": "D1T1_Checkpoint_02.zip",
+    "sha256": "72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d",
+    "bytes": 799749,
+    "remote_binary_uploaded": false
+  }
+}
