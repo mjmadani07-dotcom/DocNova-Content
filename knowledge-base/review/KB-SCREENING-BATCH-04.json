@@ -1,0 +1,220 @@
+{
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "utility_commit": "1e30198ab6a0633faae572c7edb764970fcd19c3",
+  "method": "automated main story screening; no source excerpt archived",
+  "items": [
+    {
+      "id": "KB-052",
+      "blob": "c09f596a672b9c49fa5a98088ad2ac447e421e1b",
+      "status": "main_story_extracted_screening_only",
+      "characters": 5941,
+      "nonempty_lines": 74,
+      "persian_letters": 4528,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 1,
+        "خاک و نشت": 3,
+        "پسماند": 27,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 6,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-053",
+      "blob": "87d7c78e20d83ac52643eb3db6a6e42aca230c01",
+      "status": "main_story_extracted_screening_only",
+      "characters": 17259,
+      "nonempty_lines": 238,
+      "persian_letters": 11410,
+      "topic_keyword_counts": {
+        "آب و پساب": 3,
+        "خاک و نشت": 4,
+        "پسماند": 98,
+        "پایش و آزمایشگاه": 26,
+        "شاخص و گزارش": 5,
+        "اقدام اصلاحی و رفع آلودگی": 1,
+        "رویه و مسئولیت": 6,
+        "آموزش و ارتباط": 4
+      },
+      "purpose_line": 31
+    },
+    {
+      "id": "KB-054",
+      "blob": "5150ec4e95139a956563c7294821830c13efde1b",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8251,
+      "nonempty_lines": 124,
+      "persian_letters": 6217,
+      "topic_keyword_counts": {
+        "پسماند": 31,
+        "پایش و آزمایشگاه": 3,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 11,
+        "آموزش و ارتباط": 2
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-055",
+      "blob": "74abf7762df9f2ae64116e742442c91f4c1c2878",
+      "status": "main_story_extracted_screening_only",
+      "characters": 9510,
+      "nonempty_lines": 99,
+      "persian_letters": 7199,
+      "topic_keyword_counts": {
+        "هوا و انتشار": 8,
+        "خاک و نشت": 1,
+        "پسماند": 4,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 5,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-056",
+      "blob": "b6f50171b87296feb20607e57fb792115ad257f4",
+      "status": "main_story_extracted_screening_only",
+      "characters": 14698,
+      "nonempty_lines": 366,
+      "persian_letters": 10149,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 2,
+        "خاک و نشت": 2,
+        "پسماند": 116,
+        "پایش و آزمایشگاه": 2,
+        "بازرسی و ممیزی": 5,
+        "شاخص و گزارش": 10,
+        "رویه و مسئولیت": 12,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-057",
+      "blob": "2f982c76be1c246d9d3c408da4c8891d731465a0",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6132,
+      "nonempty_lines": 81,
+      "persian_letters": 4536,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 31,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 6,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-058",
+      "blob": "c97194e1afd63feebf02b009884e1770a60a8343",
+      "status": "main_story_extracted_screening_only",
+      "characters": 12987,
+      "nonempty_lines": 154,
+      "persian_letters": 8758,
+      "topic_keyword_counts": {
+        "آب و پساب": 2,
+        "پسماند": 106,
+        "شاخص و گزارش": 10,
+        "رویه و مسئولیت": 15,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-059",
+      "blob": "1a690929b9b7f34bcb673d9b5e8cf10b13b28d25",
+      "status": "main_story_extracted_screening_only",
+      "characters": 5622,
+      "nonempty_lines": 75,
+      "persian_letters": 3860,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 43,
+        "پایش و آزمایشگاه": 1,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 4,
+        "آموزش و ارتباط": 2
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-060",
+      "blob": "940946b48d706134f24d30936bdbfca7b90d9b5a",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8793,
+      "nonempty_lines": 111,
+      "persian_letters": 6341,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 68,
+        "بازرسی و ممیزی": 2,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 12,
+        "آموزش و ارتباط": 3
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-061",
+      "blob": "246ca94056f5a5a45879445fc0e4ced83a5f9f7d",
+      "status": "main_story_extracted_screening_only",
+      "characters": 12640,
+      "nonempty_lines": 216,
+      "persian_letters": 8914,
+      "topic_keyword_counts": {
+        "آب و پساب": 18,
+        "هوا و انتشار": 23,
+        "خاک و نشت": 4,
+        "پسماند": 18,
+        "پایش و آزمایشگاه": 2,
+        "جنبه و ریسک": 3,
+        "شاخص و گزارش": 6,
+        "رویه و مسئولیت": 14
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-062",
+      "blob": "b78d25535cf6e1aa703473f72e67c2d3941e5166",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6293,
+      "nonempty_lines": 89,
+      "persian_letters": 4839,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 38,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 13,
+        "آموزش و ارتباط": 3
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-063",
+      "blob": "02eb8a54198a3f315cb8805d9412d0c6dc3316de",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6905,
+      "nonempty_lines": 85,
+      "persian_letters": 4859,
+      "topic_keyword_counts": {
+        "آب و پساب": 2,
+        "هوا و انتشار": 2,
+        "پسماند": 31,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 8,
+        "آموزش و ارتباط": 2
+      },
+      "purpose_line": null
+    }
+  ]
+}
