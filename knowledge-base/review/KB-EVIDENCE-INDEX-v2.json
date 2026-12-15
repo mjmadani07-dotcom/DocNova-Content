@@ -1,0 +1,4881 @@
+{
+  "date": "2026-12-15",
+  "source_baseline": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "inventory_blob": "283c9d08f67af7325fdfc3307d088dd11925e033",
+  "previous_index_blob": "996cc88e2c7cfe1df75b7cd797d7890b0adca02a",
+  "scope": "consolidation of existing extraction and screening receipts; not new full document review",
+  "counts": {
+    "main_story_extracted_screening_only": 102,
+    "fresh_main_story_targeted_section_screening": 8
+  },
+  "records": [
+    {
+      "id": "KB-001",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-001-REV00.doc",
+      "blob": "4f781f3375a59f07addc0eb37e79dcf7625b22fb",
+      "bytes": 239616,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-001",
+          "blob": "4f781f3375a59f07addc0eb37e79dcf7625b22fb",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9186,
+          "nonempty_lines": 98,
+          "persian_letters": 6914,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 2,
+            "خاک و نشت": 2,
+            "پسماند": 2,
+            "پایش و آزمایشگاه": 5,
+            "بازرسی و ممیزی": 1,
+            "جنبه و ریسک": 2,
+            "شاخص و گزارش": 14,
+            "رویه و مسئولیت": 19,
+            "آموزش و ارتباط": 38
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "آموزش و فرهنگ‌سازی، مسئولیت قراردادی کنترل آلودگی",
+          "characters": 9186,
+          "limit": "زمینه آموزشی؛ مسئولیت خاص پیمانکار عیناً به همه پالایشگاه‌ها تعمیم داده نشود."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-002",
+      "path": "knowledge-base/inbox/SPGC-COM-WI-HSE-ENV-002-REV00.doc",
+      "blob": "18bfd4dda21c8caf92ea9823c520074274bffdf5",
+      "bytes": 271360,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-002",
+          "blob": "18bfd4dda21c8caf92ea9823c520074274bffdf5",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11896,
+          "nonempty_lines": 153,
+          "persian_letters": 8968,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 4,
+            "خاک و نشت": 1,
+            "پسماند": 50,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 16
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "مدیریت پسماند لامپ‌های حاوی جیوه",
+          "characters": 11896,
+          "limit": "مثال عمومی از منبع بالقوه آلودگی؛ دستورالعمل سایت و روش امحا مبنای عمومی نیست."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-003",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-001-REV00.doc",
+      "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+      "bytes": 1853440,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-003",
+          "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9714,
+          "nonempty_lines": 210,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 7,
+            "پایش و آزمایشگاه": 20,
+            "بازرسی و ممیزی": 1,
+            "جنبه و ریسک": 3,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 3,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": 78
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-003",
+          "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9714,
+          "nonempty_lines": 210,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 7,
+            "پایش و آزمایشگاه": 20,
+            "بازرسی و ممیزی": 1,
+            "جنبه و ریسک": 3,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 3,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": 78
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D2T2/quality/KB-CONTEXT-REVIEW-v4.json",
+          "report_blob": "5217c0829b564bb84e1ea6b72b46fd9d09b2a9ac",
+          "status": "prior_targeted_content_review",
+          "locator": "Procedure 5: Objective; Data acquisition; General Organisation; Technical support; maintenance package",
+          "finding": "Ambient air and meteorological monitoring; sensor/logger/network links; instrument calibration, training, maintenance and support responsibilities. Historical technology and response times excluded.",
+          "limit": null
+        },
+        {
+          "path": "booklets/D3T1/quality/KB-CONTEXT-REVIEW-v3.json",
+          "report_blob": "de3cc470f1b079ee383ed78d5ec9d95cded6a49d",
+          "status": "prior_targeted_content_review",
+          "locator": "بخش ۵؛ Objective, Data acquisition, General Organisation, Technical support",
+          "finding": "رابطه پایش هوا با شرایط عملیاتی و هواشناسی، ثبت داده، نگهداری و آموزش؛ مشخصات تاریخی و محلی تجویز نشد.",
+          "limit": "generalized contextual evidence only"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-004",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-002-REV00.doc",
+      "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+      "bytes": 400896,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-004",
+          "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+          "status": "blocked",
+          "reason": "Error: piece table missing"
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-004",
+          "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12245,
+          "nonempty_lines": 270,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "هوا و انتشار": 11,
+            "پایش و آزمایشگاه": 45,
+            "جنبه و ریسک": 5,
+            "شاخص و گزارش": 12,
+            "رویه و مسئولیت": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "parse_failed",
+          "topic": "استخراج CLX ناموفق",
+          "characters": null,
+          "limit": "عدم دسترسی به متن؛ نیازمند ابزار خواندن معتبر، نه نتیجه‌گیری درباره ارتباط."
+        },
+        {
+          "path": "booklets/D2T2/quality/KB-CONTEXT-REVIEW-v4.json",
+          "report_blob": "5217c0829b564bb84e1ea6b72b46fd9d09b2a9ac",
+          "status": "prior_targeted_content_review",
+          "locator": "Purpose 1; Responsibilities; Procedure 5, Principles 1.2, 2.1, environmental reporting administrator/users",
+          "finding": "Distinguishes process discharge, ambient air, groundwater and seawater, meteorological conditions; shared database and coordination between production, control room, IT, HSE, and other users. Historical site-specific design and technology excluded.",
+          "limit": null
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-005",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-004-REV00.doc",
+      "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+      "bytes": 196096,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-005",
+          "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 2668,
+          "nonempty_lines": 58,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 4
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "read_smoke_only",
+          "topic": "آزمون قبلی استخراج متن اصلی",
+          "characters": 2668,
+          "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
+        },
+        {
+          "path": "booklets/D3T1/quality/KB-CONTEXT-REVIEW-v3.json",
+          "report_blob": "de3cc470f1b079ee383ed78d5ec9d95cded6a49d",
+          "status": "prior_targeted_content_review",
+          "locator": "بخش‌های ۳ و ۵-۱ و ۵-۲",
+          "finding": "ثبت درخواست، ارجاع به مسئول، پاسخ و پیگیری ذی‌نفعان؛ سند تاریخی.",
+          "limit": "generalized contextual evidence only"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-006",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-005-REV01.doc",
+      "blob": "aefcebf02db6fbcf56e9b8436d2202b83cab2ece",
+      "bytes": 314880,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-006",
+          "blob": "aefcebf02db6fbcf56e9b8436d2202b83cab2ece",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6677,
+          "nonempty_lines": 239,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "پسماند": 8,
+            "جنبه و ریسک": 5,
+            "رویه و مسئولیت": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+          "characters": 6677,
+          "limit": "عدم تطابق واژه، دلیل قطعی حذف نیست."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-007",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-006-REV00.doc",
+      "blob": "f689b0cd90c2e1208cb535646708686423912894",
+      "bytes": 15252480,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-007",
+          "blob": "f689b0cd90c2e1208cb535646708686423912894",
+          "status": "blocked",
+          "reason": "Error: piece table missing"
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-007",
+          "blob": "f689b0cd90c2e1208cb535646708686423912894",
+          "status": "main_story_extracted_screening_only",
+          "characters": 45487,
+          "nonempty_lines": 1142,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 129,
+            "پسماند": 10,
+            "پایش و آزمایشگاه": 5,
+            "جنبه و ریسک": 2,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": 67
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-008",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-007-REV00.doc",
+      "blob": "5177a3c3a19281b057cb00e27a70022ce58a590f",
+      "bytes": 472576,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-008",
+          "blob": "5177a3c3a19281b057cb00e27a70022ce58a590f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12257,
+          "nonempty_lines": 198,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 1,
+            "پسماند": 2,
+            "پایش و آزمایشگاه": 5,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+          "characters": 12257,
+          "limit": "نیازمند غربال تکمیلی."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-009",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-008-REV00.doc",
+      "blob": "0a3cc0defa486ccebb5650516e5bd0614e9d6d5e",
+      "bytes": 207872,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-009",
+          "blob": "0a3cc0defa486ccebb5650516e5bd0614e9d6d5e",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6198,
+          "nonempty_lines": 98,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "خاک و نشت": 1,
+            "جنبه و ریسک": 32,
+            "رویه و مسئولیت": 2,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": 45
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "تعریف محیط زیست شامل خاک و سایر اجزا",
+          "characters": 6198,
+          "limit": "مفهوم عمومی؛ تعریف قانونی باید از قانون حاکم استخراج شود."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-010",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-009-REV00.doc",
+      "blob": "d01a4d714123430effbbf5b2dc39a52b99bf198d",
+      "bytes": 233984,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-010",
+          "blob": "d01a4d714123430effbbf5b2dc39a52b99bf198d",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8663,
+          "nonempty_lines": 139,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 2,
+            "خاک و نشت": 8,
+            "پسماند": 8,
+            "پایش و آزمایشگاه": 4,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 3,
+            "آموزش و ارتباط": 24
+          },
+          "purpose_line": 52
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "موضوعات آموزش حفاظت خاک و آلودگی صنعتی",
+          "characters": 8663,
+          "limit": "زمینه آموزشی؛ منبع مستقل علمی نیست."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-011",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-010-REV00.doc",
+      "blob": "79b6b209fb87684df43fef451707c6a655aba06f",
+      "bytes": 8600064,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-011",
+          "blob": "79b6b209fb87684df43fef451707c6a655aba06f",
+          "status": "blocked",
+          "reason": "Error: piece table missing"
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-011",
+          "blob": "79b6b209fb87684df43fef451707c6a655aba06f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 30319,
+          "nonempty_lines": 556,
+          "persian_letters": 739,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "هوا و انتشار": 4,
+            "خاک و نشت": 3,
+            "پسماند": 182,
+            "پایش و آزمایشگاه": 6,
+            "بازرسی و ممیزی": 10,
+            "جنبه و ریسک": 2,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": 70
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-012",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+      "bytes": 349184,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-012",
+          "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+          "status": "main_story_extracted_screening_only",
+          "characters": 13825,
+          "nonempty_lines": 247,
+          "persian_letters": 3305,
+          "topic_keyword_counts": {
+            "آب و پساب": 6,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 6,
+            "پسماند": 5,
+            "پایش و آزمایشگاه": 7,
+            "بازرسی و ممیزی": 80,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 13,
+            "اقدام اصلاحی و رفع آلودگی": 10,
+            "رویه و مسئولیت": 9,
+            "آموزش و ارتباط": 4
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "چک‌لیست پایش جنبه‌های محیط‌زیستی از جمله خاک",
+          "characters": 13825,
+          "limit": "الگوی عمومی کنترل؛ نه اثبات الزام یا تناوب پایش."
+        },
+        {
+          "path": "booklets/D2T2/quality/KB-CONTEXT-REVIEW-v4.json",
+          "report_blob": "5217c0829b564bb84e1ea6b72b46fd9d09b2a9ac",
+          "status": "prior_targeted_content_review",
+          "locator": "Checklist excerpts on timely laboratory sampling, gas concentration measurement and monitoring of waste/air/soil/coast/outfall; exact page and title not established",
+          "finding": "Operational audit checks for timely sampling, laboratory involvement and multi-media monitoring. Sample custody and method details in new text are instructional extrapolation supported by public technical references, not requirements from this checklist.",
+          "limit": null
+        },
+        {
+          "path": "booklets/D2T1/research/KB-GENERALIZED-USE.json",
+          "report_blob": "9258db36cf0421a128e1f250be9d86dd3fd62865",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "inspection checklist topics and observable criteria",
+          "limit": "No facility names, actual performance data, proprietary criteria, weights or frequencies transferred into learner examples. Synthetic scenario data. Private originals remain unchanged."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-013",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-012-REV00.doc",
+      "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+      "bytes": 240640,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-013",
+          "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8172,
+          "nonempty_lines": 112,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 15,
+            "پایش و آزمایشگاه": 1,
+            "جنبه و ریسک": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-013",
+          "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8172,
+          "nonempty_lines": 112,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 15,
+            "پایش و آزمایشگاه": 1,
+            "جنبه و ریسک": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "تفاوت سطح خاک و بتن در بررسی نشت",
+          "characters": 8172,
+          "limit": "سرنخ صنعتی؛ برای تحلیل فنی به مرجع مستقل و شرایط محل نیاز است."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-014",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-013-REV00.doc",
+      "blob": "8f26b7c1144eb61acf1d3c3d719b54af2831730c",
+      "bytes": 540672,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-09.json",
+          "report_blob": "ee7645eb5c1d4d549458f5384fc74d0d9eff31fe",
+          "id": "KB-014",
+          "blob": "8f26b7c1144eb61acf1d3c3d719b54af2831730c",
+          "status": "main_story_extracted_screening_only",
+          "characters": 33626,
+          "nonempty_lines": 535,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "خاک و نشت": 1,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 87,
+            "اقدام اصلاحی و رفع آلودگی": 4,
+            "رویه و مسئولیت": 21,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+          "characters": 33626,
+          "limit": "نیازمند غربال تکمیلی."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-015",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-014-REV00.doc",
+      "blob": "5b7fa774e64272543e31bcc683833a120b038b7c",
+      "bytes": 7573504,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-015",
+          "blob": "5b7fa774e64272543e31bcc683833a120b038b7c",
+          "status": "main_story_extracted_screening_only",
+          "characters": 55745,
+          "nonempty_lines": 753,
+          "persian_letters": 0,
+          "topic_keyword_counts": {
+            "خاک و نشت": 14,
+            "پایش و آزمایشگاه": 3,
+            "جنبه و ریسک": 8,
+            "شاخص و گزارش": 38,
+            "رویه و مسئولیت": 26,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-016",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "bytes": 317952,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-016",
+          "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 33061,
+          "nonempty_lines": 351,
+          "persian_letters": 24950,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 221,
+            "پایش و آزمایشگاه": 10,
+            "بازرسی و ممیزی": 1,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 54,
+            "رویه و مسئولیت": 28,
+            "آموزش و ارتباط": 17
+          },
+          "purpose_line": 57
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+          "characters": 33061,
+          "limit": "نیازمند غربال تکمیلی."
+        },
+        {
+          "path": "booklets/D3T1/quality/KB-CONTEXT-REVIEW-v3.json",
+          "report_blob": "de3cc470f1b079ee383ed78d5ec9d95cded6a49d",
+          "status": "prior_targeted_content_review",
+          "locator": "بخش‌های ۱ تا ۳",
+          "finding": "کاهش پسماند در مبدأ، بازیابی و مشارکت بین واحدها؛ عدم تعمیم شاخص امتیازدهی محلی.",
+          "limit": "generalized contextual evidence only"
+        },
+        {
+          "path": "booklets/D2T1/research/KB-GENERALIZED-USE.json",
+          "report_blob": "9258db36cf0421a128e1f250be9d86dd3fd62865",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "waste prevention and reduction, cross-functional improvement",
+          "limit": "No facility names, actual performance data, proprietary criteria, weights or frequencies transferred into learner examples. Synthetic scenario data. Private originals remain unchanged."
+        },
+        {
+          "path": "booklets/D3T3/research/KB-GENERALIZED-USE.json",
+          "report_blob": "b0f4e2f361116cd858014783c9accadc5d691bb5",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "waste reduction and evaluation",
+          "limit": "generalized notes and synthetic scenarios only; no site-specific rules or source publication"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-017",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-017-REV00.doc",
+      "blob": "4b1a175f70b32a900b1e4a85b2c7ded426ed9e4c",
+      "bytes": 681984,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-017",
+          "blob": "4b1a175f70b32a900b1e4a85b2c7ded426ed9e4c",
+          "characters": 10251,
+          "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی",
+          "locator": "بندهای ۱–۳ و ۶-۱",
+          "finding": "پوشش فعالیت، محصول و خدمت، مالک به‌روزرسانی جنبه‌ها و دسترسی تیم به الزامات",
+          "candidate_booklets": [
+            "D1T4",
+            "D2T1",
+            "D3T3"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-018",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+      "bytes": 329728,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-018",
+          "blob": "b9ee5e9477e60c5aae9b6f6bd8e74db7dfc97310",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12647,
+          "nonempty_lines": 113,
+          "persian_letters": 8542,
+          "topic_keyword_counts": {
+            "خاک و نشت": 4,
+            "پسماند": 42,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 9
+          },
+          "purpose_line": 28
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "مدیریت پسماند روغن مستعمل و آمادگی در برابر نشت",
+          "characters": 12647,
+          "limit": "مثال عمومی؛ جزئیات اجرایی وابسته به محل و مجوز."
+        },
+        {
+          "path": "booklets/D3T1/quality/KB-CONTEXT-REVIEW-v3.json",
+          "report_blob": "de3cc470f1b079ee383ed78d5ec9d95cded6a49d",
+          "status": "prior_targeted_content_review",
+          "locator": "بخش ۳ و ۶-۲",
+          "finding": "کنترل تحویل، جلوگیری از اختلاط و ریزش روغن کارکرده؛ نقش تعمیرات و محیط‌زیست.",
+          "limit": "generalized contextual evidence only"
+        },
+        {
+          "path": "booklets/D2T1/research/KB-GENERALIZED-USE.json",
+          "report_blob": "9258db36cf0421a128e1f250be9d86dd3fd62865",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "used oil and filter traceability, storage and transfer",
+          "limit": "No facility names, actual performance data, proprietary criteria, weights or frequencies transferred into learner examples. Synthetic scenario data. Private originals remain unchanged."
+        },
+        {
+          "path": "booklets/D3T3/research/KB-GENERALIZED-USE.json",
+          "report_blob": "b0f4e2f361116cd858014783c9accadc5d691bb5",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "purpose, scope, roles, used oil handoff",
+          "limit": "generalized notes and synthetic scenarios only; no site-specific rules or source publication"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-019",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-002-REV00.doc",
+      "blob": "ae0a323f831f84d6f781c0b3bccd08a7de6c7f84",
+      "bytes": 2436096,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-019",
+          "blob": "ae0a323f831f84d6f781c0b3bccd08a7de6c7f84",
+          "characters": 16585,
+          "topic": "مدیریت پسماند شیمیایی",
+          "locator": "بندهای ۲–۳؛ بند کاهش پسماند",
+          "finding": "کاهش و تفکیک در مبدأ و نقش کارکنان و پیمانکاران؛ عنوان رسمی نیازمند احراز",
+          "candidate_booklets": [
+            "D1T5",
+            "D1T2",
+            "D2T1",
+            "D3T1"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-020",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-003-REV04.docx",
+      "blob": "c1c07198ca43fa53d4c0d23150ba5ece49372e82",
+      "bytes": 324491,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-020",
+          "blob": "c1c07198ca43fa53d4c0d23150ba5ece49372e82",
+          "status": "main_story_extracted_screening_only",
+          "characters": 7295,
+          "nonempty_lines": 115,
+          "persian_letters": 5111,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 53,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 7
+          },
+          "purpose_line": 48
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-021",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-004-REV00.doc",
+      "blob": "6edc238ae4285a7c89dcc3a3f81a4d97ac3a3877",
+      "bytes": 436224,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-021",
+          "blob": "6edc238ae4285a7c89dcc3a3f81a4d97ac3a3877",
+          "status": "main_story_extracted_screening_only",
+          "characters": 18631,
+          "nonempty_lines": 169,
+          "persian_letters": 11471,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "خاک و نشت": 4,
+            "پسماند": 93,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 7,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-021",
+          "blob": "6edc238ae4285a7c89dcc3a3f81a4d97ac3a3877",
+          "status": "main_story_extracted_screening_only",
+          "characters": 18631,
+          "nonempty_lines": 169,
+          "persian_letters": 11471,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "خاک و نشت": 4,
+            "پسماند": 93,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 7,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "read_smoke_only",
+          "topic": "آزمون قبلی استخراج متن اصلی",
+          "characters": 18631,
+          "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-022",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-005-REV03.doc",
+      "blob": "ca3d9b855554b79acc323e846b8980098da73df1",
+      "bytes": 338432,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-022",
+          "blob": "ca3d9b855554b79acc323e846b8980098da73df1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14416,
+          "nonempty_lines": 195,
+          "persian_letters": 9537,
+          "topic_keyword_counts": {
+            "آب و پساب": 7,
+            "هوا و انتشار": 6,
+            "پایش و آزمایشگاه": 98,
+            "بازرسی و ممیزی": 3,
+            "شاخص و گزارش": 24,
+            "رویه و مسئولیت": 14
+          },
+          "purpose_line": 31
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "متن اصلی خوانده شد؛ بدون تطابق مستقیم واژه",
+          "characters": 14416,
+          "limit": "نیازمند غربال تکمیلی."
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-023",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-006-REV00.doc",
+      "blob": "a8e42ec8c24eb66c96b0dd3a40ff74d85bf012bb",
+      "bytes": 399872,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-023",
+          "blob": "a8e42ec8c24eb66c96b0dd3a40ff74d85bf012bb",
+          "status": "main_story_extracted_screening_only",
+          "characters": 17210,
+          "nonempty_lines": 220,
+          "persian_letters": 11452,
+          "topic_keyword_counts": {
+            "پسماند": 3,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 16
+          },
+          "purpose_line": 38
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "read_smoke_only",
+          "topic": "آزمون قبلی استخراج متن اصلی",
+          "characters": 17210,
+          "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-024",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-007-REV00.doc",
+      "blob": "ce62a18c9a2f56fcaf57140bda840077bc7554d1",
+      "bytes": 355328,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-024",
+          "blob": "ce62a18c9a2f56fcaf57140bda840077bc7554d1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8021,
+          "nonempty_lines": 101,
+          "persian_letters": 5109,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "پسماند": 48,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 12
+          },
+          "purpose_line": 31
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "read_smoke_only",
+          "topic": "آزمون قبلی استخراج متن اصلی",
+          "characters": 8021,
+          "limit": "آزمون خواندن؛ غربال موضوعی کامل انجام نشده"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-025",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "bytes": 239104,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-10.json",
+          "report_blob": "5f94b616f3d360806900bdce9f7b4b89d3a79c77",
+          "id": "KB-025",
+          "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9832,
+          "nonempty_lines": 136,
+          "persian_letters": 6980,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "هوا و انتشار": 3,
+            "خاک و نشت": 1,
+            "پسماند": 5,
+            "پایش و آزمایشگاه": 24,
+            "بازرسی و ممیزی": 10,
+            "جنبه و ریسک": 7,
+            "شاخص و گزارش": 36,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 7
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [
+        {
+          "path": "booklets/D1T2/research/KB-SCREENING-01.json",
+          "report_blob": "f112641f069da7cf83392929f1db25beb36220e6",
+          "source_identity_crosscheck": "booklets/D1T2/research/KB-DISPOSITION.proposed.json",
+          "status": "main_story_keyword_and_context_screened",
+          "topic": "نظارت و پایش عملکرد محیط‌زیستی و تعریف محیط",
+          "characters": 9832,
+          "limit": "حیطه سازمانی خاص؛ فقط زمینه آموزشی پس از احراز دامنه و مجوز."
+        },
+        {
+          "path": "booklets/D2T2/quality/KB-CONTEXT-REVIEW-v4.json",
+          "report_blob": "5217c0829b564bb84e1ea6b72b46fd9d09b2a9ac",
+          "status": "prior_targeted_content_review",
+          "locator": "Sections 1–3 (purpose, scope, responsibilities); procedure section 6 (performance controls and results)",
+          "finding": "Separate refinery environmental oversight, operational ownership and corrective actions; monitor controls and actual results separately; escalation of deviations. Site-specific forms, intervals and assessment scoring excluded.",
+          "limit": null
+        },
+        {
+          "path": "booklets/D3T1/quality/KB-CONTEXT-REVIEW-v3.json",
+          "report_blob": "de3cc470f1b079ee383ed78d5ec9d95cded6a49d",
+          "status": "prior_targeted_content_review",
+          "locator": "بخش‌های ۳ و ۶، به‌ویژه ۶-۱ و ۶-۲",
+          "finding": "تفکیک مسئولیت نظارت، پایش محلی و اقدام عملیاتی؛ بررسی کنترل‌ها و نتایج و پیگیری انحراف.",
+          "limit": "generalized contextual evidence only"
+        },
+        {
+          "path": "booklets/D2T1/research/KB-GENERALIZED-USE.json",
+          "report_blob": "9258db36cf0421a128e1f250be9d86dd3fd62865",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "performance monitoring, review, corrective action",
+          "limit": "No facility names, actual performance data, proprietary criteria, weights or frequencies transferred into learner examples. Synthetic scenario data. Private originals remain unchanged."
+        },
+        {
+          "path": "booklets/D3T3/research/KB-GENERALIZED-USE.json",
+          "report_blob": "b0f4e2f361116cd858014783c9accadc5d691bb5",
+          "status": "prior_generalized_use_report",
+          "locator": null,
+          "finding": "document history, monitoring, results and effectiveness",
+          "limit": "generalized notes and synthetic scenarios only; no site-specific rules or source publication"
+        }
+      ],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-026",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-009-REV03.doc",
+      "blob": "5adbf11938297752093e093b8e050c16a372e635",
+      "bytes": 778752,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-026",
+          "blob": "5adbf11938297752093e093b8e050c16a372e635",
+          "characters": 24901,
+          "topic": "شناسایی جنبه‌های محیط‌زیستی",
+          "locator": "بند دامنه، مسئولیت‌ها و شرایط عملیاتی؛ خطوط استخراج ۱۳۰–۱۳۱",
+          "finding": "پوشش فعالیت‌های گذشته، حال و آتی؛ شرایط عادی، غیرعادی و اضطراری؛ نسخه استاندارد تاریخی",
+          "candidate_booklets": [
+            "D1T4",
+            "D2T1",
+            "D3T3"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-027",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-010-REV00.docx",
+      "blob": "86da9321a182dad92ce581a40e71493f38429876",
+      "bytes": 136433,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-027",
+          "blob": "86da9321a182dad92ce581a40e71493f38429876",
+          "status": "main_story_extracted_screening_only",
+          "characters": 4888,
+          "nonempty_lines": 91,
+          "persian_letters": 3501,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 17,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-028",
+      "path": "knowledge-base/inbox/SPGC-P01-PR-HSE-ENV-001-REV00.doc",
+      "blob": "ce8101b4306b126409e5236ff13b7e76858688b3",
+      "bytes": 637440,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-028",
+          "blob": "ce8101b4306b126409e5236ff13b7e76858688b3",
+          "characters": 10801,
+          "topic": "شناسایی و ارزیابی جنبه‌ها و پیامدهای محیط‌زیستی در سطح پالایشگاه",
+          "locator": "بندهای ۱–۳ و ۶-۱",
+          "finding": "نقش مالک به‌روزرسانی و تیم ارزیابی؛ مقایسه با سند مجتمع KB-017، بدون فرض همسانی کامل",
+          "candidate_booklets": [
+            "D1T4",
+            "D2T1",
+            "D3T3"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-029",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-001-REV01.doc",
+      "blob": "c01b00a94ce911d7bd9e179bdccff2ba97a717f9",
+      "bytes": 180224,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-029",
+          "blob": "c01b00a94ce911d7bd9e179bdccff2ba97a717f9",
+          "characters": 5593,
+          "topic": "جمع‌آوری و بازیافت کاغذ و ظروف",
+          "locator": "بندهای ۱–۳",
+          "finding": "جمع‌آوری تفکیکی، انبارش موقت، تحویل به مقصد بازیافت؛ تفکیک نقش اجرا و نظارت",
+          "candidate_booklets": [
+            "D1T5",
+            "D2T1",
+            "D3T1"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-030",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-002-REV01.doc",
+      "blob": "6419aac4fa78b4da7ffb44cf0a2d211e207529ac",
+      "bytes": 251392,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-030",
+          "blob": "6419aac4fa78b4da7ffb44cf0a2d211e207529ac",
+          "characters": 9731,
+          "topic": "مدیریت پسماند صنعتی و ویژه",
+          "locator": "بندهای ۱–۳، ۳-۳ و ۳-۴",
+          "finding": "تفکیک تولیدکننده، جمع‌آوری‌کننده، ناظر و حمل‌کننده واجد صلاحیت؛ زنجیره تحویل و مجوز",
+          "candidate_booklets": [
+            "D1T5",
+            "D1T2",
+            "D2T1",
+            "D3T3"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-031",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-003-REV00.doc",
+      "blob": "d78c468353b024890f37f68d4878691c344daa5a",
+      "bytes": 185856,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-031",
+          "blob": "d78c468353b024890f37f68d4878691c344daa5a",
+          "characters": 6536,
+          "topic": "مدیریت پسماند خشک",
+          "locator": "بند ۱ و سرفصل مسئولیت‌ها",
+          "finding": "خالص‌سازی جریان پسماند خشک، بازیافت، کاهش دفن و فرهنگ‌سازی",
+          "candidate_booklets": [
+            "D1T5",
+            "D3T1",
+            "D2T4"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-032",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-004-REV00.doc",
+      "blob": "9300477b83c39ed42fd6af50f89637375b4ffb34",
+      "bytes": 231424,
+      "format": "doc",
+      "screening_status": "fresh_main_story_targeted_section_screening",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-01.json",
+          "report_blob": "91360f1656dc376d5a8453874f1da2d545f64dc3",
+          "id": "KB-032",
+          "blob": "9300477b83c39ed42fd6af50f89637375b4ffb34",
+          "characters": 11739,
+          "topic": "مدیریت لامپ‌های حاوی جیوه",
+          "locator": "بندهای ۱–۳ و وظایف نگهداری تجهیز",
+          "finding": "تفکیک، جمع‌آوری، حمل و انبارش کنترل‌شده؛ مسئولیت نگهداری تجهیز؛ روش امحای خاص سایت تعمیم داده نشود",
+          "candidate_booklets": [
+            "D1T5",
+            "D1T2",
+            "D2T1"
+          ],
+          "status": "fresh_main_story_targeted_section_screening",
+          "permission": "review only; publication rights and current edition unverified; no verbatim reproduction"
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_sections_reviewed_not_full",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-033",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-005-REV00.doc",
+      "blob": "3e5ecf5fa5586ec1e93778facd0fb2b2a07035fe",
+      "bytes": 217088,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-033",
+          "blob": "3e5ecf5fa5586ec1e93778facd0fb2b2a07035fe",
+          "status": "main_story_extracted_screening_only",
+          "characters": 16002,
+          "nonempty_lines": 194,
+          "persian_letters": 12174,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 3,
+            "خاک و نشت": 2,
+            "پسماند": 73,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 22,
+            "آموزش و ارتباط": 7
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-034",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-006-REV00.doc",
+      "blob": "006bc8b2ad3652bc4fa1db88e7aa006c88f2bc64",
+      "bytes": 232448,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-034",
+          "blob": "006bc8b2ad3652bc4fa1db88e7aa006c88f2bc64",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14038,
+          "nonempty_lines": 196,
+          "persian_letters": 10299,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 2,
+            "پسماند": 110,
+            "پایش و آزمایشگاه": 38,
+            "شاخص و گزارش": 6,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-035",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-001-REV00.doc",
+      "blob": "594f8816080c6e9ded7d78b09c2bc87b2298f9fe",
+      "bytes": 374784,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-035",
+          "blob": "594f8816080c6e9ded7d78b09c2bc87b2298f9fe",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14200,
+          "nonempty_lines": 254,
+          "persian_letters": 9165,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 2,
+            "پسماند": 102,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 1,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 14,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-036",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-002-REV00.doc",
+      "blob": "8e50989ffabc2ea11a722576b093612905f8b210",
+      "bytes": 192512,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-036",
+          "blob": "8e50989ffabc2ea11a722576b093612905f8b210",
+          "status": "main_story_extracted_screening_only",
+          "characters": 4830,
+          "nonempty_lines": 69,
+          "persian_letters": 3545,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 19,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 9,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-037",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-003-REV00.docx",
+      "blob": "0a277e4714e2af8e90f551c38be817a3760c9ab2",
+      "bytes": 214536,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-037",
+          "blob": "0a277e4714e2af8e90f551c38be817a3760c9ab2",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14660,
+          "nonempty_lines": 183,
+          "persian_letters": 10134,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 102,
+            "بازرسی و ممیزی": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": 46
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-038",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-003-REV01.docx",
+      "blob": "e0f8f166756a8471dda7a32e836d9a7b634073ed",
+      "bytes": 228449,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-038",
+          "blob": "e0f8f166756a8471dda7a32e836d9a7b634073ed",
+          "status": "main_story_extracted_screening_only",
+          "characters": 15820,
+          "nonempty_lines": 200,
+          "persian_letters": 11083,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 106,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": 45
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-039",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-004-REV00.doc",
+      "blob": "ce16ce88df272ce6a17fb4ccbc9c441451ac0ae9",
+      "bytes": 239104,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-02.json",
+          "report_blob": "17c2fac2765ff652fae3e8c4ddf3dd200c1eec41",
+          "id": "KB-039",
+          "blob": "ce16ce88df272ce6a17fb4ccbc9c441451ac0ae9",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12150,
+          "nonempty_lines": 150,
+          "persian_letters": 9180,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 2,
+            "خاک و نشت": 1,
+            "پسماند": 62,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 17
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-040",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-005-REV00.doc",
+      "blob": "4eda22c439c1bdf62a24e374a64089fbfae4c6cb",
+      "bytes": 247808,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-040",
+          "blob": "4eda22c439c1bdf62a24e374a64089fbfae4c6cb",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10242,
+          "nonempty_lines": 138,
+          "persian_letters": 7106,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 60,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 21,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-041",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-006-REV00.doc",
+      "blob": "8f84b0dc4f017ad33c19553aec3456a628c7bcb3",
+      "bytes": 283648,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-041",
+          "blob": "8f84b0dc4f017ad33c19553aec3456a628c7bcb3",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11943,
+          "nonempty_lines": 163,
+          "persian_letters": 8283,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "پسماند": 66,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 6,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-042",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-006-REV01.doc",
+      "blob": "24c0157dfa5d272bb34c442f63c1063137b2dfd2",
+      "bytes": 288768,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-042",
+          "blob": "24c0157dfa5d272bb34c442f63c1063137b2dfd2",
+          "status": "main_story_extracted_screening_only",
+          "characters": 18172,
+          "nonempty_lines": 230,
+          "persian_letters": 12982,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 4,
+            "خاک و نشت": 2,
+            "پسماند": 75,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 6,
+            "رویه و مسئولیت": 19,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-043",
+      "path": "knowledge-base/inbox/SPGC-P02-WI-HSE-ENV-007-REV00.docx",
+      "blob": "805064504d3b691612d72c6b3921c7e89b401313",
+      "bytes": 173002,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-043",
+          "blob": "805064504d3b691612d72c6b3921c7e89b401313",
+          "status": "main_story_extracted_screening_only",
+          "characters": 17726,
+          "nonempty_lines": 221,
+          "persian_letters": 12600,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 121,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 17,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": 50
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-044",
+      "path": "knowledge-base/inbox/SPGC-P03-PR-HSE-ENV-001-REV00.doc",
+      "blob": "19a8b470a62c3f9f930c072bd9a744494726e9ab",
+      "bytes": 851968,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-044",
+          "blob": "19a8b470a62c3f9f930c072bd9a744494726e9ab",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11272,
+          "nonempty_lines": 178,
+          "persian_letters": 7522,
+          "topic_keyword_counts": {
+            "خاک و نشت": 4,
+            "پایش و آزمایشگاه": 2,
+            "بازرسی و ممیزی": 5,
+            "جنبه و ریسک": 24,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": 42
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-045",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-001-REV01.doc",
+      "blob": "56446253ec3fff9404fa3f753c689bdf20672446",
+      "bytes": 2689024,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-045",
+          "blob": "56446253ec3fff9404fa3f753c689bdf20672446",
+          "status": "main_story_extracted_screening_only",
+          "characters": 16641,
+          "nonempty_lines": 231,
+          "persian_letters": 10926,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 2,
+            "پسماند": 89,
+            "پایش و آزمایشگاه": 26,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 4
+          },
+          "purpose_line": 29
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-046",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-002-REV00.doc",
+      "blob": "15a74392de68c516513b05eb1b51d6b85d9a9130",
+      "bytes": 669696,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-046",
+          "blob": "15a74392de68c516513b05eb1b51d6b85d9a9130",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11034,
+          "nonempty_lines": 120,
+          "persian_letters": 7303,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 1,
+            "پسماند": 55,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 12
+          },
+          "purpose_line": 29
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-047",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-003-REV00.doc",
+      "blob": "07bfd8245f542aae777b5d72663aab2034cba9af",
+      "bytes": 577024,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-047",
+          "blob": "07bfd8245f542aae777b5d72663aab2034cba9af",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10590,
+          "nonempty_lines": 129,
+          "persian_letters": 6927,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 2,
+            "خاک و نشت": 2,
+            "پسماند": 53,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": 29
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-048",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-004-REV00.doc",
+      "blob": "3534bdb6ab88bc588df946ce73a55aeadd3d025f",
+      "bytes": 514048,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-048",
+          "blob": "3534bdb6ab88bc588df946ce73a55aeadd3d025f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14295,
+          "nonempty_lines": 200,
+          "persian_letters": 9411,
+          "topic_keyword_counts": {
+            "آب و پساب": 7,
+            "هوا و انتشار": 7,
+            "پایش و آزمایشگاه": 97,
+            "بازرسی و ممیزی": 3,
+            "شاخص و گزارش": 24,
+            "رویه و مسئولیت": 14
+          },
+          "purpose_line": 42
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-049",
+      "path": "knowledge-base/inbox/SPGC-P04-PR-HSE-ENV-001-REV00.doc",
+      "blob": "057776de0cfa64dadd85ce558d6b8cfcd3764e47",
+      "bytes": 236544,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-049",
+          "blob": "057776de0cfa64dadd85ce558d6b8cfcd3764e47",
+          "status": "blocked",
+          "reason": "Error: piece table missing"
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-049",
+          "blob": "057776de0cfa64dadd85ce558d6b8cfcd3764e47",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10427,
+          "nonempty_lines": 79,
+          "persian_letters": 6533,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 3,
+            "خاک و نشت": 2,
+            "پسماند": 1,
+            "پایش و آزمایشگاه": 5,
+            "بازرسی و ممیزی": 1,
+            "جنبه و ریسک": 2,
+            "شاخص و گزارش": 15,
+            "رویه و مسئولیت": 19,
+            "آموزش و ارتباط": 39
+          },
+          "purpose_line": 33
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-050",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-001-REV00.doc",
+      "blob": "8fdb0b3719777f582e70ab54ca18b67ec2e32db8",
+      "bytes": 230400,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-050",
+          "blob": "8fdb0b3719777f582e70ab54ca18b67ec2e32db8",
+          "status": "main_story_extracted_screening_only",
+          "characters": 4424,
+          "nonempty_lines": 56,
+          "persian_letters": 3206,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 18,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 10,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-051",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-002-REV00.doc",
+      "blob": "ba4d0cdafc697a9427c35681d8accf1b0aae7e41",
+      "bytes": 236032,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-03.json",
+          "report_blob": "3b325950cdacac01d24a16c7e147b2b3810193a4",
+          "id": "KB-051",
+          "blob": "ba4d0cdafc697a9427c35681d8accf1b0aae7e41",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6946,
+          "nonempty_lines": 74,
+          "persian_letters": 5154,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "هوا و انتشار": 2,
+            "پسماند": 36,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 7,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": 30
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-052",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-003-REV00.docx",
+      "blob": "c09f596a672b9c49fa5a98088ad2ac447e421e1b",
+      "bytes": 130608,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-052",
+          "blob": "c09f596a672b9c49fa5a98088ad2ac447e421e1b",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5941,
+          "nonempty_lines": 74,
+          "persian_letters": 4528,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 3,
+            "پسماند": 27,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-053",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-004-REV00.doc",
+      "blob": "87d7c78e20d83ac52643eb3db6a6e42aca230c01",
+      "bytes": 2425344,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-053",
+          "blob": "87d7c78e20d83ac52643eb3db6a6e42aca230c01",
+          "status": "main_story_extracted_screening_only",
+          "characters": 17259,
+          "nonempty_lines": 238,
+          "persian_letters": 11410,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 4,
+            "پسماند": 98,
+            "پایش و آزمایشگاه": 26,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 4
+          },
+          "purpose_line": 31
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-054",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-005-REV00.docx",
+      "blob": "5150ec4e95139a956563c7294821830c13efde1b",
+      "bytes": 134369,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-054",
+          "blob": "5150ec4e95139a956563c7294821830c13efde1b",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8251,
+          "nonempty_lines": 124,
+          "persian_letters": 6217,
+          "topic_keyword_counts": {
+            "پسماند": 31,
+            "پایش و آزمایشگاه": 3,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-055",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-006-REV00.doc",
+      "blob": "74abf7762df9f2ae64116e742442c91f4c1c2878",
+      "bytes": 243200,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-055",
+          "blob": "74abf7762df9f2ae64116e742442c91f4c1c2878",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9510,
+          "nonempty_lines": 99,
+          "persian_letters": 7199,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 8,
+            "خاک و نشت": 1,
+            "پسماند": 4,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 5,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-056",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-007-REV00.docx",
+      "blob": "b6f50171b87296feb20607e57fb792115ad257f4",
+      "bytes": 509885,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-056",
+          "blob": "b6f50171b87296feb20607e57fb792115ad257f4",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14698,
+          "nonempty_lines": 366,
+          "persian_letters": 10149,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 2,
+            "خاک و نشت": 2,
+            "پسماند": 116,
+            "پایش و آزمایشگاه": 2,
+            "بازرسی و ممیزی": 5,
+            "شاخص و گزارش": 10,
+            "رویه و مسئولیت": 12,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-057",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-008-REV00.doc",
+      "blob": "2f982c76be1c246d9d3c408da4c8891d731465a0",
+      "bytes": 251904,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-057",
+          "blob": "2f982c76be1c246d9d3c408da4c8891d731465a0",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6132,
+          "nonempty_lines": 81,
+          "persian_letters": 4536,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 31,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-058",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-001-REV03.doc",
+      "blob": "c97194e1afd63feebf02b009884e1770a60a8343",
+      "bytes": 1318400,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-058",
+          "blob": "c97194e1afd63feebf02b009884e1770a60a8343",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12987,
+          "nonempty_lines": 154,
+          "persian_letters": 8758,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "پسماند": 106,
+            "شاخص و گزارش": 10,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-059",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-003-REV00.doc",
+      "blob": "1a690929b9b7f34bcb673d9b5e8cf10b13b28d25",
+      "bytes": 187904,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-059",
+          "blob": "1a690929b9b7f34bcb673d9b5e8cf10b13b28d25",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5622,
+          "nonempty_lines": 75,
+          "persian_letters": 3860,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 43,
+            "پایش و آزمایشگاه": 1,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 4,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-060",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-004-REV02.doc",
+      "blob": "940946b48d706134f24d30936bdbfca7b90d9b5a",
+      "bytes": 202240,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-060",
+          "blob": "940946b48d706134f24d30936bdbfca7b90d9b5a",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8793,
+          "nonempty_lines": 111,
+          "persian_letters": 6341,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 68,
+            "بازرسی و ممیزی": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 12,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-061",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-005-REV00.docx",
+      "blob": "246ca94056f5a5a45879445fc0e4ced83a5f9f7d",
+      "bytes": 236588,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-061",
+          "blob": "246ca94056f5a5a45879445fc0e4ced83a5f9f7d",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12640,
+          "nonempty_lines": 216,
+          "persian_letters": 8914,
+          "topic_keyword_counts": {
+            "آب و پساب": 18,
+            "هوا و انتشار": 23,
+            "خاک و نشت": 4,
+            "پسماند": 18,
+            "پایش و آزمایشگاه": 2,
+            "جنبه و ریسک": 3,
+            "شاخص و گزارش": 6,
+            "رویه و مسئولیت": 14
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-062",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-006-REV02.docx",
+      "blob": "b78d25535cf6e1aa703473f72e67c2d3941e5166",
+      "bytes": 124400,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-062",
+          "blob": "b78d25535cf6e1aa703473f72e67c2d3941e5166",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6293,
+          "nonempty_lines": 89,
+          "persian_letters": 4839,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 38,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 13,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-063",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-007-REV02.doc",
+      "blob": "02eb8a54198a3f315cb8805d9412d0c6dc3316de",
+      "bytes": 189440,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-04.json",
+          "report_blob": "622a57b61296f3574da6aa150c864146a31035f8",
+          "id": "KB-063",
+          "blob": "02eb8a54198a3f315cb8805d9412d0c6dc3316de",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6905,
+          "nonempty_lines": 85,
+          "persian_letters": 4859,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "هوا و انتشار": 2,
+            "پسماند": 31,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-064",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-008-REV02.docx",
+      "blob": "91724a262817b6cbcfee5620e724e0e0957c39aa",
+      "bytes": 127177,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-064",
+          "blob": "91724a262817b6cbcfee5620e724e0e0957c39aa",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12719,
+          "nonempty_lines": 189,
+          "persian_letters": 8812,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 5,
+            "پسماند": 96,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-065",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-010-REV01.doc",
+      "blob": "37f463f7b3c14e7860aafb325d786d4e3bc979d3",
+      "bytes": 184832,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-065",
+          "blob": "37f463f7b3c14e7860aafb325d786d4e3bc979d3",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5356,
+          "nonempty_lines": 77,
+          "persian_letters": 3627,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 20,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 4
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-066",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-011-REV01.docx",
+      "blob": "edcf1b2903b890a4e5be5c40af7f89b719b82b67",
+      "bytes": 118744,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-066",
+          "blob": "edcf1b2903b890a4e5be5c40af7f89b719b82b67",
+          "status": "main_story_extracted_screening_only",
+          "characters": 13982,
+          "nonempty_lines": 123,
+          "persian_letters": 10798,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 33,
+            "پسماند": 56,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 5,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-067",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-012-REV01.docx",
+      "blob": "34eab352d58093cd87306fb1669cef216aa21b58",
+      "bytes": 118236,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-067",
+          "blob": "34eab352d58093cd87306fb1669cef216aa21b58",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9127,
+          "nonempty_lines": 122,
+          "persian_letters": 6990,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 37,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-068",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-013-REV00.docx",
+      "blob": "7d25c6d7916c7e0a1389d045e00a11c08e297ed8",
+      "bytes": 148836,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-068",
+          "blob": "7d25c6d7916c7e0a1389d045e00a11c08e297ed8",
+          "status": "main_story_extracted_screening_only",
+          "characters": 13399,
+          "nonempty_lines": 137,
+          "persian_letters": 10271,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "پسماند": 44,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 3,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-069",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-013-REV01.docx",
+      "blob": "d65ff6c622a9bf48c85c96758fb272e58706e219",
+      "bytes": 113674,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-069",
+          "blob": "d65ff6c622a9bf48c85c96758fb272e58706e219",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6166,
+          "nonempty_lines": 95,
+          "persian_letters": 4740,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 40,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-070",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-014-REV02.docx",
+      "blob": "f96cd4b54d2bb7e3d5a603febcbc79db529ff297",
+      "bytes": 1843069,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-070",
+          "blob": "f96cd4b54d2bb7e3d5a603febcbc79db529ff297",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8254,
+          "nonempty_lines": 113,
+          "persian_letters": 6266,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 6,
+            "خاک و نشت": 1,
+            "پسماند": 4,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-071",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-015-REV00.docx",
+      "blob": "a9b48f987fa13f2a53ad5618342fb0f91305a09f",
+      "bytes": 153580,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-071",
+          "blob": "a9b48f987fa13f2a53ad5618342fb0f91305a09f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 15421,
+          "nonempty_lines": 259,
+          "persian_letters": 10920,
+          "topic_keyword_counts": {
+            "پسماند": 9,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 13
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-072",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-001-REV00.doc",
+      "blob": "835dec25fdb54b01f8faa33f5e052a4865184720",
+      "bytes": 185344,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-072",
+          "blob": "835dec25fdb54b01f8faa33f5e052a4865184720",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5065,
+          "nonempty_lines": 69,
+          "persian_letters": 3782,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 17,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-073",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-002-REV00.doc",
+      "blob": "562ec08d8f95c7cd7374137d627188805edd74b8",
+      "bytes": 401408,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-073",
+          "blob": "562ec08d8f95c7cd7374137d627188805edd74b8",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5728,
+          "nonempty_lines": 71,
+          "persian_letters": 4340,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 18,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-074",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-003-REV00.docx",
+      "blob": "642ce7d7df4c694e6e9bca4189805334cfa6d745",
+      "bytes": 123238,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-074",
+          "blob": "642ce7d7df4c694e6e9bca4189805334cfa6d745",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9100,
+          "nonempty_lines": 105,
+          "persian_letters": 6998,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 32,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 13,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-075",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-004-REV00.doc",
+      "blob": "5df77e0e8161c0238ddd87471795c5698e42ae15",
+      "bytes": 771584,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-05.json",
+          "report_blob": "d845ee1e3f8147491bc997d1380a5dc096f6e87c",
+          "id": "KB-075",
+          "blob": "5df77e0e8161c0238ddd87471795c5698e42ae15",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12708,
+          "nonempty_lines": 158,
+          "persian_letters": 8840,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 98,
+            "شاخص و گزارش": 9,
+            "رویه و مسئولیت": 17,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-076",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-005-REV00.doc",
+      "blob": "338747bd19efdead0ba7e834577caa44f3bf52e3",
+      "bytes": 235520,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-076",
+          "blob": "338747bd19efdead0ba7e834577caa44f3bf52e3",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11788,
+          "nonempty_lines": 142,
+          "persian_letters": 8918,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 3,
+            "خاک و نشت": 1,
+            "پسماند": 51,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 19
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-077",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-006-REV00.doc",
+      "blob": "98dd3242283e8006745bb1b93d69dab5b63f9fdc",
+      "bytes": 403456,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-077",
+          "blob": "98dd3242283e8006745bb1b93d69dab5b63f9fdc",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6152,
+          "nonempty_lines": 76,
+          "persian_letters": 4619,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 27,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 13,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-078",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-007-REV00.docx",
+      "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+      "bytes": 543982,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-078",
+          "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9540,
+          "nonempty_lines": 119,
+          "persian_letters": 7326,
+          "topic_keyword_counts": {
+            "خاک و نشت": 76,
+            "پسماند": 7,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 2,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        },
+        {
+          "report": "knowledge-base/review/KB-SCREENING-ROOT-RECHECK.json",
+          "report_blob": "8e3cbbb74394eed6c040f0b888572e982d3eae9c",
+          "id": "KB-078",
+          "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9540,
+          "nonempty_lines": 119,
+          "persian_letters": 7326,
+          "topic_keyword_counts": {
+            "خاک و نشت": 76,
+            "پسماند": 7,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 2,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-079",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-001-REV00.docx",
+      "blob": "60c26c4500102e6acc4ac2a27d2420b4b2fde089",
+      "bytes": 410133,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-079",
+          "blob": "60c26c4500102e6acc4ac2a27d2420b4b2fde089",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9515,
+          "nonempty_lines": 129,
+          "persian_letters": 6925,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 67,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 10
+          },
+          "purpose_line": 37
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-080",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-002-REV00.doc",
+      "blob": "bb3e2f7b6a923e2cff99c66eb2f35ea4a536f605",
+      "bytes": 606208,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-080",
+          "blob": "bb3e2f7b6a923e2cff99c66eb2f35ea4a536f605",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14611,
+          "nonempty_lines": 218,
+          "persian_letters": 10573,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 3,
+            "پسماند": 76,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 19
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-081",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-003-REV00.doc",
+      "blob": "71518c5f89e727c72e708d4653ed317c48e64cfd",
+      "bytes": 272384,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-081",
+          "blob": "71518c5f89e727c72e708d4653ed317c48e64cfd",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5248,
+          "nonempty_lines": 71,
+          "persian_letters": 3963,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 21,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 13,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-082",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-004-REV00.doc",
+      "blob": "03c87815b7a7c36fb430d5d5ad311879e9479e48",
+      "bytes": 280576,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-082",
+          "blob": "03c87815b7a7c36fb430d5d5ad311879e9479e48",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11325,
+          "nonempty_lines": 122,
+          "persian_letters": 8709,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "پسماند": 72,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 19,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-083",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-005-REV00.docx",
+      "blob": "6a5e66011e5824ee6b63e9a51bbfc912be1e428d",
+      "bytes": 203328,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-083",
+          "blob": "6a5e66011e5824ee6b63e9a51bbfc912be1e428d",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11303,
+          "nonempty_lines": 144,
+          "persian_letters": 8561,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "پسماند": 57,
+            "شاخص و گزارش": 7,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 18,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-084",
+      "path": "knowledge-base/inbox/SPGC-P08-WI-HSE-ENV-006-REV00.doc",
+      "blob": "fac2adbea91d28167d9b6d74b569ae5f06ddb0dd",
+      "bytes": 424448,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-084",
+          "blob": "fac2adbea91d28167d9b6d74b569ae5f06ddb0dd",
+          "status": "main_story_extracted_screening_only",
+          "characters": 15462,
+          "nonempty_lines": 196,
+          "persian_letters": 11234,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 4,
+            "پسماند": 101,
+            "پایش و آزمایشگاه": 36,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 12,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": 48
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-085",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-001-REV00.docx",
+      "blob": "0148ca5d4753af069fb0c60bb5b2bb5815ca759f",
+      "bytes": 187214,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-085",
+          "blob": "0148ca5d4753af069fb0c60bb5b2bb5815ca759f",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8136,
+          "nonempty_lines": 103,
+          "persian_letters": 6218,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 6,
+            "خاک و نشت": 1,
+            "پسماند": 5,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-086",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-002-REV00.docx",
+      "blob": "2c642af42b2664f6e3766cd607dd365ce3538735",
+      "bytes": 191088,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-086",
+          "blob": "2c642af42b2664f6e3766cd607dd365ce3538735",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10134,
+          "nonempty_lines": 105,
+          "persian_letters": 7817,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 32,
+            "پسماند": 40,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 6,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-087",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-003-REV00.docx",
+      "blob": "e3234d52e23cd1590218424331099efd01522306",
+      "bytes": 187177,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-06.json",
+          "report_blob": "0ad88065b155c508b46a8497e09cd0f0989d71ff",
+          "id": "KB-087",
+          "blob": "e3234d52e23cd1590218424331099efd01522306",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8650,
+          "nonempty_lines": 108,
+          "persian_letters": 6648,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 32,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 2,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-088",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-004-REV00.docx",
+      "blob": "1d842d92b270748f7838f794037cc645d90341e1",
+      "bytes": 204832,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-088",
+          "blob": "1d842d92b270748f7838f794037cc645d90341e1",
+          "status": "main_story_extracted_screening_only",
+          "characters": 13684,
+          "nonempty_lines": 193,
+          "persian_letters": 10295,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 2,
+            "پسماند": 107,
+            "پایش و آزمایشگاه": 38,
+            "شاخص و گزارش": 6,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 7
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-089",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-005-REV00.docx",
+      "blob": "e6aef074f95f2b3bf50ddf4702d32f1728c699b2",
+      "bytes": 192825,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-089",
+          "blob": "e6aef074f95f2b3bf50ddf4702d32f1728c699b2",
+          "status": "main_story_extracted_screening_only",
+          "characters": 13327,
+          "nonempty_lines": 139,
+          "persian_letters": 10279,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "پسماند": 44,
+            "پایش و آزمایشگاه": 2,
+            "شاخص و گزارش": 3,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 15,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-090",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-001-REV00.doc",
+      "blob": "74c61c2efdaeea473e35365a7d2b4842808cb9d3",
+      "bytes": 163328,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-090",
+          "blob": "74c61c2efdaeea473e35365a7d2b4842808cb9d3",
+          "status": "main_story_extracted_screening_only",
+          "characters": 6126,
+          "nonempty_lines": 81,
+          "persian_letters": 4679,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 22,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 12,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-091",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-002-REV00.docx",
+      "blob": "9205ce5d71514b6fea5ac9fd3d30b47e9c506251",
+      "bytes": 141216,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-091",
+          "blob": "9205ce5d71514b6fea5ac9fd3d30b47e9c506251",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11985,
+          "nonempty_lines": 162,
+          "persian_letters": 8726,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 88,
+            "بازرسی و ممیزی": 2,
+            "شاخص و گزارش": 10,
+            "رویه و مسئولیت": 19,
+            "آموزش و ارتباط": 5
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-092",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-003-REV00.docx",
+      "blob": "438cfc1b9b8921ca2b33cb1a7885d7b666434390",
+      "bytes": 359195,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-092",
+          "blob": "438cfc1b9b8921ca2b33cb1a7885d7b666434390",
+          "status": "main_story_extracted_screening_only",
+          "characters": 17491,
+          "nonempty_lines": 274,
+          "persian_letters": 12652,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 2,
+            "پسماند": 124,
+            "پایش و آزمایشگاه": 50,
+            "شاخص و گزارش": 4,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 20,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-093",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-004-REV00.docx",
+      "blob": "f16f04016413a05ff058dfc7a8225a0b44747fcd",
+      "bytes": 159601,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-093",
+          "blob": "f16f04016413a05ff058dfc7a8225a0b44747fcd",
+          "status": "main_story_extracted_screening_only",
+          "characters": 11608,
+          "nonempty_lines": 138,
+          "persian_letters": 7768,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 1,
+            "پسماند": 55,
+            "شاخص و گزارش": 8,
+            "رویه و مسئولیت": 11
+          },
+          "purpose_line": 49
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-094",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-005-REV00.docx",
+      "blob": "9deee8ad16026062b5653aa45b2d29eb143c2319",
+      "bytes": 237306,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-094",
+          "blob": "9deee8ad16026062b5653aa45b2d29eb143c2319",
+          "status": "main_story_extracted_screening_only",
+          "characters": 20620,
+          "nonempty_lines": 326,
+          "persian_letters": 14675,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 6,
+            "پسماند": 182,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 5,
+            "شاخص و گزارش": 11,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-095",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-001-REV00.doc",
+      "blob": "b3126d4150c39a6f735cda624bf6397cc440b6b4",
+      "bytes": 2377216,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-095",
+          "blob": "b3126d4150c39a6f735cda624bf6397cc440b6b4",
+          "status": "main_story_extracted_screening_only",
+          "characters": 14738,
+          "nonempty_lines": 177,
+          "persian_letters": 11061,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 2,
+            "خاک و نشت": 1,
+            "پسماند": 61,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 9,
+            "رویه و مسئولیت": 18,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-096",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-002-REV00.doc",
+      "blob": "da1d285a3101c6cd3019433f28be701d857db157",
+      "bytes": 424960,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-096",
+          "blob": "da1d285a3101c6cd3019433f28be701d857db157",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8983,
+          "nonempty_lines": 123,
+          "persian_letters": 6661,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "پسماند": 89,
+            "پایش و آزمایشگاه": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 5,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-097",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-003-REV00.doc",
+      "blob": "b62210c7d4f2af640e9a27746b2049b971c1eb1a",
+      "bytes": 175616,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-097",
+          "blob": "b62210c7d4f2af640e9a27746b2049b971c1eb1a",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5393,
+          "nonempty_lines": 78,
+          "persian_letters": 3968,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 2,
+            "پسماند": 18,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-098",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-004-REV00.doc",
+      "blob": "05a94348b52f274a57437ec3d2409d790dbd3847",
+      "bytes": 1347584,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-098",
+          "blob": "05a94348b52f274a57437ec3d2409d790dbd3847",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8562,
+          "nonempty_lines": 105,
+          "persian_letters": 6340,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 6,
+            "پسماند": 4,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 9,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-099",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-001-REV00.doc",
+      "blob": "1a6f702eec91f867219c982010f6d0e17969e42d",
+      "bytes": 412160,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-07.json",
+          "report_blob": "34bf7c0ca201bf95780e57cadaa88c4d575d1677",
+          "id": "KB-099",
+          "blob": "1a6f702eec91f867219c982010f6d0e17969e42d",
+          "status": "main_story_extracted_screening_only",
+          "characters": 18455,
+          "nonempty_lines": 217,
+          "persian_letters": 13083,
+          "topic_keyword_counts": {
+            "آب و پساب": 3,
+            "خاک و نشت": 4,
+            "پسماند": 128,
+            "پایش و آزمایشگاه": 44,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 13,
+            "آموزش و ارتباط": 6
+          },
+          "purpose_line": 47
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-100",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-002-REV00.docx",
+      "blob": "4ddc8631600d4c7594c154c9c2ddaaf7ff68c50e",
+      "bytes": 149988,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-100",
+          "blob": "4ddc8631600d4c7594c154c9c2ddaaf7ff68c50e",
+          "status": "main_story_extracted_screening_only",
+          "characters": 12409,
+          "nonempty_lines": 144,
+          "persian_letters": 9411,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "هوا و انتشار": 2,
+            "خاک و نشت": 1,
+            "پسماند": 71,
+            "پایش و آزمایشگاه": 1,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 16,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-101",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-003-REV00.docx",
+      "blob": "5af16c5206953f9099ccc06ea2b618b439d765cb",
+      "bytes": 788130,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-101",
+          "blob": "5af16c5206953f9099ccc06ea2b618b439d765cb",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10440,
+          "nonempty_lines": 152,
+          "persian_letters": 7809,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "پسماند": 54,
+            "شاخص و گزارش": 9,
+            "رویه و مسئولیت": 14
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-102",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-004-REV00.doc",
+      "blob": "dae25bf7499f7e1d97f8af3b02fe3fe9d5c6f224",
+      "bytes": 189952,
+      "format": "doc",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-102",
+          "blob": "dae25bf7499f7e1d97f8af3b02fe3fe9d5c6f224",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5538,
+          "nonempty_lines": 78,
+          "persian_letters": 3875,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "خاک و نشت": 3,
+            "پسماند": 17,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 11,
+            "آموزش و ارتباط": 3
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-103",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-005-REV00.docx",
+      "blob": "e015f766ffb7f514e2b65d425e4297c16ef57b55",
+      "bytes": 336404,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-103",
+          "blob": "e015f766ffb7f514e2b65d425e4297c16ef57b55",
+          "status": "main_story_extracted_screening_only",
+          "characters": 21201,
+          "nonempty_lines": 310,
+          "persian_letters": 15528,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "خاک و نشت": 7,
+            "پسماند": 128,
+            "پایش و آزمایشگاه": 1,
+            "بازرسی و ممیزی": 1,
+            "شاخص و گزارش": 7,
+            "رویه و مسئولیت": 22,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-104",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-006-REV00.docx",
+      "blob": "d1b036a56f8cb26904bf1ef3aa3a740e27670e89",
+      "bytes": 128986,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-104",
+          "blob": "d1b036a56f8cb26904bf1ef3aa3a740e27670e89",
+          "status": "main_story_extracted_screening_only",
+          "characters": 5999,
+          "nonempty_lines": 87,
+          "persian_letters": 4654,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "پسماند": 46,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-105",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-007-REV00.docx",
+      "blob": "fcfdae630b53726f7607d2c803189dbe5cd2c546",
+      "bytes": 129554,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-105",
+          "blob": "fcfdae630b53726f7607d2c803189dbe5cd2c546",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10293,
+          "nonempty_lines": 142,
+          "persian_letters": 8032,
+          "topic_keyword_counts": {
+            "آب و پساب": 1,
+            "هوا و انتشار": 1,
+            "خاک و نشت": 2,
+            "پسماند": 68,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 4,
+            "آموزش و ارتباط": 2
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-106",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-008-REV00.docx",
+      "blob": "1d3f5ee90029ae970da576b61c8739bade7bb52a",
+      "bytes": 351383,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-106",
+          "blob": "1d3f5ee90029ae970da576b61c8739bade7bb52a",
+          "status": "main_story_extracted_screening_only",
+          "characters": 9087,
+          "nonempty_lines": 122,
+          "persian_letters": 6877,
+          "topic_keyword_counts": {
+            "آب و پساب": 2,
+            "پسماند": 85,
+            "پایش و آزمایشگاه": 2,
+            "جنبه و ریسک": 1,
+            "شاخص و گزارش": 3,
+            "اقدام اصلاحی و رفع آلودگی": 1,
+            "رویه و مسئولیت": 8,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-107",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-009-REV00.docx",
+      "blob": "581fe3be9e60b6fe588ca332ed08ca483593a754",
+      "bytes": 122166,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-107",
+          "blob": "581fe3be9e60b6fe588ca332ed08ca483593a754",
+          "status": "main_story_extracted_screening_only",
+          "characters": 4772,
+          "nonempty_lines": 91,
+          "persian_letters": 3471,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 1,
+            "بازرسی و ممیزی": 1,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 10
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-108",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-010-REV00.docx",
+      "blob": "f9a28a9f1fc2d8c76a102d36077875804d565240",
+      "bytes": 1277340,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-108",
+          "blob": "f9a28a9f1fc2d8c76a102d36077875804d565240",
+          "status": "main_story_extracted_screening_only",
+          "characters": 2897,
+          "nonempty_lines": 73,
+          "persian_letters": 2078,
+          "topic_keyword_counts": {
+            "پسماند": 2,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 9
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-109",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-011-REV00.docx",
+      "blob": "894f57fc1f4d72e84c9360ad528faa3e5889ae52",
+      "bytes": 1850142,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-109",
+          "blob": "894f57fc1f4d72e84c9360ad528faa3e5889ae52",
+          "status": "main_story_extracted_screening_only",
+          "characters": 8204,
+          "nonempty_lines": 94,
+          "persian_letters": 6217,
+          "topic_keyword_counts": {
+            "هوا و انتشار": 5,
+            "پسماند": 4,
+            "شاخص و گزارش": 4,
+            "رویه و مسئولیت": 9,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    },
+    {
+      "id": "KB-110",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-012-REV00.docx",
+      "blob": "f981d4114228c2e34d27945332e97be1ce8c357a",
+      "bytes": 247455,
+      "format": "docx",
+      "screening_status": "main_story_extracted_screening_only",
+      "screening_evidence": [
+        {
+          "report": "knowledge-base/review/KB-SCREENING-BATCH-08.json",
+          "report_blob": "470e0a76afef7f632b3cfc2f67e715415cbfe65f",
+          "id": "KB-110",
+          "blob": "f981d4114228c2e34d27945332e97be1ce8c357a",
+          "status": "main_story_extracted_screening_only",
+          "characters": 10435,
+          "nonempty_lines": 125,
+          "persian_letters": 8015,
+          "topic_keyword_counts": {
+            "خاک و نشت": 89,
+            "پسماند": 1,
+            "پایش و آزمایشگاه": 7,
+            "شاخص و گزارش": 5,
+            "اقدام اصلاحی و رفع آلودگی": 23,
+            "رویه و مسئولیت": 9,
+            "آموزش و ارتباط": 1
+          },
+          "purpose_line": null
+        }
+      ],
+      "prior_evidence": [],
+      "content_review_status": "targeted_review_pending",
+      "permission": "owner supplied for review; republication rights and current edition unverified",
+      "final_disposition": "pending per-booklet relevance and evidence review"
+    }
+  ],
+  "topic_keyword_index": {
+    "هوا و انتشار": {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-003",
+        "KB-004",
+        "KB-008",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-021",
+        "KB-022",
+        "KB-024",
+        "KB-025",
+        "KB-027",
+        "KB-033",
+        "KB-039",
+        "KB-040",
+        "KB-041",
+        "KB-042",
+        "KB-046",
+        "KB-047",
+        "KB-048",
+        "KB-049",
+        "KB-051",
+        "KB-052",
+        "KB-055",
+        "KB-056",
+        "KB-061",
+        "KB-063",
+        "KB-064",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-070",
+        "KB-074",
+        "KB-076",
+        "KB-082",
+        "KB-083",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-089",
+        "KB-091",
+        "KB-093",
+        "KB-095",
+        "KB-098",
+        "KB-100",
+        "KB-101",
+        "KB-105",
+        "KB-107",
+        "KB-109"
+      ],
+      "hits": 167
+    },
+    "خاک و نشت": {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-007",
+        "KB-008",
+        "KB-009",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-018",
+        "KB-021",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-039",
+        "KB-040",
+        "KB-042",
+        "KB-044",
+        "KB-045",
+        "KB-046",
+        "KB-047",
+        "KB-049",
+        "KB-052",
+        "KB-053",
+        "KB-055",
+        "KB-056",
+        "KB-061",
+        "KB-064",
+        "KB-066",
+        "KB-067",
+        "KB-070",
+        "KB-074",
+        "KB-076",
+        "KB-078",
+        "KB-080",
+        "KB-084",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-091",
+        "KB-092",
+        "KB-093",
+        "KB-094",
+        "KB-095",
+        "KB-097",
+        "KB-099",
+        "KB-100",
+        "KB-102",
+        "KB-103",
+        "KB-105",
+        "KB-110"
+      ],
+      "hits": 510
+    },
+    "پسماند": {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-006",
+        "KB-007",
+        "KB-008",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-016",
+        "KB-018",
+        "KB-020",
+        "KB-021",
+        "KB-023",
+        "KB-024",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-039",
+        "KB-040",
+        "KB-041",
+        "KB-042",
+        "KB-043",
+        "KB-045",
+        "KB-046",
+        "KB-047",
+        "KB-049",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-053",
+        "KB-054",
+        "KB-055",
+        "KB-056",
+        "KB-057",
+        "KB-058",
+        "KB-059",
+        "KB-060",
+        "KB-061",
+        "KB-062",
+        "KB-063",
+        "KB-064",
+        "KB-065",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-070",
+        "KB-071",
+        "KB-072",
+        "KB-073",
+        "KB-074",
+        "KB-075",
+        "KB-076",
+        "KB-077",
+        "KB-078",
+        "KB-079",
+        "KB-080",
+        "KB-081",
+        "KB-082",
+        "KB-083",
+        "KB-084",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-090",
+        "KB-091",
+        "KB-092",
+        "KB-093",
+        "KB-094",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-098",
+        "KB-099",
+        "KB-100",
+        "KB-101",
+        "KB-102",
+        "KB-103",
+        "KB-104",
+        "KB-105",
+        "KB-106",
+        "KB-108",
+        "KB-109",
+        "KB-110"
+      ],
+      "hits": 4916
+    },
+    "پایش و آزمایشگاه": {
+      "ids": [
+        "KB-001",
+        "KB-003",
+        "KB-004",
+        "KB-007",
+        "KB-008",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-016",
+        "KB-021",
+        "KB-022",
+        "KB-023",
+        "KB-024",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-038",
+        "KB-041",
+        "KB-042",
+        "KB-043",
+        "KB-044",
+        "KB-045",
+        "KB-048",
+        "KB-049",
+        "KB-053",
+        "KB-054",
+        "KB-056",
+        "KB-059",
+        "KB-061",
+        "KB-064",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-071",
+        "KB-074",
+        "KB-078",
+        "KB-080",
+        "KB-084",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-092",
+        "KB-094",
+        "KB-096",
+        "KB-099",
+        "KB-100",
+        "KB-103",
+        "KB-106",
+        "KB-110"
+      ],
+      "hits": 645
+    },
+    "بازرسی و ممیزی": {
+      "ids": [
+        "KB-001",
+        "KB-003",
+        "KB-011",
+        "KB-012",
+        "KB-014",
+        "KB-016",
+        "KB-022",
+        "KB-023",
+        "KB-025",
+        "KB-035",
+        "KB-037",
+        "KB-038",
+        "KB-043",
+        "KB-044",
+        "KB-048",
+        "KB-049",
+        "KB-056",
+        "KB-060",
+        "KB-064",
+        "KB-071",
+        "KB-091",
+        "KB-094",
+        "KB-103",
+        "KB-107"
+      ],
+      "hits": 146
+    },
+    "جنبه و ریسک": {
+      "ids": [
+        "KB-001",
+        "KB-003",
+        "KB-004",
+        "KB-006",
+        "KB-007",
+        "KB-008",
+        "KB-009",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-016",
+        "KB-025",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-039",
+        "KB-043",
+        "KB-044",
+        "KB-049",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-059",
+        "KB-060",
+        "KB-061",
+        "KB-062",
+        "KB-063",
+        "KB-065",
+        "KB-066",
+        "KB-072",
+        "KB-077",
+        "KB-086",
+        "KB-090",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-102",
+        "KB-104",
+        "KB-105",
+        "KB-106"
+      ],
+      "hits": 127
+    },
+    "شاخص و گزارش": {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-003",
+        "KB-004",
+        "KB-005",
+        "KB-007",
+        "KB-008",
+        "KB-010",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-016",
+        "KB-018",
+        "KB-020",
+        "KB-021",
+        "KB-022",
+        "KB-023",
+        "KB-024",
+        "KB-025",
+        "KB-027",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-039",
+        "KB-040",
+        "KB-041",
+        "KB-042",
+        "KB-043",
+        "KB-044",
+        "KB-045",
+        "KB-046",
+        "KB-047",
+        "KB-048",
+        "KB-049",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-053",
+        "KB-054",
+        "KB-055",
+        "KB-056",
+        "KB-057",
+        "KB-058",
+        "KB-059",
+        "KB-060",
+        "KB-061",
+        "KB-062",
+        "KB-063",
+        "KB-064",
+        "KB-065",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-070",
+        "KB-071",
+        "KB-072",
+        "KB-073",
+        "KB-074",
+        "KB-075",
+        "KB-076",
+        "KB-077",
+        "KB-078",
+        "KB-079",
+        "KB-080",
+        "KB-081",
+        "KB-082",
+        "KB-083",
+        "KB-084",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-090",
+        "KB-091",
+        "KB-092",
+        "KB-093",
+        "KB-094",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-098",
+        "KB-099",
+        "KB-100",
+        "KB-101",
+        "KB-102",
+        "KB-103",
+        "KB-104",
+        "KB-105",
+        "KB-106",
+        "KB-107",
+        "KB-108",
+        "KB-109",
+        "KB-110"
+      ],
+      "hits": 748
+    },
+    "رویه و مسئولیت": {
+      "ids": [
+        "KB-001",
+        "KB-002",
+        "KB-003",
+        "KB-004",
+        "KB-005",
+        "KB-006",
+        "KB-007",
+        "KB-008",
+        "KB-009",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-016",
+        "KB-018",
+        "KB-020",
+        "KB-021",
+        "KB-022",
+        "KB-023",
+        "KB-024",
+        "KB-025",
+        "KB-027",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-039",
+        "KB-040",
+        "KB-041",
+        "KB-042",
+        "KB-043",
+        "KB-044",
+        "KB-045",
+        "KB-046",
+        "KB-047",
+        "KB-048",
+        "KB-049",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-053",
+        "KB-054",
+        "KB-055",
+        "KB-056",
+        "KB-057",
+        "KB-058",
+        "KB-059",
+        "KB-060",
+        "KB-061",
+        "KB-062",
+        "KB-063",
+        "KB-064",
+        "KB-065",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-070",
+        "KB-071",
+        "KB-072",
+        "KB-073",
+        "KB-074",
+        "KB-075",
+        "KB-076",
+        "KB-077",
+        "KB-078",
+        "KB-079",
+        "KB-080",
+        "KB-081",
+        "KB-082",
+        "KB-083",
+        "KB-084",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-090",
+        "KB-091",
+        "KB-092",
+        "KB-093",
+        "KB-094",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-098",
+        "KB-099",
+        "KB-100",
+        "KB-101",
+        "KB-102",
+        "KB-103",
+        "KB-104",
+        "KB-105",
+        "KB-106",
+        "KB-107",
+        "KB-108",
+        "KB-109",
+        "KB-110"
+      ],
+      "hits": 1220
+    },
+    "آموزش و ارتباط": {
+      "ids": [
+        "KB-001",
+        "KB-003",
+        "KB-007",
+        "KB-008",
+        "KB-009",
+        "KB-010",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-014",
+        "KB-015",
+        "KB-016",
+        "KB-021",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-040",
+        "KB-041",
+        "KB-042",
+        "KB-043",
+        "KB-044",
+        "KB-045",
+        "KB-047",
+        "KB-049",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-053",
+        "KB-054",
+        "KB-055",
+        "KB-056",
+        "KB-057",
+        "KB-058",
+        "KB-059",
+        "KB-060",
+        "KB-062",
+        "KB-063",
+        "KB-064",
+        "KB-065",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-070",
+        "KB-072",
+        "KB-073",
+        "KB-074",
+        "KB-075",
+        "KB-077",
+        "KB-078",
+        "KB-081",
+        "KB-082",
+        "KB-083",
+        "KB-084",
+        "KB-085",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-090",
+        "KB-091",
+        "KB-092",
+        "KB-094",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-098",
+        "KB-099",
+        "KB-100",
+        "KB-102",
+        "KB-103",
+        "KB-104",
+        "KB-105",
+        "KB-106",
+        "KB-109",
+        "KB-110"
+      ],
+      "hits": 323
+    },
+    "آب و پساب": {
+      "ids": [
+        "KB-002",
+        "KB-004",
+        "KB-007",
+        "KB-008",
+        "KB-011",
+        "KB-012",
+        "KB-013",
+        "KB-016",
+        "KB-020",
+        "KB-022",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-035",
+        "KB-036",
+        "KB-037",
+        "KB-038",
+        "KB-039",
+        "KB-040",
+        "KB-042",
+        "KB-043",
+        "KB-045",
+        "KB-046",
+        "KB-048",
+        "KB-050",
+        "KB-051",
+        "KB-052",
+        "KB-053",
+        "KB-056",
+        "KB-057",
+        "KB-058",
+        "KB-059",
+        "KB-060",
+        "KB-061",
+        "KB-062",
+        "KB-063",
+        "KB-064",
+        "KB-065",
+        "KB-066",
+        "KB-067",
+        "KB-068",
+        "KB-069",
+        "KB-072",
+        "KB-073",
+        "KB-074",
+        "KB-075",
+        "KB-076",
+        "KB-077",
+        "KB-079",
+        "KB-080",
+        "KB-081",
+        "KB-082",
+        "KB-083",
+        "KB-084",
+        "KB-086",
+        "KB-087",
+        "KB-088",
+        "KB-089",
+        "KB-090",
+        "KB-091",
+        "KB-092",
+        "KB-093",
+        "KB-094",
+        "KB-095",
+        "KB-096",
+        "KB-097",
+        "KB-099",
+        "KB-100",
+        "KB-102",
+        "KB-103",
+        "KB-104",
+        "KB-105",
+        "KB-106"
+      ],
+      "hits": 137
+    },
+    "اقدام اصلاحی و رفع آلودگی": {
+      "ids": [
+        "KB-005",
+        "KB-007",
+        "KB-012",
+        "KB-014",
+        "KB-021",
+        "KB-025",
+        "KB-033",
+        "KB-034",
+        "KB-045",
+        "KB-053",
+        "KB-068",
+        "KB-078",
+        "KB-083",
+        "KB-084",
+        "KB-088",
+        "KB-089",
+        "KB-092",
+        "KB-096",
+        "KB-099",
+        "KB-106",
+        "KB-110"
+      ],
+      "hits": 56
+    }
+  },
+  "limitations": [
+    "Keyword matches are candidate leads, not findings or proof of irrelevance.",
+    "Tables, figures, attachments and publication permissions not fully reviewed.",
+    "No KB0/KB1 pass; per-knowledge application and Word evidence pending."
+  ]
+}
