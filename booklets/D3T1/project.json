@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D3T1",
+  "title": null,
+  "title_status": "awaiting_actual_standards",
+  "pack": "competency-training",
+  "stage": "awaiting_original_inputs",
+  "expected_input_roles": [
+    "competency",
+    "assessment",
+    "draft"
+  ],
+  "inputs": [],
+  "target_collection_average_pages": 80,
+  "template": {
+    "id": "DN-COMPETENCY-MASTER",
+    "version": "1.0.1",
+    "contract": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE-v1.0.1.json",
+    "status": "NOT_RUN"
+  },
+  "agent_overlay": {
+    "url": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md"
+  },
+  "pre_draft_research": {
+    "status": "NOT_RUN",
+    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
+    "policy": "Strict PD0: read exact standards only; complete independent public web research and persist evidence before opening or parsing author draft. Insufficient evidence blocks draft access. Disclose prior exposure."
+  },
+  "github_delivery": {
+    "required": true,
+    "destination": "booklets/D3T1/output/",
+    "status": "pending_no_word_generated"
+  },
+  "native_harness_status": "NOT_RUN",
+  "note": "Archive scaffold only. No title or structure inferred. Preserve all prior projects."
+}

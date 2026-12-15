@@ -45,3 +45,7 @@
 
 ## D2T2
 [بارگذاری سه ورودی اصلی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D2T2/inputs). فرم شایستگی، فرم ارزشیابی و پیش‌نویس با نام اصلی. عنوان از فرم‌های واقعی استخراج می‌شود.
+
+
+## D3T1
+[بارگذاری سه ورودی اصلی](https://github.com/mjmadani07-dotcom/DocNova-Content/upload/main/booklets/D3T1/inputs). فرم شایستگی، فرم ارزشیابی و پیش‌نویس با نام اصلی.

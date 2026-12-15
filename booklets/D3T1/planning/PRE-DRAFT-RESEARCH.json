@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D3T1",
+  "status": "NOT_RUN",
+  "form_hashes": [],
+  "draft_previously_opened": null,
+  "started_at": null,
+  "completed_at": null,
+  "queries": [],
+  "sources": [],
+  "coverage": [],
+  "gaps": [],
+  "note": "Empty starter only; not evidence of a pass. Persist actual chronological evidence before accessing draft."
+}

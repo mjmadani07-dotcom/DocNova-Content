@@ -40,3 +40,6 @@
 
 
 2026-12-15 — D2T2 selected by owner. Awaiting original competency/assessment/draft under booklets/D2T2/inputs. Mandatory [Harness agent overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md) and Master Template v1.0.1 apply. Standards-based independent public web research before reliance on draft; actual web access/evidence separate from native lexical retrieval. Preserve inherited D2T2 history; do not infer title/units or claim native execution.
+
+
+2026-12-15 — Owner corrected selection from D3T3 to D3T1. D3T1 intake prepared; three original inputs pending. D3T3 and its prior revision intake remain preserved but are not the current assignment. Apply strict PD0 [agent overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md), [Master 1.0.1](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE-v1.0.1.json), native 2.3 gates and visual QA. No title/requirements inferred, research or production started.
