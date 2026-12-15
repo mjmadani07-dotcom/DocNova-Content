@@ -1,0 +1,26 @@
+{
+  "edition": "review v3",
+  "output_filename": "D1T2-Booklet-Review-v3.docx",
+  "sha256": "f4b2f479885c1e9560d6305cb34bbca11345c91ef33cd5a0bbed2a680a91eb08",
+  "source_markdown_sha256": "c945c819138d3311c99ecf3bfe9bffc41c0786f504ceee43240010f853150316",
+  "pages_in_libreoffice": 81,
+  "prior_pages": 49,
+  "target_collection_average_pages": 80,
+  "word_count_markdown": 24320,
+  "prior_word_count": 13358,
+  "knowledge_units": 8,
+  "tables": 21,
+  "figures": 2,
+  "footnote_definitions": 40,
+  "index_entries_verified": 43,
+  "actual_native_renderer": "engine/booklet.py; preflight pass, competency_training, fast; preview-specific indexes and caption materialization",
+  "status": "expanded_review_draft_not_accepted_candidate",
+  "expert_approval": "deferred",
+  "remaining": [
+    "Actual model-review/rebind expanded units",
+    "Current official legal limits and applicable law",
+    "Global scientific QA and formal assembly",
+    "Microsoft Word visual parity"
+  ],
+  "artifact_location": "generated conversation artifacts; not GitHub binaries"
+}
