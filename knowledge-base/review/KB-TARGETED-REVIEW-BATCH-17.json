@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-15",
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "method": "Authorized exact-blob base64 retrieval, matching byte count, existing v2 extractor; normalized nonempty lines >3 chars.",
+  "items": [
+    {
+      "id": "KB-007",
+      "blob": "f689b0cd90c2e1208cb535646708686423912894",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-006-REV00.doc",
+      "topic": "طرح واکنش به نشت نفت و میعانات",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 67–82، 152–154",
+      "finding": "تعیین مسئول فرماندهی بر اساس منشأ رخداد و مرز عملیات خشکی و دریا، تقدم ایمنی و هماهنگی تیم‌های واکنش. فرض‌های تبخیر، آستانه حجم و روش اقدام تاریخی/محلی را به‌عنوان دستور عمومی به کار نبرید.",
+      "candidate_booklets": [
+        "D2T3",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-091",
+      "blob": "9205ce5d71514b6fea5ac9fd3d30b47e9c506251",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-002-REV00.docx",
+      "topic": "پسماند باتری",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–56",
+      "finding": "تفکیک و مدیریت چرخه باتری همراه رعایت ایمنی در جمع‌آوری و انتقال.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-093",
+      "blob": "f16f04016413a05ff058dfc7a8225a0b44747fcd",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-004-REV00.docx",
+      "topic": "پسماند فلورسنت",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 49–60",
+      "finding": "ثبت موجودی موقت و نظارت بر پیمانکار و تحویل به مقصد مجاز؛ امحای خاص سایت تعمیم داده نشود.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-094",
+      "blob": "9deee8ad16026062b5653aa45b2d29eb143c2319",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-005-REV00.docx",
+      "topic": "پسماند صنعتی و ویژه",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 40–48",
+      "finding": "تفاوت جریان صنعتی و ویژه با عادی، کنترل برچسب و بسته‌بندی قبل از انبارش موقت و انتقال.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-095",
+      "blob": "b3126d4150c39a6f735cda624bf6397cc440b6b4",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-001-REV00.doc",
+      "topic": "پسماند لامپ جیوه‌ای",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–61",
+      "finding": "شناسایی واحد مولد و نظارت بر پیمانکار تعویض و جمع‌آوری، مسیر نگهداری و دفع.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-096",
+      "blob": "da1d285a3101c6cd3019433f28be701d857db157",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-002-REV00.doc",
+      "topic": "پسماند عفونی کلینیک",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–61",
+      "finding": "تفکیک در مبدأ توسط کارکنان کلینیک، رسید تحویل و ثبت مستندات در زمان بارگیری.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-097",
+      "blob": "b62210c7d4f2af640e9a27746b2049b971c1eb1a",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-003-REV00.doc",
+      "topic": "روغن خوراکی مستعمل",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 51–57",
+      "finding": "ظرف برچسب‌دار و کنترل ثانویه ریزش، جمع‌آوری جداگانه و انتقال؛ حجم ظرف محلی حذف شود.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-098",
+      "blob": "05a94348b52f274a57437ec3d2409d790dbd3847",
+      "path": "knowledge-base/inbox/SPGC-P11-WI-HSE-ENV-004-REV00.doc",
+      "topic": "فضای سبز صنعتی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 53، 80–83",
+      "finding": "پوشش سایت و کمپ و توجه به شرایط محیطی؛ بررسی مستقل ادعاهای کاهش آلاینده و اعتبار قانونی پیش از استفاده.",
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-100",
+      "blob": "4ddc8631600d4c7594c154c9c2ddaaf7ff68c50e",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-002-REV00.docx",
+      "topic": "پسماند فلورسنت",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46، 51–55",
+      "finding": "کنترل طبقه‌بندی، نگهداری و نظارت بر پیمانکار در کل زنجیره؛ روش محلی امحا تعمیم داده نشود.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-101",
+      "blob": "5af16c5206953f9099ccc06ea2b618b439d765cb",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-003-REV00.docx",
+      "topic": "پسماند برقی و الکترونیکی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–54",
+      "finding": "تهیه فهرست جریان مستعمل توسط واحدهای مولد و تحویل اطلاعات به مجری و ناظر.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-102",
+      "blob": "dae25bf7499f7e1d97f8af3b02fe3fe9d5c6f224",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-004-REV00.doc",
+      "topic": "روغن خوراکی مستعمل",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "finding": "تفکیک جریان روغن و تأمین زیرساخت ظرف برچسب‌دار توسط خدمات؛ ظرفیت محلی الزام عمومی نیست.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-103",
+      "blob": "e015f766ffb7f514e2b65d425e4297c16ef57b55",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-005-REV00.docx",
+      "topic": "پسماند صنعتی و ویژه",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 48–55",
+      "finding": "تعریف مسئول اجرا و نظارت، منابع و همکاری بخش‌ها برای کاهش ضایعات فرایندی.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T1",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-104",
+      "blob": "d1b036a56f8cb26904bf1ef3aa3a740e27670e89",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-006-REV00.docx",
+      "topic": "پسماند PET و کاغذ",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–53",
+      "finding": "تداوم تفکیک از مبدأ و تفکیک وظیفه تولید و جمع‌آوری و انتقال به انبار موقت.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-105",
+      "blob": "fcfdae630b53726f7607d2c803189dbe5cd2c546",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-007-REV00.docx",
+      "topic": "پسماند خشک و تر",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–51",
+      "finding": "خالص‌سازی جریان قابل بازیافت، تفکیک مواد آلی و نگهداری متناسب با فسادپذیری.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-106",
+      "blob": "1d3f5ee90029ae970da576b61c8739bade7bb52a",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-008-REV00.docx",
+      "topic": "پسماند عفونی کلینیک",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–52",
+      "finding": "جداسازی جریان عفونی، تیزوبرنده، دارویی و شیمیایی از مبدأ و مدیریت اختصاصی.",
+      "candidate_booklets": [
+        "D1T5"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-107",
+      "blob": "581fe3be9e60b6fe588ca332ed08ca483593a754",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-009-REV00.docx",
+      "topic": "کاهش مصرف برق",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–47",
+      "finding": "ارتباط بهره‌وری انرژی با پیامد غیرمستقیم تولید برق؛ کمی‌سازی انتشار با ضریب معتبر مستقل.",
+      "candidate_booklets": [
+        "D2T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-108",
+      "blob": "f9a28a9f1fc2d8c76a102d36077875804d565240",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-010-REV00.docx",
+      "topic": "کاهش مصرف کاغذ",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–47، 58",
+      "finding": "پیشگیری از مصرف منابع و تفکیک پسماند کاغذی؛ پیوند هدف کاهش مصرف با جریان قابل بازیافت.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-109",
+      "blob": "894f57fc1f4d72e84c9360ad528faa3e5889ae52",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-011-REV00.docx",
+      "topic": "فضای سبز صنعتی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 46–48، 70–72",
+      "finding": "دامنه فضای سبز و اهداف کاهش تنش محیطی؛ اعتبار ادعای قانونی و اثرگذاری باید مستقلاً بررسی شود.",
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    }
+  ],
+  "not_a_gate_pass": true
+}
