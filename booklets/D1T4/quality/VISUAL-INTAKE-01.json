@@ -1,0 +1,62 @@
+{
+  "source_commit": "fc07cdcee00fa460455c2a67d6838b3958085e28",
+  "draft_blob": "6efe38af3fbddc6cebb6a73c1d9379448ea075f2",
+  "review_type": "model visually inspected four embedded images using native GitHub retrieval",
+  "status": "4/4 visually inventoried; rights and final decisions pending",
+  "items": [
+    {
+      "path": "word/media/image1.png",
+      "relationship": "rId8",
+      "description": "نشان شرکت ملی گاز ایران",
+      "unit": "front matter",
+      "decision": "hold",
+      "reason": "نشان سازمانی؛ فقط در صورت احراز مجوز و هویت ناشر، نه تصویر آموزشی."
+    },
+    {
+      "path": "word/media/image2.png",
+      "relationship": "rId9",
+      "description": "شماتیک مسیر فرآورش گاز",
+      "unit": "S01-K02",
+      "decision": "redraw",
+      "reason": "نشان دادن جریان‌ها مفید است، ولی حذف آب و مواد اسیدی و بازیافت گوگرد به صورت مبهم و غیرعمومی نمایش داده شده؛ شماتیک اصیل با مسیرهای جداگانه و وابستگی به طراحی محل لازم است."
+    },
+    {
+      "path": "word/media/image3.png",
+      "relationship": "rId10",
+      "description": "ماتریس انگلیسی احتمال و شدت با مقیاس A–F / 1–4",
+      "unit": "S02-K01",
+      "decision": "replace",
+      "reason": "منشأ و حقوق بازنشر احراز نشده؛ معیار و رنگ‌بندی جهانی یا مصوب سازمان نیست. نمونه عددی اصیل فارسی با راهنمای تفسیر."
+    },
+    {
+      "path": "word/media/image4.jpeg",
+      "relationship": "rId11",
+      "description": "ماتریس انگلیسی چهار در چهار شدت و احتمال",
+      "unit": "S02-K02",
+      "decision": "replace",
+      "reason": "مقیاس با تصویر قبلی متفاوت و منشأ نامعلوم است؛ یک نمونه یکپارچه با ضابطه بارز بودن آموزشی، بدون ادعای معیار مصوب."
+    }
+  ],
+  "table_inventory": "19 table headers, first sample and last row inspected; all-row reconciliation pending",
+  "table_subjects": [
+    "فعالیت، جنبه، پیامد",
+    "خطاهای شناسایی",
+    "تمرین شناسایی؛ اصلاح خلط آلودگی صوتی با انتشار صوت",
+    "فرم واحد",
+    "مستندات فرایند",
+    "ورودی خروجی جنبه",
+    "خطاهای شناخت فرایند",
+    "شناسایی، ارزیابی، امتیازدهی",
+    "روش‌های ارزیابی",
+    "داده‌ها",
+    "نمونه معیارها",
+    "فعالیت و شاهد",
+    "خطاهای ارزیابی",
+    "شدت",
+    "معیارهای اهمیت",
+    "برنامه اقدامات",
+    "پنج چرا",
+    "گروه عوامل",
+    "انتخاب روش تحلیل علت"
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "شناسایی و ارزشیابی جنبه‌ها و پیامدهای محیط‌زیستی",
   "title_status": "verified_from_three_original_main_xml_documents",
   "pack": "competency-training",
-  "stage": "intake_verified_plan_allocation_validated_runtime_binding_pending",
+  "stage": "native_2_3_first_unit_review_revise_remaining_prepared",
   "inputs": [
     {
       "file": "شایستگی D1T4-2.docx",
@@ -65,5 +65,14 @@
     "کد و تاریخ تصویب و اعتبار تکمیل نشده؛ استاندارد عملکرد CS خالی است؛ AS دارای استاندارد عملکرد است.",
     "نسخه قابل اعمال ISO 14001، روش اجرایی مصوب سازمان و ضوابط قانونی نیازمند احراز هستند.",
     "بازبینی واقعی چهار تصویر و تطبیق ۱۹ جدول هنوز انجام نشده است."
-  ]
+  ],
+  "checkpoint": {
+    "filename": "DocNova-D1T4-Harness-checkpoint-01.zip",
+    "sha256": "c648bb7923fe5a7366579678062e0705bf1b9bacbe09b818766f7b025bf763e7",
+    "bytes": 573443,
+    "files": 55,
+    "state_sha256": "2f90a4882c9b4fc6ad99fbdb1d6cce5810a5d9e2d73897791d510acb2fea9e1e",
+    "location": "conversation artifact / Library when available; not GitHub binary"
+  },
+  "word_generated": false
 }

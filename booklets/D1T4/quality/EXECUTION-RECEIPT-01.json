@@ -1,0 +1,37 @@
+{
+  "runtime": "Isolated archived original competency-training 2.3",
+  "source_commit": "fc07cdcee00fa460455c2a67d6838b3958085e28",
+  "source_binding": "selected core-clause text extracts and limited draft extract only; originals retained in GitHub, not transferred to local runtime",
+  "init": "completed",
+  "prepare": "7/7 actual packets",
+  "unit_states": {
+    "S01-K01": "revise",
+    "S01-K02": "pending_prepared",
+    "S02-K01": "pending_prepared",
+    "S02-K02": "pending_prepared",
+    "S03-K01": "pending_prepared",
+    "S03-K02": "pending_prepared",
+    "S03-K03": "pending_prepared"
+  },
+  "first_unit": {
+    "whitespace_words": 2700,
+    "tables": 2,
+    "review_findings": 22,
+    "critical": 1,
+    "major": 19,
+    "minor": 2,
+    "draft_sha256": "a0369e1b0661137a9fa68823631e011faf6af42c42cd75b3dea6a83f94cb9a79",
+    "next": "Remove redundant heading, number guided exercise, repair table callout, deepen theory, add direct technical/safety/ISO evidence and independent answer."
+  },
+  "checkpoint": {
+    "filename": "DocNova-D1T4-Harness-checkpoint-01.zip",
+    "sha256": "c648bb7923fe5a7366579678062e0705bf1b9bacbe09b818766f7b025bf763e7",
+    "bytes": 573443,
+    "files": 55,
+    "state_sha256": "2f90a4882c9b4fc6ad99fbdb1d6cce5810a5d9e2d73897791d510acb2fea9e1e",
+    "location": "conversation artifact / Library when available; not GitHub binary"
+  },
+  "word_generated": false,
+  "expert_approval": false,
+  "publication_authorized": false
+}
