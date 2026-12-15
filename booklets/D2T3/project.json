@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "booklet_code": "D2T3",
-  "title": null,
-  "title_status": "pending_source_verification",
+  "title": "نظارت و پیگیری عملیات رفع آلودگی‌ها",
+  "title_status": "verified_from_original_forms",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
-  "inputs": [],
+  "stage": "review_preview_generated_revision_required",
+  "inputs": [
+    {
+      "file": "شایستگی D2T3-1.docx",
+      "role": "competency",
+      "blob": "ef10dbd47b4e99fc34208388260df05f16bc1516",
+      "bytes": 141023,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D2T3_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "blob": "6d521b9fb998c26b951782c095da8fa47b8f2e17",
+      "bytes": 135761,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D2T3.haghgoo.docx",
+      "role": "draft",
+      "blob": "c9bac77ad0b9fbeec52440895ea56ac0832cde17",
+      "bytes": 1504755,
+      "main_xml_crc_verified": true
+    }
+  ],
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -21,8 +43,33 @@
     "destination": "booklets/D2T3/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "pending_production"
+    "status": "pending_no_supported_binary_transfer",
+    "filename": "D2T3.docx",
+    "sha256": "b23a3d5acef7e2c57bca2d09d03cb2f1b51ef14f8f3eb5d974d28a2c99ff138d"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source image before render; inspect actual rendered pages",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T3 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D2T3 on 2026-12-15.",
+  "source_commit": "93b9a4a3cb8adff07c35bf23b963bf0e9fde9297",
+  "verified_counts": {
+    "steps": 3,
+    "knowledge": 9,
+    "skills": 9,
+    "performance": 9,
+    "common": 14,
+    "requirements": 41,
+    "draft_words": 28776,
+    "draft_tables": 67,
+    "draft_images": 9
+  },
+  "preview": {
+    "pages": 73,
+    "words": 23753,
+    "tables": 19,
+    "figures": 8,
+    "exercises": 18,
+    "appendices": 4,
+    "unit_status": "revise",
+    "open_findings": 80,
+    "publication_authorized": false
+  }
 }

@@ -1,0 +1,10 @@
+{
+  "pack": "competency-training",
+  "version": "2.3",
+  "units": 9,
+  "requirements": 41,
+  "negative_control": "C03-05 omission rejected",
+  "plan_sha256": "a36b3bea9b7a24a7a763a314c67a6b2640ef5448dba6e610dd1fb4b306c9ece5",
+  "allocation_sha256": "884d6acde25c0bc2fc2ed9c011d9ba496b0196eaf21f215a9c5229e994adc817",
+  "limitations": "Core-clause text extracts bound; native plan validation only."
+}

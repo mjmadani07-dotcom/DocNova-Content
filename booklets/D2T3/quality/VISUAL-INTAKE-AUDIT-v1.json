@@ -1,0 +1,80 @@
+{
+  "source_commit": "93b9a4a3cb8adff07c35bf23b963bf0e9fde9297",
+  "source_blob": "c9bac77ad0b9fbeec52440895ea56ac0832cde17",
+  "records": [
+    {
+      "source": "image1.png",
+      "rel": "rId9",
+      "crc": "25b9174c",
+      "asset": "csm.png",
+      "page": 11,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image2.png",
+      "rel": "rId10",
+      "crc": "78e0aac2",
+      "asset": "sampling.png",
+      "page": 18,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image3.png",
+      "rel": "rId11",
+      "crc": "5dae8339",
+      "asset": "water-treatment.png",
+      "page": 23,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image4.png",
+      "rel": "rId12",
+      "crc": "6b7d87c6",
+      "asset": "selection.png",
+      "page": 24,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image5.png",
+      "rel": "rId13",
+      "crc": "5652bc92",
+      "asset": "csm.png",
+      "page": 11,
+      "disposition": "merged with image1; chapter2 cross-reference"
+    },
+    {
+      "source": "image6.png",
+      "rel": "rId14",
+      "crc": "3115f81f",
+      "asset": "secondary.png",
+      "page": 39,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image7.png",
+      "rel": "rId15",
+      "crc": "aa63f92d",
+      "asset": "supervision.png",
+      "page": 32,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image8.png",
+      "rel": "rId16",
+      "crc": "3a229456",
+      "asset": "closure.png",
+      "page": 48,
+      "disposition": "original educational redraw"
+    },
+    {
+      "source": "image9.png",
+      "rel": "rId17",
+      "crc": "868aaabb",
+      "asset": "trend.png",
+      "page": 53,
+      "disposition": "original educational redraw"
+    }
+  ],
+  "review": "All 73 page overviews and eight rendered figure crops inspected; 52 index entries checked. Full-scale final visual approval pending.",
+  "formal_gate": "pending"
+}

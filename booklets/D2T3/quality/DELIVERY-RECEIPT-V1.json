@@ -1,0 +1,38 @@
+{
+  "source_commit": "93b9a4a3cb8adff07c35bf23b963bf0e9fde9297",
+  "status": "review_preview_generated_revision_required",
+  "word": {
+    "filename": "D2T3.docx",
+    "bytes": 988933,
+    "sha256": "b23a3d5acef7e2c57bca2d09d03cb2f1b51ef14f8f3eb5d974d28a2c99ff138d",
+    "pages": 73
+  },
+  "recovery": {
+    "filename": "D2T3-Harness.zip",
+    "bytes": 7570563,
+    "sha256": "bb8d168a302e9c28e3e99bb8fecb2493d33fac2fef6d9dd86da41afd728d3079",
+    "entries": 121,
+    "zip_integrity": "passed"
+  },
+  "counts": {
+    "pages": 73,
+    "words": 23753,
+    "tables": 19,
+    "figures": 8,
+    "exercises": 18,
+    "appendices": 4,
+    "unit_status": "revise",
+    "open_findings": 80,
+    "publication_authorized": false
+  },
+  "native_state_sha256": "d726eb5e11b42adf6aa44f6c5b53dea159ea208edbc79dfdc7d7d4e9f50870a6",
+  "native_candidate_gate": "Error: Booklet assembly requires separately reviewed chapter introductions, summaries, front/back matter and global QA",
+  "visual_review": "All 73 page overviews and eight rendered figure crops inspected; 52 index entries checked. Full-scale final visual approval pending.",
+  "limitations": [
+    "Original DOCX binaries not locally materialized; core-clause extracts used.",
+    "Official current Iranian numeric regulatory criteria, comprehensive reconciliation of 67 original tables and draft text, shared KB authorization and full scientific/visual signoff unresolved.",
+    "All nine units revise; 80 findings; no native candidate/global QA or human approval.",
+    "Final page short; minor whitespace/layout remains."
+  ],
+  "github_binary_delivery": "pending; actual binary not uploaded; chat artifacts only"
+}
