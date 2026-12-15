@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T5",
+  "title": null,
+  "title_status": "pending_source_verification",
+  "pack": "competency-training",
+  "stage": "awaiting_original_inputs",
+  "inputs": [],
+  "expected_input_roles": [
+    "competency",
+    "assessment",
+    "draft"
+  ],
+  "knowledge_base": "../../knowledge-base",
+  "knowledge_base_policy": "screen authorized relevant sources and generalize industrial examples; no refinery-specific criteria or private data as universal requirements",
+  "canonical_harness_workspace": "D:\\Development\\DocNova\\projects\\D1T5",
+  "target_collection_average_pages": 80,
+  "delivery_target": "approximately 80 rendered pages with substantive content and verified layout",
+  "github_delivery": {
+    "required": true,
+    "destination": "booklets/D1T5/output/",
+    "format": "versioned DOCX",
+    "verification": "remote readback SHA-256",
+    "status": "pending_production"
+  },
+  "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source image before render; inspect actual rendered pages",
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T5 on 2026-12-15."
+}
