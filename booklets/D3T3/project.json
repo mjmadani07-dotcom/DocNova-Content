@@ -51,5 +51,31 @@
   "latest_word_review": "D3T3-Booklet-Review-v1.docx",
   "review_pages": 83,
   "latest_checkpoint": "DocNova-D3T3-Harness-checkpoint-01.zip",
-  "acceptance": "Word review preview; native semantic review/candidate/global QA pending"
+  "acceptance": "Word review preview; native semantic review/candidate/global QA pending",
+  "revision_intake": {
+    "status": "revision_intake_ready_not_started",
+    "input_commit": "134405455de6483bf942e0289036b4b5cb970206",
+    "prior_draft_exposure": true,
+    "prior_output": {
+      "file": "D3T3-Visual-Review-v2.docx",
+      "pages": 90,
+      "sha256": "ad361a8e469e775258f25d6e56697d5a1e4cc8358e50a71ef1d6799965bc539d",
+      "receipt": "quality/VISUAL-REVIEW-RECEIPT-v2.json"
+    },
+    "master": {
+      "id": "DN-COMPETENCY-MASTER",
+      "version": "1.0.1",
+      "url": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE-v1.0.1.json",
+      "status": "NOT_RUN"
+    },
+    "pd0": {
+      "status": "NOT_RUN",
+      "blind_first_possible_for_previously_read_draft": false,
+      "policy": "Reconstruct independent analysis from exact standards only and conduct independent public web research before reopening/using previously reviewed draft in revision. Disclose prior exposure, never claim retroactive blindness or PD0 pass.",
+      "evidence": "planning/PRE-DRAFT-RESEARCH.json"
+    },
+    "overlay": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md",
+    "originals": "preserve; verify hashes on intake; new uploads must be distinguished without overwriting originals",
+    "next": "restore prior checkpoint, verify current originals, independent standards analysis and web research, compare prior draft and V2 after recording findings; apply native gates, master and visual QA; version new output"
+  }
 }

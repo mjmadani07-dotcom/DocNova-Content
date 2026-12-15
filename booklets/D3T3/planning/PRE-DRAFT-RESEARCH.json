@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D3T3",
+  "status": "NOT_RUN",
+  "prior_draft_exposure": true,
+  "blind_first_claim": false,
+  "form_hashes": [],
+  "queries": [],
+  "sources": [],
+  "coverage": [],
+  "gaps": [],
+  "note": "Revision intake only. Prior draft was read in earlier production. Research independently from actual standards before reopening or relying on draft in new revision. Never claim retroactive PD0 blindness."
+}

@@ -54,3 +54,9 @@ Master v1.0.1 restores original B Lotus and Times New Roman, 13/11 pt body, 1.20
 
 
 2026-12-15 — D2T2 selected by owner. Awaiting original competency/assessment/draft under booklets/D2T2/inputs. Mandatory [Harness agent overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md) and Master Template v1.0.1 apply. Standards-based independent public web research before reliance on draft; actual web access/evidence separate from native lexical retrieval. Preserve inherited D2T2 history; do not infer title/units or claim native execution.
+
+
+
+## New revision intake — 2026-12-15
+Existing three originals and earlier V1/V2 receipts preserved. Latest documented prior visual preview V2: 90 pages, 9 units, 30 tables, 15 generalized figures; see quality/VISUAL-REVIEW-RECEIPT-v2.json. New revision intake ready, no new research, render or acceptance performed. Apply [Master 1.0.1](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE-v1.0.1.json) and [strict PD0 overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md); prior draft exposure must be disclosed. Reconstruct independent analysis and record actual web evidence before reopening draft in this revision. No retroactive blind-first claim. Restore genuine native checkpoint, verify inputs, reconcile prior visual and semantic gaps, preserve all prior versions. Target fonts B Lotus and Times New Roman; fallback only for labelled preview. GitHub binary archival remains pending.
+Selected D3T3 for preparation only; do not claim revision production until actually executed.
