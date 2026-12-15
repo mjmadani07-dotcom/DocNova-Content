@@ -51,3 +51,6 @@ The single canonical contract is in the software repository: [MASTER-TEMPLATE.md
 
 
 Master v1.0.1 restores original B Lotus and Times New Roman, 13/11 pt body, 1.20 line spacing, 6 pt after, 0.6 cm first line, 2.5 cm simplex margins. v1.0.0 superseded; preview fonts must not become collection defaults. Final conformance requires target-font render verification.
+
+
+2026-12-15 — D2T2 selected by owner. Awaiting original competency/assessment/draft under booklets/D2T2/inputs. Mandatory [Harness agent overlay](https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md) and Master Template v1.0.1 apply. Standards-based independent public web research before reliance on draft; actual web access/evidence separate from native lexical retrieval. Preserve inherited D2T2 history; do not infer title/units or claim native execution.

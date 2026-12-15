@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D2T2",
+  "title": null,
+  "title_status": "awaiting_actual_standards",
+  "pack": "competency-training",
+  "stage": "awaiting_original_inputs",
+  "expected_input_roles": [
+    "competency",
+    "assessment",
+    "draft"
+  ],
+  "inputs": [],
+  "target_collection_average_pages": 80,
+  "template": {
+    "id": "DN-COMPETENCY-MASTER",
+    "version": "1.0.1",
+    "contract": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/MASTER-TEMPLATE-v1.0.1.json",
+    "status": "NOT_RUN"
+  },
+  "agent_overlay": {
+    "url": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md",
+    "commit": "22f14b8fdc3f84c1a6b0d7bf188bf19c58182198"
+  },
+  "pre_draft_research": {
+    "status": "NOT_RUN",
+    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
+    "policy": "independent standards-based public web research before reliance on draft; no invented evidence"
+  },
+  "historical_workspace": "D2T2 exists in inherited archived Harness; inspect actual prior outputs and checkpoints, do not overwrite, infer structure or reuse without verified authorization and revision mode",
+  "github_delivery": {
+    "required": true,
+    "destination": "booklets/D2T2/output/",
+    "status": "pending_no_word_generated"
+  },
+  "native_harness_status": "NOT_RUN",
+  "note": "Content archive scaffold only; native project schema and title must be derived from actual standards."
+}
