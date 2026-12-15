@@ -1,0 +1,9 @@
+{
+  "engine": "original archived competency-training 2.3 (Starter + verified updates)",
+  "function": "docforge.competency.validate_allocation",
+  "units": 7,
+  "requirements": 38,
+  "result": "passed structural allocation validation",
+  "negative_control": "Unallocated requirements: S03-PI03",
+  "scope": "plan/allocation only; not source binding, unit review or scientific QA"
+}

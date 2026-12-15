@@ -1,0 +1,39 @@
+{
+  "source_commit": "fc07cdcee00fa460455c2a67d6838b3958085e28",
+  "files": [
+    {
+      "file": "شایستگی D1T4-2.docx",
+      "role": "competency",
+      "blob": "a065d37fb9d4a463b74495453d845742911e8b9c",
+      "bytes": 141462,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D1T4_فرم_استاندارد_ارزشیابی.docx",
+      "role": "assessment",
+      "blob": "748e1a65d07d0c5ff1197e4bc434fff41bf4a85a",
+      "bytes": 135747,
+      "main_xml_crc_verified": true
+    },
+    {
+      "file": "D1T4-saeedian.docx",
+      "role": "draft",
+      "blob": "6efe38af3fbddc6cebb6a73c1d9379448ea075f2",
+      "bytes": 609411,
+      "main_xml_crc_verified": true
+    }
+  ],
+  "main_xml_integrity": "verified by ZIP CRC-32 and uncompressed length for all three",
+  "draft": {
+    "nonempty_paragraphs": 2095,
+    "whitespace_words": 25809,
+    "table_count": 19,
+    "media": [
+      "word/media/image1.png",
+      "word/media/image2.png",
+      "word/media/image3.png",
+      "word/media/image4.jpeg"
+    ]
+  },
+  "limitations": "Native connector binary base64 was decoded and document.xml extracted in the tool isolate. No original file materialized in local Harness workspace; no local SHA-256 computed. Visual content/placement, all table rows, detailed comparison and source permissions not yet reviewed."
+}
