@@ -1,16 +1,38 @@
 {
   "schema_version": 1,
   "booklet_code": "D3T1",
-  "title": null,
-  "title_status": "awaiting_actual_standards",
+  "title": "تدوین، بررسی و تحلیل شاخص ها و اهداف محیط زیستی و ارائه راهکار",
+  "title_status": "CS_title_verified_summary_discrepancy_pending",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
+  "stage": "independent_research_recorded_before_draft",
   "expected_input_roles": [
     "competency",
     "assessment",
     "draft"
   ],
-  "inputs": [],
+  "inputs": [
+    {
+      "role": "competency",
+      "file": "D3T1_فرم_استاندارد_شایستگی.docx",
+      "git_blob": "999a65eddf66c91cdb91014d2d8675270d4c6d4b",
+      "sha256": "701dfd807946ac27fa6e739e39f8aa4ba61650748b2d36ec956b8f1552264251",
+      "local_exact": true
+    },
+    {
+      "role": "assessment",
+      "file": "D3T1_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "8019b3ac8178fe31b29f8fce42baeb6a20eb9080",
+      "sha256": "f17ea41cd8c646bc400bbd27207bbaf4e602efe9f7ce984d53d37f6ef8368b8c",
+      "local_exact": true
+    },
+    {
+      "role": "draft",
+      "file": "D3T1-madani.docx",
+      "git_blob": "94aed8c913aff88a76c91961f5fa54d582a23c43",
+      "bytes": 841054,
+      "content_opened": false
+    }
+  ],
   "target_collection_average_pages": 80,
   "template": {
     "id": "DN-COMPETENCY-MASTER",
@@ -22,9 +44,11 @@
     "url": "https://github.com/mjmadani07-dotcom/DocNova/blob/main/docs/HARNESS-AGENT-OVERLAY.md"
   },
   "pre_draft_research": {
-    "status": "NOT_RUN",
-    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json",
-    "policy": "Strict PD0: read exact standards only; complete independent public web research and persist evidence before opening or parsing author draft. Insufficient evidence blocks draft access. Disclose prior exposure."
+    "status": "preliminary_independent_web_research_recorded",
+    "source_count": 12,
+    "units_mapped": 11,
+    "draft_opened": false,
+    "required_evidence": "planning/PRE-DRAFT-RESEARCH.json"
   },
   "github_delivery": {
     "required": true,
@@ -32,5 +56,17 @@
     "status": "pending_no_word_generated"
   },
   "native_harness_status": "NOT_RUN",
-  "note": "Archive scaffold only. No title or structure inferred. Preserve all prior projects."
+  "note": "Archive scaffold only. No title or structure inferred. Preserve all prior projects.",
+  "input_commit": "fde9d9a7a6011be6b03ac2f0a0cfa1239299015e",
+  "requirements": {
+    "steps": 4,
+    "knowledge": 11,
+    "skills": 11,
+    "performance": 12,
+    "attitudes": 5,
+    "safety": 3,
+    "environment": 3,
+    "total": 45,
+    "native_validated": false
+  }
 }
