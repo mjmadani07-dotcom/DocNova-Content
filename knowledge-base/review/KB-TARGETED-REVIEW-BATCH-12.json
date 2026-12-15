@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-15",
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "method": "Authorized exact-blob base64 retrieval, byte count matched; existing v2 extraction, DOCX main XML CRC; line numbers refer to normalized nonempty lines longer than 3 characters, not physical pages.",
+  "items": [
+    {
+      "id": "KB-027",
+      "blob": "86da9321a182dad92ce581a40e71493f38429876",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-010-REV00.docx",
+      "topic": "محاسبه انتشار دی‌اکسید گوگرد",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 50، 54–67",
+      "finding": "تعیین مرز جریان‌های گوگردی و تفکیک منابع انتشار؛ تحلیل محیط‌زیست و بازبینی مهندسی فرایند. مدل و روابط محاسبه باید مستقلاً بررسی شوند.",
+      "candidate_booklets": [
+        "D1T3",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-034",
+      "blob": "006bc8b2ad3652bc4fa1db88e7aa006c88f2bc64",
+      "path": "knowledge-base/inbox/SPGC-P01-WI-HSE-ENV-006-REV00.doc",
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–57",
+      "finding": "پایش طبقه‌بندی و نگهداری، کنترل نوع و حجم در مبدأ و انتقال، نظارت بر پیمانکار و انبار موقت.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-048",
+      "blob": "3534bdb6ab88bc588df946ce73a55aeadd3d025f",
+      "path": "knowledge-base/inbox/SPGC-P03-WI-HSE-ENV-004-REV00.doc",
+      "topic": "خوداظهاری پایش پالایشگاه",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 42–57",
+      "finding": "پیوند پایش لحظه‌ای و اقدامات اصلاحی، تفکیک مسئولیت مدیریت و محیط‌زیست؛ با KB-022 هم‌پوشان و ارجاعات قانونی تاریخی.",
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D2T2",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-055",
+      "blob": "74abf7762df9f2ae64116e742442c91f4c1c2878",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-006-REV00.doc",
+      "topic": "مدیریت فضای سبز صنعتی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 31، 63–66، 84، 95",
+      "finding": "انتخاب پوشش گیاهی سازگار با اقلیم و کنترل پسماند ظروف سموم؛ ادعای حد قانونی تاریخی و اثربخشی گیاهان باید مستقل بررسی شوند.",
+      "candidate_booklets": [
+        "D1T3",
+        "D1T4",
+        "D1T5",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-066",
+      "blob": "edcf1b2903b890a4e5be5c40af7f89b719b82b67",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-011-REV01.docx",
+      "topic": "تفکیک پسماند خشک و آلی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 52، 57–60",
+      "finding": "تفکیک مبدأ، نظارت بر خدمات پیمانکار، مسیر مجزای پسماند غذایی و باغبانی؛ تشابه محتوایی با KB-086 بدون ادعای یکسانی کامل.",
+      "candidate_booklets": [
+        "D1T5",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-086",
+      "blob": "2c642af42b2664f6e3766cd607dd365ce3538735",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-002-REV00.docx",
+      "topic": "تفکیک پسماند خشک و آلی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45، 50–53",
+      "finding": "هماهنگی نظارت و عملیات در تفکیک و بازیافت جریان غذایی و باغبانی؛ شاهد هم‌پوشان KB-066.",
+      "candidate_booklets": [
+        "D1T5",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-099",
+      "blob": "1a6f702eec91f867219c982010f6d0e17969e42d",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-001-REV00.doc",
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 47–59",
+      "finding": "نقش مدیریت در فراهم کردن انبار موقت ایمن و دریافت آمار؛ هماهنگی انتقال و نظارت HSE؛ نام مقصد محلی حذف شود.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-088",
+      "blob": "1d842d92b270748f7838f794037cc645d90341e1",
+      "path": "knowledge-base/inbox/SPGC-P09-WI-HSE-ENV-004-REV00.docx",
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 45–57",
+      "finding": "نظارت بر پیمانکار، طبقه‌بندی، زنجیره ذخیره و تحویل، کنترل نوع و حجم؛ هم‌پوشانی با KB-034.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-025",
+      "blob": "629a7702311209deb9bee79ff96c278f953edb14",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-008-REV01.doc",
+      "topic": "نظارت و پایش عملکرد محیط‌زیستی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 66، 72–83، 94–97",
+      "finding": "نظارت چندسطحی، گزارش عدم انطباق در بازنگری مدیریت، تعیین پاسخگویی و اتصال جنبه به پایش.",
+      "candidate_booklets": [
+        "D2T1",
+        "D2T2",
+        "D2T4",
+        "D3T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-016",
+      "blob": "034a0f3f08d7b537fa4cf66c6b98c460ab9ab70f",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-016-REV02.doc",
+      "topic": "ارزیابی شاخص پسماند صفر",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 57، 61–65",
+      "finding": "شاخص برای سنجش پیشگیری، کاهش، استفاده مجدد و بازیافت در چرخه حیات؛ اتصال پایش به مسئولیت واحدها و برنامه بهبود؛ فرمول محلی نباید بدون اعتبارسنجی تعمیم یابد.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-004",
+      "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-002-REV00.doc",
+      "topic": "برنامه پایش محیط‌زیستی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 61–74",
+      "finding": "تفکیک داده‌های فرایندی خروجی، کیفیت محیط پذیرنده و شرایط هواشناسی؛ ثبت داده در سامانه پایش، با لزوم بررسی کامل طراحی و موقعیت حسگر.",
+      "candidate_booklets": [
+        "D1T3",
+        "D2T2",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    },
+    {
+      "id": "KB-053",
+      "blob": "87d7c78e20d83ac52643eb3db6a6e42aca230c01",
+      "path": "knowledge-base/inbox/SPGC-P04-WI-HSE-ENV-004-REV00.doc",
+      "topic": "مدیریت پسماند آزمایشگاهی",
+      "locator": "خطوط غیرخالی نرمال‌شده متن اصلی 31–45",
+      "finding": "زیرساخت انبار ایمن، همکاری HSE و پیمانکار، آمار موجودی و نظارت؛ هم‌پوشان با دیگر رویه‌های آزمایشگاهی.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2",
+        "D2T4"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "targeted sections only; relevance and knowledge unit mapping pending"
+    }
+  ],
+  "not_a_gate_pass": true
+}
