@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "booklet_code": "D1T3",
-  "title_status": "verified_from_both_forms",
+  "title_status": "verified_from_forms_and_corrected_draft",
   "pack": "competency-training",
-  "stage": "unit_review_in_progress_independent_archive",
+  "stage": "complete_word_review_preview_rendered_native_unit_reviews_and_global_qa_pending",
   "inputs": [
     {
       "file": "شایستگی D1T3-2.docx",
@@ -20,13 +20,14 @@
       "document_xml_crc_verified": true
     },
     {
-      "file": "D1T3-alahverdi.docx",
-      "role": "exclude_mismatched_booklet",
-      "bytes": 581816,
-      "blob": "c8822005ea8da807081931df9562a8795e43d57a",
+      "file": "پیش نویس کتاب آلودگی هوا.docx",
+      "role": "draft",
+      "bytes": 1640029,
+      "blob": "1987765ac6d3c811d1b0c9d9e7d2e7a1fbcbba44",
       "document_xml_crc_verified": true,
-      "actual_title": "شناسایی و ارزشیابی جنبه‌ها و پیامدهای محیط‌زیستی",
-      "actual_code": "L4D1T4"
+      "words_whitespace": 39703,
+      "tables": 25,
+      "media": 18
     }
   ],
   "knowledge_base": "../../knowledge-base",
@@ -36,16 +37,52 @@
   "execution_policy": "continue all feasible stages without unnecessary confirmation; record genuine blockers, actual reviews and release status; no fabricated human approval",
   "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T3 on 2026-12-15.",
   "title": "نظارت بر الزامات محیط زیستی آلودگی هوا",
-  "source_commit": "6b6aa916db079289790da2f28e32cfdf3ba3f2a7",
-  "acceptance": "plan_validated_9_prepared_first_unit_revise_wrong_draft_excluded",
-  "latest_checkpoint": "DocNova-D1T3-Harness-checkpoint-01.zip",
-  "intake_status": "awaiting_correct_D1T3_author_draft_or_reconfirmed_source_set",
+  "source_commit": "2024549449ea54eb344fcdcee8fae8658b045dda",
+  "acceptance": "9_units_prepared_authored_review_bound_not_accepted",
+  "latest_checkpoint": "D1T3-Review-Source.zip",
+  "intake_status": "corrected_source_verified",
   "previous_checkpoint_preserved": true,
   "github_delivery": {
     "required": true,
     "destination": "booklets/D1T3/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "pending"
+    "status": "word_generated_conversation_attachment_remote_binary_pending"
+  },
+  "review_preview": {
+    "date": "2026-12-15",
+    "classification": "complete working educational review preview; not accepted Harness candidate or approved publication",
+    "file": "D1T3-Review.docx",
+    "bytes": 598465,
+    "sha256": "bd5136d926b9194758a433f094ebd702dd57ad4dabc749ba0a896e4996268879",
+    "pages": 84,
+    "words_whitespace": 23106,
+    "tables": 29,
+    "figures": 8,
+    "equations": 10,
+    "chapters": 3,
+    "knowledge_units": 9,
+    "appendices": 4,
+    "index_entries": 62,
+    "source_commit": "2024549449ea54eb344fcdcee8fae8658b045dda",
+    "native_preflight": "pass",
+    "native_renderer": "executed",
+    "visual_review": "all pages in contact sheets; selected detail checks; full-size page-by-page signoff pending",
+    "indexes": "verified against rendered PDF text; static, recalculate after reflow",
+    "source_reconciliation": "25 table headings/samples and 18 images inventoried; 8 redrawn educational figures; topic consolidation; full content/row-level reconciliation pending",
+    "runtime": "actual archived Harness 2.3; 9 units prepared, authored and review-bound; actual statuses pending; no review acceptance or formal candidate/global QA",
+    "limitations": [
+      "Only selected verified source extracts in local runtime, not original binary files.",
+      "Exact current official applicable numeric legal tables and conditions require verification.",
+      "No expert approval; no full-size all-page visual signoff.",
+      "Actual Word binary GitHub transfer/readback pending."
+    ],
+    "review_source_archive": {
+      "filename": "D1T3-Review-Source.zip",
+      "bytes": 2503625,
+      "sha256": "bd1e0a12cc105203c22cd85c5fc6bba5875c56511ff88b53061dfdd7d50396d7",
+      "state_sha256": "abed3a0f53ddd64122434670bec7f0c8f923a1a5b79ff5a08d11c5ad3925f7ac",
+      "location": "conversation attachment; previous archived checkpoint separately preserved"
+    }
   }
 }

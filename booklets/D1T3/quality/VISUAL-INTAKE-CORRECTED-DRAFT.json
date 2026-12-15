@@ -1,0 +1,64 @@
+{
+  "source_commit": "2024549449ea54eb344fcdcee8fae8658b045dda",
+  "draft_blob": "1987765ac6d3c811d1b0c9d9e7d2e7a1fbcbba44",
+  "visuals_inspected": 18,
+  "output_original_figures": 8,
+  "topic_dispositions": [
+    [
+      "1",
+      "roadmap",
+      "redrawn"
+    ],
+    [
+      "2,3",
+      "monitoring",
+      "consolidated; periodic vs continuous also in text"
+    ],
+    [
+      "4,5,7",
+      "combustion sources and source register tables",
+      "integrated into text/table; content not fully reconciled"
+    ],
+    [
+      "6",
+      "gas-sulfur",
+      "redrawn"
+    ],
+    [
+      "8,9,10",
+      "law",
+      "redrawn; classification table"
+    ],
+    [
+      "11",
+      "update",
+      "redrawn"
+    ],
+    [
+      "12",
+      "ldar",
+      "redrawn"
+    ],
+    [
+      "13",
+      "control-levels",
+      "integrated in table"
+    ],
+    [
+      "14,16",
+      "oversight",
+      "consolidated"
+    ],
+    [
+      "15",
+      "rca",
+      "redrawn"
+    ],
+    [
+      "17,18",
+      "roadmap and summaries",
+      "integrated"
+    ]
+  ],
+  "status": "provisional topic-level mapping; not full semantic/rights acceptance; no original raster copied"
+}

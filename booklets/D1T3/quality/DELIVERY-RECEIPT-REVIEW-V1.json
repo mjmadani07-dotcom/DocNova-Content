@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "classification": "complete working educational review preview; not accepted Harness candidate or approved publication",
+  "file": "D1T3-Review.docx",
+  "bytes": 598465,
+  "sha256": "bd5136d926b9194758a433f094ebd702dd57ad4dabc749ba0a896e4996268879",
+  "pages": 84,
+  "words_whitespace": 23106,
+  "tables": 29,
+  "figures": 8,
+  "equations": 10,
+  "chapters": 3,
+  "knowledge_units": 9,
+  "appendices": 4,
+  "index_entries": 62,
+  "source_commit": "2024549449ea54eb344fcdcee8fae8658b045dda",
+  "native_preflight": "pass",
+  "native_renderer": "executed",
+  "visual_review": "all pages in contact sheets; selected detail checks; full-size page-by-page signoff pending",
+  "indexes": "verified against rendered PDF text; static, recalculate after reflow",
+  "source_reconciliation": "25 table headings/samples and 18 images inventoried; 8 redrawn educational figures; topic consolidation; full content/row-level reconciliation pending",
+  "runtime": "actual archived Harness 2.3; 9 units prepared, authored and review-bound; actual statuses pending; no review acceptance or formal candidate/global QA",
+  "limitations": [
+    "Only selected verified source extracts in local runtime, not original binary files.",
+    "Exact current official applicable numeric legal tables and conditions require verification.",
+    "No expert approval; no full-size all-page visual signoff.",
+    "Actual Word binary GitHub transfer/readback pending."
+  ],
+  "review_source_archive": {
+    "filename": "D1T3-Review-Source.zip",
+    "bytes": 2503625,
+    "sha256": "bd1e0a12cc105203c22cd85c5fc6bba5875c56511ff88b53061dfdd7d50396d7",
+    "state_sha256": "abed3a0f53ddd64122434670bec7f0c8f923a1a5b79ff5a08d11c5ad3925f7ac",
+    "location": "conversation attachment; previous archived checkpoint separately preserved"
+  }
+}
