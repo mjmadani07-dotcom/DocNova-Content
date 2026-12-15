@@ -1,0 +1,3 @@
+# D1T1 — Progress
+
+2026-12-15 — Owner explicitly selected D1T1. Independent repository scaffold prepared; awaiting three original Word inputs. Official title, structure, unit counts and requirements unverified. No source intake, Harness workspace initialization, manuscript production, QA, rendering or binary delivery performed. Next: verify source identity and original bytes, review current software instructions and actual Harness 2.3, validate plan against standards, reconcile tables and images, author and review content, render and inspect pages, store verified versioned DOCX in output/. Follow AGENTS.md and authorized knowledge-base policies. Preserve all previous projects.
