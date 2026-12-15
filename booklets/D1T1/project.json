@@ -4,7 +4,7 @@
   "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
   "title_status": "verified_against_three_original_inputs",
   "pack": "competency-training",
-  "stage": "native_standards_rebound_draft_binary_pending",
+  "stage": "word_review_preview_delivered_not_native_accepted",
   "inputs": [
     {
       "role": "competency",
@@ -14,7 +14,7 @@
       "main_xml_crc_verified": true,
       "original_local_binary_bound": true,
       "sha256": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
-      "recovery": "Owner Library D1 (1).zip; exact pinned Git blob match"
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
     },
     {
       "role": "assessment",
@@ -24,7 +24,7 @@
       "main_xml_crc_verified": true,
       "original_local_binary_bound": true,
       "sha256": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
-      "recovery": "Owner Library D1 (1).zip; exact pinned Git blob match"
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
     },
     {
       "role": "draft",
@@ -32,7 +32,9 @@
       "git_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
       "bytes": 1680425,
       "main_xml_crc_verified": true,
-      "original_local_binary_bound": false
+      "original_local_binary_bound": true,
+      "sha256": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
     }
   ],
   "expected_input_roles": [
@@ -50,7 +52,8 @@
     "destination": "booklets/D1T1/output/",
     "format": "versioned DOCX",
     "verification": "remote readback SHA-256",
-    "status": "pending_no_word_generated"
+    "status": "pending_binary_upload_readback",
+    "intended_path": "booklets/D1T1/output/D1T1-Review-v3.docx"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source table and image before render; inspect actual rendered pages; apply mandatory learner-ready editorial and visual gate",
   "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T1 on 2026-12-15.",
@@ -71,32 +74,34 @@
   },
   "harness": {
     "version": "2.3",
-    "init": "pass_rebound_original_standards",
-    "prepare_success": 4,
+    "init": "pass_all_originals",
+    "prepare_success": 11,
     "prepare_blocked": [],
-    "authored_units": 0,
+    "authored_units": 11,
     "accepted_units": 0,
     "research_prepared_not_accepted": true,
-    "prepare_pending": 7,
-    "prepare_note": "11/11 prepared before rebind; four native prepares after rebind; batch execution time limit before remaining seven"
+    "prepare_pending": 0,
+    "prepare_note": "11/11 prepared before rebind; four native prepares after rebind; batch execution time limit before remaining seven",
+    "prepare_review_success": 11,
+    "structural_depth_no_issues": 11,
+    "global_qa": "not run"
   },
   "checkpoint": {
-    "file": "D1T1_Checkpoint_03.zip",
-    "sha256": "ddb335cff7004fcbe0b098f7142e80361a391d47ba44e5ca8c22bc439cac26dd",
-    "bytes": 571888,
+    "file": "D1T1_Recovery.zip",
+    "sha256": "a71738e7ad72617644d97fc471b5d9da90f2842cdbf7251ff02e5d0cbf671b77",
+    "bytes": 7384069,
     "remote_binary_uploaded": false
   },
   "blockers": [
-    "original Saeedian draft DOCX not bound to local runtime",
-    "official current effluent limits and site permit not verified",
-    "figure replacements and reuse rights pending",
-    "individual table row scientific verification and manuscript reconciliation pending",
-    "seven current source-bound prepare actions not completed within execution limit"
+    "Not formal accepted-unit candidate or published release",
+    "Current numeric legal limits and site permit applicability not independently verified; scenarios explicitly illustrative",
+    "101 pages above approximate 80-page collection target",
+    "GitHub binary upload/readback pending"
   ],
   "checkpoint_previous": {
-    "file": "D1T1_Checkpoint_02.zip",
-    "sha256": "72bdd0f362aa4cd2a2661f6d31024399714ade812f998e81698389d37563ba9d",
-    "bytes": 799749,
+    "file": "D1T1_Checkpoint_03.zip",
+    "sha256": "ddb335cff7004fcbe0b098f7142e80361a391d47ba44e5ca8c22bc439cac26dd",
+    "bytes": 571888,
     "remote_binary_uploaded": false
   },
   "table_audit": {
@@ -111,6 +116,18 @@
     "encoding": "base64",
     "all_three_returned": true,
     "draft_crc_verified": true,
-    "local_binding": "2/3 via verified owner Library originals; draft still unbound"
+    "local_binding": "3/3 exact originals verified"
+  },
+  "word_review": {
+    "filename": "D1T1-Review-v3.docx",
+    "sha256": "2786e4f3bb3e77ea4f66c44cf9d8b157ea2058e246f0fc7a5da5cf8eaf8e408c",
+    "bytes": 484712,
+    "pages": 101,
+    "words": 27045,
+    "tables": 33,
+    "diagrams": 8,
+    "crc_ok": true,
+    "status": "review_preview_not_release",
+    "remote_binary_uploaded": false
   }
 }

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-15",
+  "status": "review_preview_not_release",
+  "originals": [
+    {
+      "role": "competency",
+      "file": "شایستگی D1T1-2.docx",
+      "git_blob": "d1afa5d8b02f1d640dbfb7c99bd5bb93f56bd3ee",
+      "bytes": 142676,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": true,
+      "sha256": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
+    },
+    {
+      "role": "assessment",
+      "file": "D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "d6c40f104d69436c41b8701166439efacb600558",
+      "bytes": 135857,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": true,
+      "sha256": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
+    },
+    {
+      "role": "draft",
+      "file": "D1T1-saeedian.docx",
+      "git_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
+      "bytes": 1680425,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": true,
+      "sha256": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+      "recovery": "User attached exact originals; pinned Git blob match and ZIP CRC verified"
+    }
+  ],
+  "docx": {
+    "filename": "D1T1-Review-v3.docx",
+    "sha256": "2786e4f3bb3e77ea4f66c44cf9d8b157ea2058e246f0fc7a5da5cf8eaf8e408c",
+    "bytes": 484712,
+    "pages": 101,
+    "words": 27045,
+    "tables": 33,
+    "diagrams": 8,
+    "crc_ok": true
+  },
+  "harness": {
+    "version": "2.3",
+    "reinit": "pass",
+    "prepare": 11,
+    "prepare_review": 11,
+    "structural_depth_no_issues": 11,
+    "native_accepted": 0,
+    "global_qa": "not run",
+    "expert_approval": false
+  },
+  "layout": {
+    "native_renderer_preflight": "pass",
+    "final_docx_render": "101 pages",
+    "index_entries": 62,
+    "index_mismatches": 0,
+    "visual_review": "all pages in contact-sheet overview, no detailed 100% per-page signoff",
+    "indexes": "static; update after editing"
+  },
+  "source_tables": {
+    "original": 32,
+    "retained_revised": 29,
+    "merged": 3,
+    "additional": 4
+  },
+  "figures": "8 original instructional schematics replacing site-specific or unverified visuals",
+  "limitations": [
+    "Not formal accepted-unit candidate or published release",
+    "Current numeric legal limits and site permit applicability not independently verified; scenarios explicitly illustrative",
+    "101 pages above approximate 80-page collection target",
+    "GitHub binary upload/readback pending"
+  ],
+  "checkpoint": {
+    "file": "D1T1_Recovery.zip",
+    "sha256": "a71738e7ad72617644d97fc471b5d9da90f2842cdbf7251ff02e5d0cbf671b77",
+    "bytes": 7384069,
+    "remote_binary_uploaded": false
+  }
+}

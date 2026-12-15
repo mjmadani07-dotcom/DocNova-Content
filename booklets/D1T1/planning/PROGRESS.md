@@ -25,3 +25,9 @@
 - Native previous checkpoint archived; re-init passed with original standards. Chapter 1 four prepares passed; seven remaining current prepares not completed within execution limit. Previous 11/11 prepare receipt retained as historical; no authored/accepted units.
 - Saeedian original draft still not available in local runtime. Official provincial DOE laboratory page https://khzdoe.ir/rha/menu/page/309 lists effluent standard, but attached PDF inaccessible. No legal numeric criteria verified.
 - New local checkpoint D1T1_Checkpoint_03.zip: 571888 bytes, SHA256 ddb335cff7004fcbe0b098f7142e80361a391d47ba44e5ca8c22bc439cac26dd; original checkpoint 02 preserved separately; no Word render, remote binary archive or delivery. Resume remaining prepares, then bind original draft and reconcile before production acceptance.
+
+## Completed Word review preview — 2026-12-15
+- Three exact user-attached originals matched pinned Git blobs and passed ZIP CRC; all bound to native Harness 2.3; reinit passed.
+- All 11 units authored, prepared and review bindings created; native structural and depth diagnostics clear for 11/11. Formal unit acceptance remains pending (0 accepted); global QA and expert approval not claimed.
+- Original 32 tables reconciled: 29 revised, 3 merged, 4 additional tables; 8 replacement instructional diagrams. 101-page editable DOCX (27,045 source words), all 62 index page references verified in final render, overview contact-sheet inspection of all pages; no detailed 100% visual signoff. Static indexes require refresh after edits. Current legal numeric limits and site permit unverified; scenarios explicitly illustrative.
+- Word SHA256 2786e4f3bb3e77ea4f66c44cf9d8b157ea2058e246f0fc7a5da5cf8eaf8e408c; recovery archive SHA256 a71738e7ad72617644d97fc471b5d9da90f2842cdbf7251ff02e5d0cbf671b77. Both provided in chat, actual GitHub binary upload/readback still pending. No publication or final acceptance claimed.
