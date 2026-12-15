@@ -1,0 +1,209 @@
+{
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "utility_commit": "1e30198ab6a0633faae572c7edb764970fcd19c3",
+  "method": "automated main story screening; no source excerpt archived",
+  "items": [
+    {
+      "id": "KB-001",
+      "blob": "4f781f3375a59f07addc0eb37e79dcf7625b22fb",
+      "status": "main_story_extracted_screening_only",
+      "characters": 9186,
+      "nonempty_lines": 98,
+      "persian_letters": 6914,
+      "topic_keyword_counts": {
+        "هوا و انتشار": 2,
+        "خاک و نشت": 2,
+        "پسماند": 2,
+        "پایش و آزمایشگاه": 5,
+        "بازرسی و ممیزی": 1,
+        "جنبه و ریسک": 2,
+        "شاخص و گزارش": 14,
+        "رویه و مسئولیت": 19,
+        "آموزش و ارتباط": 38
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-002",
+      "blob": "18bfd4dda21c8caf92ea9823c520074274bffdf5",
+      "status": "main_story_extracted_screening_only",
+      "characters": 11896,
+      "nonempty_lines": 153,
+      "persian_letters": 8968,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 4,
+        "خاک و نشت": 1,
+        "پسماند": 50,
+        "شاخص و گزارش": 8,
+        "رویه و مسئولیت": 16
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-003",
+      "blob": "72d5a2977412d8c6a5e31134b98c88a38689c8e1",
+      "status": "main_story_extracted_screening_only",
+      "characters": 9714,
+      "nonempty_lines": 210,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "هوا و انتشار": 7,
+        "پایش و آزمایشگاه": 20,
+        "بازرسی و ممیزی": 1,
+        "جنبه و ریسک": 3,
+        "شاخص و گزارش": 7,
+        "رویه و مسئولیت": 3,
+        "آموزش و ارتباط": 5
+      },
+      "purpose_line": 78
+    },
+    {
+      "id": "KB-004",
+      "blob": "dc6fad24d0e0bb4208e860e62e7c4ab35842bcff",
+      "status": "blocked",
+      "reason": "Error: piece table missing"
+    },
+    {
+      "id": "KB-005",
+      "blob": "c23e01b72d15ffc8254683369f18a88d1e6bd4b1",
+      "status": "main_story_extracted_screening_only",
+      "characters": 2668,
+      "nonempty_lines": 58,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "شاخص و گزارش": 5,
+        "اقدام اصلاحی و رفع آلودگی": 1,
+        "رویه و مسئولیت": 4
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-006",
+      "blob": "aefcebf02db6fbcf56e9b8436d2202b83cab2ece",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6677,
+      "nonempty_lines": 239,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "پسماند": 8,
+        "جنبه و ریسک": 5,
+        "رویه و مسئولیت": 2
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-008",
+      "blob": "5177a3c3a19281b057cb00e27a70022ce58a590f",
+      "status": "main_story_extracted_screening_only",
+      "characters": 12257,
+      "nonempty_lines": 198,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 1,
+        "خاک و نشت": 1,
+        "پسماند": 2,
+        "پایش و آزمایشگاه": 5,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 2,
+        "رویه و مسئولیت": 15,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-009",
+      "blob": "0a3cc0defa486ccebb5650516e5bd0614e9d6d5e",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6198,
+      "nonempty_lines": 98,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "خاک و نشت": 1,
+        "جنبه و ریسک": 32,
+        "رویه و مسئولیت": 2,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": 45
+    },
+    {
+      "id": "KB-010",
+      "blob": "d01a4d714123430effbbf5b2dc39a52b99bf198d",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8663,
+      "nonempty_lines": 139,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "هوا و انتشار": 2,
+        "خاک و نشت": 8,
+        "پسماند": 8,
+        "پایش و آزمایشگاه": 4,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 8,
+        "رویه و مسئولیت": 3,
+        "آموزش و ارتباط": 24
+      },
+      "purpose_line": 52
+    },
+    {
+      "id": "KB-012",
+      "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+      "status": "main_story_extracted_screening_only",
+      "characters": 13825,
+      "nonempty_lines": 247,
+      "persian_letters": 3305,
+      "topic_keyword_counts": {
+        "آب و پساب": 6,
+        "هوا و انتشار": 1,
+        "خاک و نشت": 6,
+        "پسماند": 5,
+        "پایش و آزمایشگاه": 7,
+        "بازرسی و ممیزی": 80,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 13,
+        "اقدام اصلاحی و رفع آلودگی": 10,
+        "رویه و مسئولیت": 9,
+        "آموزش و ارتباط": 4
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-013",
+      "blob": "cea16dd8f49495bb41649d878c7628c5de4ee5d2",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8172,
+      "nonempty_lines": 112,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "خاک و نشت": 15,
+        "پایش و آزمایشگاه": 1,
+        "جنبه و ریسک": 2,
+        "شاخص و گزارش": 2,
+        "رویه و مسئولیت": 8,
+        "آموزش و ارتباط": 5
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-014",
+      "blob": "8f26b7c1144eb61acf1d3c3d719b54af2831730c",
+      "status": "main_story_extracted_screening_only",
+      "characters": 33626,
+      "nonempty_lines": 535,
+      "persian_letters": 0,
+      "topic_keyword_counts": {
+        "خاک و نشت": 1,
+        "پایش و آزمایشگاه": 1,
+        "بازرسی و ممیزی": 2,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 87,
+        "اقدام اصلاحی و رفع آلودگی": 4,
+        "رویه و مسئولیت": 21,
+        "آموزش و ارتباط": 5
+      },
+      "purpose_line": null
+    }
+  ]
+}
