@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-15",
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "method": "Authorized exact-blob base64 reads with matching byte count; existing main-story parser v2, DOCX main XML CRC; targeted text lines inspected; line numbers refer to nonempty normalized extracted text (>3 characters), not physical page numbers.",
+  "items": [
+    {
+      "id": "KB-061",
+      "blob": "246ca94056f5a5a45879445fc0e4ced83a5f9f7d",
+      "path": "knowledge-base/inbox/SPGC-P05-WI-HSE-ENV-005-REV00.docx",
+      "topic": "الزامات محیط‌زیستی فعالیت‌ها و پروژه‌ها",
+      "locator": "خطوط غیرخالی متن اصلی 42، 78، 89، 92، 96، 133، 210",
+      "finding": "کنترل محیط‌زیستی در طراحی و بهره‌برداری پروژه؛ پیش‌بینی دسترسی نمونه‌گیری دودکش، طراحی تصفیه پساب و مسئولیت چرخه پسماند. برای حدود انتشار به منبع رسمی مستقل رجوع شود.",
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D1T5",
+        "D2T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-110",
+      "blob": "f981d4114228c2e34d27945332e97be1ce8c357a",
+      "path": "knowledge-base/inbox/SPGC-P12-WI-HSE-ENV-012-REV00.docx",
+      "topic": "مدیریت و پاکسازی خاک آلوده",
+      "locator": "خطوط 48، 59–71، 91–100، 106",
+      "finding": "تفکیک شناسایی، برآورد گستره آلودگی، پیشگیری از ریزش، انتخاب پاکسازی در محل یا خارج محل و هماهنگی اجرا و نظارت. تصمیم روش بر اساس ویژگی آلودگی؛ نام فرم و منطقه داخلی حذف شود.",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T1",
+        "D2T3",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-078",
+      "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+      "path": "knowledge-base/inbox/SPGC-P06-WI-HSE-ENV-007-REV00.docx",
+      "topic": "پیشگیری و مدیریت آلودگی خاک",
+      "locator": "خطوط 57–65، 84–88، 118",
+      "finding": "نظارت مستمر، نقش مهندسی در زیرساخت نگهداری موقت و انتخاب مدیریت در سایت یا تحویل به عامل ذی‌صلاح؛ الزامات قانونی نقل‌شده نیازمند کنترل مستقل هستند.",
+      "candidate_booklets": [
+        "D1T4",
+        "D2T3",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-022",
+      "blob": "ca3d9b855554b79acc323e846b8980098da73df1",
+      "path": "knowledge-base/inbox/SPGC-GEN-WI-HSE-ENV-005-REV03.doc",
+      "topic": "خوداظهاری پایش و ارزیابی عملکرد",
+      "locator": "خطوط 31–33، 41–48، 51–61",
+      "finding": "تفکیک مسئولیت انتخاب سامانه پایش، نمونه‌برداری، دسترسی ایمن، تحلیل گزارش و اقدام اصلاحی؛ اتصال نتیجه پایش به پروژه بهبود و گزارش پیشرفت. ارجاع برنامه پنجم تاریخی است نه الزام جاری.",
+      "candidate_booklets": [
+        "D1T1",
+        "D1T3",
+        "D2T2",
+        "D2T4",
+        "D3T1"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-012",
+      "blob": "ffd84ef2339e9399e8a4a1ff559d57fd94b5d9eb",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "topic": "بازرسی و ممیزی HSE",
+      "locator": "خطوط 37، 48–53، 81–97، 136–139، 168–207",
+      "finding": "ثبت مشاهده، تعیین مالک اقدام، پیگیری و بستن اقدامات؛ نمونه‌های موضوعی بازدید آبراه و نمونه‌برداری آزمایشگاه. چارچوب محلی ممیزی را به عنوان قاعده عمومی تحمیل نکنید.",
+      "candidate_booklets": [
+        "D1T1",
+        "D2T1",
+        "D2T3",
+        "D3T1",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-014",
+      "blob": "8f26b7c1144eb61acf1d3c3d719b54af2831730c",
+      "path": "knowledge-base/inbox/SPGC-GEN-PR-HSE-ENV-013-REV00.doc",
+      "topic": "مدیریت رویداد و عدم انطباق HSE",
+      "locator": "خطوط 71، 88، 140–157، 176–184، 292–294، 422",
+      "finding": "تمایز پیامد واقعی و بالقوه، ثبت شبه‌حادثه و عامل زمینه‌ای، تعیین اقدام برای علت ریشه‌ای؛ شاخص‌های ایمنی سند جایگزین شاخص محیط‌زیستی نیستند.",
+      "candidate_booklets": [
+        "D2T1",
+        "D2T3",
+        "D2T4",
+        "D3T3"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    },
+    {
+      "id": "KB-092",
+      "blob": "438cfc1b9b8921ca2b33cb1a7885d7b666434390",
+      "path": "knowledge-base/inbox/SPGC-P10-WI-HSE-ENV-003-REV00.docx",
+      "topic": "پسماندهای آزمایشگاهی",
+      "locator": "خطوط 48، 57، 99",
+      "finding": "تفکیک پسماند نمونه‌برداری و آزمون از سایر جریان‌ها و اولویت کاهش و تفکیک در مبدأ؛ برای جزئیات طبقه‌بندی و امحا مطالعه بیشتر و مرجع مستقل لازم است.",
+      "candidate_booklets": [
+        "D1T5",
+        "D2T2"
+      ],
+      "status": "fresh_targeted_main_story_review",
+      "permission": "internal contextual review only; no reproduction; current edition and legal authority unverified",
+      "limitations": "main story only, no complete table/figure review; candidate relevance not verified against CS/AS or final Word"
+    }
+  ],
+  "additional_source": {
+    "id": "KB-027",
+    "status": "partial inspection only; restricted reproduction notice observed, specific evidence locator pending"
+  },
+  "not_a_gate_pass": true
+}
