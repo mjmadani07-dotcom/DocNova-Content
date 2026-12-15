@@ -1,0 +1,216 @@
+{
+  "baseline_commit": "72a898a640cd21e1a6d914915e54601835ef7e90",
+  "utility_commit": "1e30198ab6a0633faae572c7edb764970fcd19c3",
+  "method": "automated main story screening; no source excerpt archived",
+  "items": [
+    {
+      "id": "KB-076",
+      "blob": "338747bd19efdead0ba7e834577caa44f3bf52e3",
+      "status": "main_story_extracted_screening_only",
+      "characters": 11788,
+      "nonempty_lines": 142,
+      "persian_letters": 8918,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 3,
+        "خاک و نشت": 1,
+        "پسماند": 51,
+        "شاخص و گزارش": 8,
+        "رویه و مسئولیت": 19
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-077",
+      "blob": "98dd3242283e8006745bb1b93d69dab5b63f9fdc",
+      "status": "main_story_extracted_screening_only",
+      "characters": 6152,
+      "nonempty_lines": 76,
+      "persian_letters": 4619,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 27,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 13,
+        "آموزش و ارتباط": 3
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-078",
+      "blob": "b4fd1a3b43091ec7a44b36e35436e0a379ecbe61",
+      "status": "main_story_extracted_screening_only",
+      "characters": 9540,
+      "nonempty_lines": 119,
+      "persian_letters": 7326,
+      "topic_keyword_counts": {
+        "خاک و نشت": 76,
+        "پسماند": 7,
+        "پایش و آزمایشگاه": 2,
+        "شاخص و گزارش": 4,
+        "اقدام اصلاحی و رفع آلودگی": 2,
+        "رویه و مسئولیت": 16,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-079",
+      "blob": "60c26c4500102e6acc4ac2a27d2420b4b2fde089",
+      "status": "main_story_extracted_screening_only",
+      "characters": 9515,
+      "nonempty_lines": 129,
+      "persian_letters": 6925,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 67,
+        "شاخص و گزارش": 4,
+        "رویه و مسئولیت": 10
+      },
+      "purpose_line": 37
+    },
+    {
+      "id": "KB-080",
+      "blob": "bb3e2f7b6a923e2cff99c66eb2f35ea4a536f605",
+      "status": "main_story_extracted_screening_only",
+      "characters": 14611,
+      "nonempty_lines": 218,
+      "persian_letters": 10573,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "خاک و نشت": 3,
+        "پسماند": 76,
+        "پایش و آزمایشگاه": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 19
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-081",
+      "blob": "71518c5f89e727c72e708d4653ed317c48e64cfd",
+      "status": "main_story_extracted_screening_only",
+      "characters": 5248,
+      "nonempty_lines": 71,
+      "persian_letters": 3963,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "پسماند": 21,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 13,
+        "آموزش و ارتباط": 3
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-082",
+      "blob": "03c87815b7a7c36fb430d5d5ad311879e9479e48",
+      "status": "main_story_extracted_screening_only",
+      "characters": 11325,
+      "nonempty_lines": 122,
+      "persian_letters": 8709,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 1,
+        "پسماند": 72,
+        "شاخص و گزارش": 7,
+        "رویه و مسئولیت": 19,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-083",
+      "blob": "6a5e66011e5824ee6b63e9a51bbfc912be1e428d",
+      "status": "main_story_extracted_screening_only",
+      "characters": 11303,
+      "nonempty_lines": 144,
+      "persian_letters": 8561,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 1,
+        "پسماند": 57,
+        "شاخص و گزارش": 7,
+        "اقدام اصلاحی و رفع آلودگی": 1,
+        "رویه و مسئولیت": 18,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-084",
+      "blob": "fac2adbea91d28167d9b6d74b569ae5f06ddb0dd",
+      "status": "main_story_extracted_screening_only",
+      "characters": 15462,
+      "nonempty_lines": 196,
+      "persian_letters": 11234,
+      "topic_keyword_counts": {
+        "آب و پساب": 3,
+        "خاک و نشت": 4,
+        "پسماند": 101,
+        "پایش و آزمایشگاه": 36,
+        "شاخص و گزارش": 5,
+        "اقدام اصلاحی و رفع آلودگی": 1,
+        "رویه و مسئولیت": 12,
+        "آموزش و ارتباط": 6
+      },
+      "purpose_line": 48
+    },
+    {
+      "id": "KB-085",
+      "blob": "0148ca5d4753af069fb0c60bb5b2bb5815ca759f",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8136,
+      "nonempty_lines": 103,
+      "persian_letters": 6218,
+      "topic_keyword_counts": {
+        "هوا و انتشار": 6,
+        "خاک و نشت": 1,
+        "پسماند": 5,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 6,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-086",
+      "blob": "2c642af42b2664f6e3766cd607dd365ce3538735",
+      "status": "main_story_extracted_screening_only",
+      "characters": 10134,
+      "nonempty_lines": 105,
+      "persian_letters": 7817,
+      "topic_keyword_counts": {
+        "آب و پساب": 3,
+        "هوا و انتشار": 1,
+        "خاک و نشت": 32,
+        "پسماند": 40,
+        "جنبه و ریسک": 1,
+        "شاخص و گزارش": 3,
+        "رویه و مسئولیت": 6,
+        "آموزش و ارتباط": 1
+      },
+      "purpose_line": null
+    },
+    {
+      "id": "KB-087",
+      "blob": "e3234d52e23cd1590218424331099efd01522306",
+      "status": "main_story_extracted_screening_only",
+      "characters": 8650,
+      "nonempty_lines": 108,
+      "persian_letters": 6648,
+      "topic_keyword_counts": {
+        "آب و پساب": 1,
+        "هوا و انتشار": 1,
+        "خاک و نشت": 2,
+        "پسماند": 32,
+        "پایش و آزمایشگاه": 2,
+        "شاخص و گزارش": 2,
+        "رویه و مسئولیت": 11,
+        "آموزش و ارتباط": 6
+      },
+      "purpose_line": null
+    }
+  ]
+}
