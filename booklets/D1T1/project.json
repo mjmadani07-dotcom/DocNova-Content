@@ -1,11 +1,36 @@
 {
   "schema_version": 1,
   "booklet_code": "D1T1",
-  "title": null,
-  "title_status": "pending_original_input_verification",
+  "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
+  "title_status": "verified_against_three_original_inputs",
   "pack": "competency-training",
-  "stage": "awaiting_original_inputs",
-  "inputs": [],
+  "stage": "intake_validated_partial_native_prepare",
+  "inputs": [
+    {
+      "role": "competency",
+      "file": "شایستگی D1T1-2.docx",
+      "git_blob": "d1afa5d8b02f1d640dbfb7c99bd5bb93f56bd3ee",
+      "bytes": 142676,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    },
+    {
+      "role": "assessment",
+      "file": "D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "d6c40f104d69436c41b8701166439efacb600558",
+      "bytes": 135857,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    },
+    {
+      "role": "draft",
+      "file": "D1T1-saeedian.docx",
+      "git_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
+      "bytes": 1680425,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    }
+  ],
   "expected_input_roles": [
     "competency",
     "assessment",
@@ -24,5 +49,43 @@
     "status": "pending_no_word_generated"
   },
   "execution_policy": "verify actual source identity; continue feasible stages without unnecessary confirmation; record genuine gate evidence and blockers; inventory and reconcile every source table and image before render; inspect actual rendered pages; apply mandatory learner-ready editorial and visual gate",
-  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T1 on 2026-12-15."
+  "note": "Archive manifest only; not actual Harness project schema. Owner selected D1T1 on 2026-12-15.",
+  "source_commit": "9f92665420d84da391143f3560839ac0d8b4e7b7",
+  "draft_counts": {
+    "words_including_toc_tables": 17603,
+    "nonempty_paragraphs": 1629,
+    "tables": 32,
+    "media_files": 10
+  },
+  "requirements": {
+    "steps": 3,
+    "knowledge": 11,
+    "skills": 11,
+    "performance": 9,
+    "common": 14,
+    "total": 45
+  },
+  "harness": {
+    "version": "2.3",
+    "init": "pass",
+    "prepare_success": 10,
+    "prepare_blocked": [
+      "S03-K02"
+    ],
+    "authored_units": 0,
+    "accepted_units": 0
+  },
+  "checkpoint": {
+    "file": "D1T1_Intake_Checkpoint.zip",
+    "sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
+    "bytes": 714895,
+    "remote_binary_uploaded": false
+  },
+  "blockers": [
+    "original DOCX binaries not bound to local runtime",
+    "official current effluent limits and site permit not verified",
+    "S03-K02 IR-INDEX excerpt retrieval failed",
+    "table row-level reconciliation pending",
+    "figure replacements and reuse rights pending"
+  ]
 }

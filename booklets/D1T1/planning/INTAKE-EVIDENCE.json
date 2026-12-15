@@ -1,0 +1,55 @@
+{
+  "source_commit": "9f92665420d84da391143f3560839ac0d8b4e7b7",
+  "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
+  "inputs": [
+    {
+      "role": "competency",
+      "file": "شایستگی D1T1-2.docx",
+      "git_blob": "d1afa5d8b02f1d640dbfb7c99bd5bb93f56bd3ee",
+      "bytes": 142676,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    },
+    {
+      "role": "assessment",
+      "file": "D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "git_blob": "d6c40f104d69436c41b8701166439efacb600558",
+      "bytes": 135857,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    },
+    {
+      "role": "draft",
+      "file": "D1T1-saeedian.docx",
+      "git_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
+      "bytes": 1680425,
+      "main_xml_crc_verified": true,
+      "original_local_binary_bound": false
+    }
+  ],
+  "draft_counts": {
+    "words_including_toc_tables": 17603,
+    "nonempty_paragraphs": 1629,
+    "tables": 32,
+    "media_files": 10
+  },
+  "assessment": {
+    "process_oriented": true,
+    "product_oriented": false,
+    "selected_tools": [
+      "سوال شفاهی",
+      "آزمون کتبی عملکردی",
+      "فهرست کنترل",
+      "مشاهده",
+      "کارپوشه"
+    ],
+    "project_selected": false
+  },
+  "limitations": [
+    "original DOCX binaries not bound to local runtime",
+    "official current effluent limits and site permit not verified",
+    "S03-K02 IR-INDEX excerpt retrieval failed",
+    "table row-level reconciliation pending",
+    "figure replacements and reuse rights pending"
+  ]
+}

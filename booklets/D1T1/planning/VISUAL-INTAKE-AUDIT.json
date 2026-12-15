@@ -1,0 +1,118 @@
+{
+  "source_commit": "9f92665420d84da391143f3560839ac0d8b4e7b7",
+  "source_file": "D1T1-saeedian.docx",
+  "source_blob": "c1371f242c23bd5a8332e3533043fc9c0e177625",
+  "items": [
+    {
+      "id": "V01",
+      "file": "word/media/image1.png",
+      "bytes": 14807,
+      "source_paragraph_index_0based": 0,
+      "target_unit": "assembly",
+      "decision": "hold",
+      "reason": "نشان شرکت ملی گاز؛ مجوز احراز نشده",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V02",
+      "file": "word/media/image2.jpeg",
+      "bytes": 399185,
+      "source_paragraph_index_0based": 214,
+      "target_unit": "S01-K01",
+      "decision": "redraw",
+      "reason": "تفکیک منبع-مسیر-گیرنده و جریان پساب؛ مسیر نشت روشن شود",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V03",
+      "file": "word/media/image3.jpeg",
+      "bytes": 94454,
+      "source_paragraph_index_0based": 499,
+      "target_unit": "S01-K04",
+      "decision": "replace",
+      "reason": "جانمایی فرضی با مرز، شمال و گیرنده؛ حذف جزئیات سایت",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V04",
+      "file": "word/media/image4.jpeg",
+      "bytes": 68504,
+      "source_paragraph_index_0based": 507,
+      "target_unit": "S01-K04",
+      "decision": "replace",
+      "reason": "شبکه فرضی و شناسه نقاط تخلیه؛ عدم استفاده از عنوان‌بلوک واقعی",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V05",
+      "file": "word/media/image5.jpeg",
+      "bytes": 48536,
+      "source_paragraph_index_0based": 518,
+      "target_unit": "S01-K04",
+      "decision": "replace",
+      "reason": "نقشه فرضی رواناب، شیب و حوضه و نقاط کنترل",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V06",
+      "file": "word/media/image6.jpeg",
+      "bytes": 60602,
+      "source_paragraph_index_0based": 526,
+      "target_unit": "S01-K04",
+      "decision": "redraw",
+      "reason": "نمودار بلوکی عمومی واحدهای مولد پساب",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V07",
+      "file": "word/media/image7.jpeg",
+      "bytes": 125565,
+      "source_paragraph_index_0based": 535,
+      "target_unit": "S01-K04",
+      "decision": "replace",
+      "reason": "شماتیک ساده P&ID آموزشی با راهنمای علائم",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V08",
+      "file": "word/media/image8.jpeg",
+      "bytes": 41675,
+      "source_paragraph_index_0based": 563,
+      "target_unit": "S01-K04",
+      "decision": "redraw",
+      "reason": "مقایسه Redline و As-built در نمونه فرضی",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V09",
+      "file": "word/media/image9.png",
+      "bytes": 136013,
+      "source_paragraph_index_0based": 707,
+      "target_unit": "S02-K01",
+      "decision": "replace",
+      "reason": "جدول متنی قوانین پس از احراز تاریخ و اعتبار؛ حذف موضوع غیرمرتبط گردوغبار",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    },
+    {
+      "id": "V10",
+      "file": "word/media/image10.png",
+      "bytes": 550603,
+      "source_paragraph_index_0based": 1101,
+      "target_unit": "S03-K01",
+      "decision": "redraw",
+      "reason": "تصفیه پساب متناسب با جریان، مسیر لجن و پسماند روغنی",
+      "crc_verified": true,
+      "review_status": "provisional; no reuse rights inferred"
+    }
+  ],
+  "status": "all ten viewed; replacements not created; rights pending"
+}

@@ -1,0 +1,80 @@
+{
+  "source_commit": "9f92665420d84da391143f3560839ac0d8b4e7b7",
+  "engine": "archived original Harness 2.3 after two verified sequential updates",
+  "plan_validation": {
+    "function": "docforge.competency.validate_allocation",
+    "result": "pass",
+    "requirements": 45,
+    "negative_control": "Unallocated requirements: S03-PI03"
+  },
+  "native_init": "pass",
+  "native_prepare": [
+    {
+      "unit": "S01-K01",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S01-K01/attempt-1"
+    },
+    {
+      "unit": "S01-K02",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S01-K02/attempt-1"
+    },
+    {
+      "unit": "S01-K03",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S01-K03/attempt-1"
+    },
+    {
+      "unit": "S01-K04",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S01-K04/attempt-1"
+    },
+    {
+      "unit": "S02-K01",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S02-K01/attempt-1"
+    },
+    {
+      "unit": "S02-K02",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S02-K02/attempt-1"
+    },
+    {
+      "unit": "S02-K03",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S02-K03/attempt-1"
+    },
+    {
+      "unit": "S03-K01",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S03-K01/attempt-1"
+    },
+    {
+      "unit": "S03-K02",
+      "exit_code": 1,
+      "result": "No relevant excerpt retrieved for S03-K02/IR-INDEX; revise queries or source selection, do not fall back to draft"
+    },
+    {
+      "unit": "S03-K03",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S03-K03/attempt-1"
+    },
+    {
+      "unit": "S03-K04",
+      "exit_code": 0,
+      "result": "Local confidential packet: harness-work/S03-K04/attempt-1"
+    }
+  ],
+  "native_status": "11 pending; 0 authored and accepted",
+  "candidate": "not run",
+  "global_qa": "not run",
+  "word_render": "not run",
+  "original_local_binary_binding": "pending; only core extracts and draft structural notes bound",
+  "legal_status": "current official limits not confirmed",
+  "checkpoint": {
+    "file": "D1T1_Intake_Checkpoint.zip",
+    "sha256": "e067fc5f7768fb5bd54a6dee0af816179e07b1d52abc60e4bbbfe8f619286a3d",
+    "bytes": 714895,
+    "remote_binary_uploaded": false
+  }
+}
