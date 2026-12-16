@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T2",
+  "artifact": "booklets/D1T2/output/D1T2-Editorial-Review-v4.docx",
+  "artifact_sha256": "bcd908b60a80ea854b8c237b5bfea4eb81b0af07a2f6667ae0e4b47afda920c1",
+  "artifact_git_blob_sha": "56f0490f5796b623f478679ead1d568e92c9030c",
+  "artifact_size_bytes": 195120,
+  "proof_pages": 70,
+  "knowledge_units": 8,
+  "tables": 21,
+  "figures": 2,
+  "editable_word_indexes": 4,
+  "checked_cached_page_references": 43,
+  "master_template_version": "1.0.1",
+  "fonts": [
+    "B Lotus",
+    "Times New Roman"
+  ],
+  "status": "editorial review draft for expert assessment; NOT formally accepted harness candidate",
+  "harness": {
+    "archived_2_3_state_rechecked": true,
+    "current_docnova_full_pipeline_completed": false,
+    "global_scientific_qa_approved": false,
+    "full_pagination_acceptance_gate_completed": false
+  },
+  "outstanding": [
+    "Four units remain in revise state; four in needs_expert state in archived harness",
+    "Official Iranian soil limit tables and applicable legal versions not independently fully validated",
+    "Scientific global QA and expert approval remain outstanding",
+    "Target Microsoft Word host print parity not independently checked"
+  ],
+  "authoritative_draft": "Original workgroup draft remains instructional basis; no new accepted unit manuscript claimed",
+  "expert_approval": "pending",
+  "publication_authorization": false
+}
