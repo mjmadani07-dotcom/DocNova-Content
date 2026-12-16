@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-16T10:57:04.265395+00:00",
+  "files": {
+    "inputs/references/KB-004.md": "d411f134129d130692eb0789cbb2cd6969db5f897f1d3ffd2039c853eadda661",
+    "inputs/references/KB-006.md": "0029c925f7a6092903ed126f3e330e7d0e2cc9b7706818b8b95f414c4a8be86b",
+    "inputs/references/KB-009.md": "9070bacb1a5513d67729fb765f3e4bbf4cf8ecb7a5c0db1cdfb86de29ed9d2dc",
+    "inputs/references/KB-012.md": "4678a2d67b92a190bea6bb1184eabe55b2550e937e6dcfc0ba336649d3689da0",
+    "inputs/references/KB-022.md": "9f3fb5292a35abb36f16fe102e8a4f642538b94f4b25a56407631df85583c935",
+    "inputs/references/KB-025.md": "ec5e83038a93898dfc3931609d9b06fc16a7cacabaef22c12693e7265529588b",
+    "inputs/references/KB-048.md": "43f7fd5609bc35d472e5346c0b77f6ae28a68d34e93b05678871505e1d17ee2c",
+    "inputs/references/KB-061.md": "5aa6b54db2e16832fd5ff24951bb37e48cfc77b4bae2a7e2d570aeaa0f156ae4",
+    "work/planning/INDUSTRIAL-CONTEXT.md": "57a7867da9916a195b62db2d0fd3bc1333b46f67f5107dc6baca123970523bf3",
+    "work/planning/KB-DISPOSITION.json": "9dc0c42296ef107836dac37e981c7a1f152b7824d43e742fb941285333ec88a1",
+    "work/planning/KB0-CONTEXT.json": "d04a587fcba8ff742e6153ac765b29fc77397f1d2e07bff83d220b38efa1f413"
+  },
+  "previous": "4f81a28b0285e01d364ddfa0d27a53a40c6712099bb7246b6c7c149112c1d8b5",
+  "stage": "kb0"
+}

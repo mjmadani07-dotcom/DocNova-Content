@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-16T10:57:16.773616+00:00",
+  "files": {
+    "inputs/references/EPA-INSPECT.md": "6c95089e4b2f67e883f1f31d2282688607c979081fb06175f9c7b3aac3311d9e",
+    "inputs/references/EPA-MANUAL.md": "093842f52da1c870ea18c7221b94065b2b3711fcc23af9d096e042ae68fc2253",
+    "inputs/references/EPA-SAMPLE.md": "0df4a98761ff5ec1e2786efc76d72b772dae38bfaa542db6fb12a225ca82f774",
+    "inputs/references/IFC-GENERAL.md": "7bc8ab99db7b20025282d645dff716c5dd2bde464232ed32a121f45a1329a0e0",
+    "inputs/references/IFC-ONSHORE.md": "5966e62acf34644d2f47711147f0eff60ebf573cb59bc231a83bcccfca92e4ca",
+    "inputs/references/IR-DOELAB.md": "0a6e9a30ea47d1dcadc6df8e53cdcb798a3f1488f17803a9a13b121a384a29b5",
+    "inputs/references/IR-MARINE-AMEND.md": "daeb66e6e8d02e9977fb55bdf44901d6131115bd98e19f41691900407d85331a",
+    "inputs/references/IR-SELF-1404.md": "320b66bda010c7d34c9d1f45d3f4a341d282a6b3cd43bb4b3a9d8bf367f90a6c",
+    "inputs/references/IR-WW-1373.md": "e7fa3e3a565e8b884b563cf50e4fa510a301e7de9b98a6bae3cbb95b85d78654",
+    "work/planning/PRE-DRAFT-RESEARCH.json": "086533594facaab0b34234c01734f9d731884709f3f3351a519c7eeaf477303e"
+  },
+  "previous": "e49b6023fdb972695b23af683e9e88dfb06343dcf56ec7ca344dc8df292123af",
+  "stage": "pd0"
+}

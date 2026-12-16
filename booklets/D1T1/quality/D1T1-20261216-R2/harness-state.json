@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "plan_sha256": "d3427457a6ca7a352b9d505424c1886eaa6afa42f47cf78068de51a4b93a7322",
+  "source_hashes": {
+    "pack": "39cedbed7a8e8104a3405c281543579f0d5f4ab245ad39872f3982db7a186913",
+    "shared_rules": "6e6c36f094eb1666f372f4dd0b8a92d3418a75bad45c7e352ce293895800103d",
+    "allocation": "8e15c40f4e22ed23c08a885953e3db8ff2298e90bc7e170b16daf117116e7d91",
+    "settings": "fd7f8d43a29ad52ecb831922d995f29d539411ff38c46aca64bc95528b9f637a",
+    "codex_quality": "80a092e9fd41f934abd3537dd30455761e27c163137570e304c667d5642f9b32",
+    "source:AS": "de5dbc913e4bbc2b26861f143b6a9f945f4f9d378b4fafb28417efb6d3dee3d4",
+    "source:CS": "281c7bd574397b84ef3bcc455439a4a4e0376c60220ee8196776352025b3ef97",
+    "source:WG-D1T1": "02b9bb17152010326cf47046d1b30f6ff8de41f4c0c85e299ba8954ff72c09a8",
+    "source:KB-004": "e3207fa55b26af33107fb2d5a952c679141ec494403bccd3bbfd335ed128136a",
+    "source:KB-006": "ea1d01e16e035f3a9fed656b840b9a193c90f2bc83019d5bddac61b420639435",
+    "source:KB-009": "3fc59c6e5fd19e48a851968b44a9a8d84d67de2ebb24bc9cba8df379915ec500",
+    "source:KB-012": "971004002ee7e05467806b47145808dcae6c4288adf2d519e474cedc7c47d4dc",
+    "source:KB-022": "65f9ba8529bb33e8798a9c77bfcf9030ffd8f6cb842490321c056314815211b6",
+    "source:KB-025": "1a94cdfdb497e1fa6dba7cee2081dce3123d9d70af1a0bc965ae45d3f804a698",
+    "source:KB-048": "d29ff765dfb460b19353db092a473f582ba672c1c4a91053d1753fb6e46162f8",
+    "source:KB-061": "c8a8f9df5af2dbbaa0b025f0048d9671be8b747b0b7bf3943df74795db9d8c53",
+    "source:IFC-GENERAL": "d1a95cf9c5469c8416892dd313570bb38f711b35f5d3c003c0149071e86736a9",
+    "source:IR-WW-1373": "39779297e4551e5f5c9ef16d29ac22646ac6fec3ffae0ff0c7a79114345348fe",
+    "source:IFC-ONSHORE": "d6a6f3ffd9e5dac972799fefa82211d4886f568fafeade5d9a77e2d8d02a929f",
+    "source:EPA-INSPECT": "5f2cfa8b1cd2ba54936be607ec637cde503f3029ffe622e318d7ffa124ad50cd",
+    "source:IR-MARINE-AMEND": "54575dbf33acd1d98a71b6c75dd1853aaf982bb7fc39db918febd4f6ce900485",
+    "source:IR-SELF-1404": "67eb9753f5ee31cda4759ff73db1851cc698ad4f2b86129cb21f58af8288d07c",
+    "source:IR-DOELAB": "0816707a8c4baa161c2f120170ab561e9ceb9462680caca9f905f5ea4c57dc7f",
+    "source:EPA-SAMPLE": "c507ffdeb6fc395969a09044ec5b4d4dcdd57e297896ab27d8a92405a81199be",
+    "source:EPA-MANUAL": "4b1f1825ae17c8eb826d08cd64193abe753885ac9bc7416ce40eb1e10e65195b"
+  },
+  "max_attempts": 3,
+  "units": {
+    "S01-K01": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S01-K02": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S01-K03": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S01-K04": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S02-K01": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S02-K02": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S02-K03": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S03-K01": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S03-K02": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S03-K03": {
+      "status": "pending",
+      "attempts": []
+    },
+    "S03-K04": {
+      "status": "pending",
+      "attempts": []
+    }
+  }
+}

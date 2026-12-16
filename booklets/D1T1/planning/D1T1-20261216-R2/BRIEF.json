@@ -1,0 +1,11 @@
+{
+  "audience": null,
+  "max_attempts": 3,
+  "pack": "competency-training",
+  "project_id": "D1T1-20261216-R2",
+  "publication_authorized": false,
+  "scopes": [],
+  "stage": "python -m docnova status D1T1-20261216-R2",
+  "target_pages": 80,
+  "title": null
+}

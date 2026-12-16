@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-16T10:57:17.599673+00:00",
+  "files": {
+    "inputs/assessment/D1T1_فرم_استاندارد_ارزشیابی.docx": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+    "inputs/competency/شایستگی D1T1-2.docx": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+    "inputs/draft/D1T1-saeedian.docx": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+    "inputs/references/EPA-INSPECT.md": "6c95089e4b2f67e883f1f31d2282688607c979081fb06175f9c7b3aac3311d9e",
+    "inputs/references/EPA-MANUAL.md": "093842f52da1c870ea18c7221b94065b2b3711fcc23af9d096e042ae68fc2253",
+    "inputs/references/EPA-SAMPLE.md": "0df4a98761ff5ec1e2786efc76d72b772dae38bfaa542db6fb12a225ca82f774",
+    "inputs/references/IFC-GENERAL.md": "7bc8ab99db7b20025282d645dff716c5dd2bde464232ed32a121f45a1329a0e0",
+    "inputs/references/IFC-ONSHORE.md": "5966e62acf34644d2f47711147f0eff60ebf573cb59bc231a83bcccfca92e4ca",
+    "inputs/references/IR-DOELAB.md": "0a6e9a30ea47d1dcadc6df8e53cdcb798a3f1488f17803a9a13b121a384a29b5",
+    "inputs/references/IR-MARINE-AMEND.md": "daeb66e6e8d02e9977fb55bdf44901d6131115bd98e19f41691900407d85331a",
+    "inputs/references/IR-SELF-1404.md": "320b66bda010c7d34c9d1f45d3f4a341d282a6b3cd43bb4b3a9d8bf367f90a6c",
+    "inputs/references/IR-WW-1373.md": "e7fa3e3a565e8b884b563cf50e4fa510a301e7de9b98a6bae3cbb95b85d78654",
+    "inputs/references/KB-004.md": "d411f134129d130692eb0789cbb2cd6969db5f897f1d3ffd2039c853eadda661",
+    "inputs/references/KB-006.md": "0029c925f7a6092903ed126f3e330e7d0e2cc9b7706818b8b95f414c4a8be86b",
+    "inputs/references/KB-009.md": "9070bacb1a5513d67729fb765f3e4bbf4cf8ecb7a5c0db1cdfb86de29ed9d2dc",
+    "inputs/references/KB-012.md": "4678a2d67b92a190bea6bb1184eabe55b2550e937e6dcfc0ba336649d3689da0",
+    "inputs/references/KB-022.md": "9f3fb5292a35abb36f16fe102e8a4f642538b94f4b25a56407631df85583c935",
+    "inputs/references/KB-025.md": "ec5e83038a93898dfc3931609d9b06fc16a7cacabaef22c12693e7265529588b",
+    "inputs/references/KB-048.md": "43f7fd5609bc35d472e5346c0b77f6ae28a68d34e93b05678871505e1d17ee2c",
+    "inputs/references/KB-061.md": "5aa6b54db2e16832fd5ff24951bb37e48cfc77b4bae2a7e2d570aeaa0f156ae4",
+    "project.json": "8b81a03af8363ad04da0dc381b0efa809ea94d97a375cdc4121d42ff0dd4fd38",
+    "work/planning/ADEQUACY-2.3.json": "fad667acfc51c9facd8b9fad948bc4ff94717f0035bf13ede1b6819bf3d76670",
+    "work/planning/DRAFT-AUDIT.md": "454d2733be09314b4817be7d5300c09ce505335458ea47a77bb77fed9ee2bb0a",
+    "work/planning/DRAFT-MAP.json": "38882a89954de4e3a1fdedfed2f5b1337cf9f22b17a667bbc089675c8c19a60f",
+    "work/planning/RESEARCH-PLAN.json": "935d799675a491c61500a890d78e69f72b85b8945171c290688f91f4b6f36f55",
+    "work/planning/SOURCE-DISPOSITION.json": "10be45c57e4b18d9fef47c27c4b859e060414008f042751ce77870da4824fd2c"
+  },
+  "previous": "8eac4ef0131722c42acc88829a8d611c1b7e7e165586f37266ab4884e23425c8",
+  "stage": "bind"
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-16T10:57:17.376126+00:00",
+  "files": {
+    "inputs/draft/D1T1-saeedian.docx": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+    "work/planning/DRAFT-LINES.txt": "2e5225f91640f1045b8b4b12be39f59be55f29f155099298ac1b45badbeea2ff",
+    "work/planning/DRAFT-SOURCE.json": "59b89264559b731b634259147081f4ee259a9d3449537b49a6a0fad4c3d2def8",
+    "work/planning/objects.json": "6780757e6632ad3bc7a5908ff411b2a0c2c520aa375f6cfbb35883d54d27d273",
+    "work/revision-baselines/S01-K01.txt": "1cb7b7e9c791a0c35475aeca1ca641c368e41d4f8db8674a7f92e224c8033859",
+    "work/revision-baselines/S01-K02.txt": "bfae8e6f48e860c52f497c8ad423727b1f9145f56e31e740de6c32e0367d1e73",
+    "work/revision-baselines/S01-K03.txt": "9990d4b54866febe4d3ca6056d6b422401ef980265c2f4dee935f466d3dfc651",
+    "work/revision-baselines/S01-K04.txt": "15f7bd26213781ab5da49cf8b38bdb0e4ef30212fdeb0531a28ce9b3c6acc804",
+    "work/revision-baselines/S02-K01.txt": "f5f5d05acb1ac394d0ca61a035f226525c919f45bb1e302cf2ecc06fbab69638",
+    "work/revision-baselines/S02-K02.txt": "0a5af22e43ebab93f9ef86fe36dad4044f7a03a16bc2297273488e41229d49d9",
+    "work/revision-baselines/S02-K03.txt": "0de05be7356c6a8cd330f99b5ade4112830b92e10f129760f96cfcafb78a0281",
+    "work/revision-baselines/S03-K01.txt": "a36714bca5eadd728ed04f3118dcefeec95477131a9feab64c9ef0935cb92f9b",
+    "work/revision-baselines/S03-K02.txt": "e6ee11d38c41223dff70735d569f2f4a91e1b622db5b3184d5462cf52db708c1",
+    "work/revision-baselines/S03-K03.txt": "a1dba2a9b5382c98f32ed113b67f5794b6b17a1bcf167bf8a51bd71992088a1e",
+    "work/revision-baselines/S03-K04.txt": "e1c4e207c13c5a8c15b10e89b1af81259c796861014c86e4bdf51ce61aa8c63e",
+    "work/revision-baselines/aliases.json": "219f040955d4c657cb9e90b661a86690e669b771cc97ae4e9cd973f0219b965c",
+    "work/revision-baselines/input.docx": "79dbe63d7c445f04fb939a920f1a5ed169cc2394200adb39d74995874d7b3ec3"
+  },
+  "previous": "8b8a28fa0d9dfbfc3262a63f64dbb55ac597e8dfc723e53dd10a1d41d9652483",
+  "stage": "import"
+}

@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-16T10:57:03.517144+00:00",
+  "files": {
+    "allocation.json": "d8d7aa41921fd01762ab179e0aab683adf190faaba2bee443108cf7b838d6158",
+    "inputs/assessment/D1T1_فرم_استاندارد_ارزشیابی.docx": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+    "inputs/competency/شایستگی D1T1-2.docx": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+    "plan.json": "bbd682ca070a105d339c1d37d0f6d2bf2779c3d12210470e2e4637dfe980a7e2",
+    "questions.json": "da433a3e259edb91ee2b7a7fb675f2dc8993a28098d1459aa96ea4b38414b631",
+    "work/planning/INDEPENDENT-ANALYSIS.md": "8b5adb15321eba06bfa58a46404182117e7c5e40e683ff1c16481c982f6d1e42"
+  },
+  "previous": "fd8531d498709b59bd808f824ca6a585daef5e406dde72fcc56bda2285620772",
+  "stage": "standards"
+}

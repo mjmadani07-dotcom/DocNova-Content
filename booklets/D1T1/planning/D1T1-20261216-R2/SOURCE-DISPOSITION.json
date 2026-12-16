@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "origin": "project",
+      "path": "inputs/assessment/D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "decision": "use",
+      "source_id": "AS",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/competency/شایستگی D1T1-2.docx",
+      "decision": "use",
+      "source_id": "CS",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/draft/D1T1-saeedian.docx",
+      "decision": "use",
+      "source_id": "WG-D1T1",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-004.md",
+      "decision": "use",
+      "source_id": "KB-004",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-006.md",
+      "decision": "use",
+      "source_id": "KB-006",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-009.md",
+      "decision": "use",
+      "source_id": "KB-009",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-012.md",
+      "decision": "use",
+      "source_id": "KB-012",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-022.md",
+      "decision": "use",
+      "source_id": "KB-022",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-025.md",
+      "decision": "use",
+      "source_id": "KB-025",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-048.md",
+      "decision": "use",
+      "source_id": "KB-048",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/KB-061.md",
+      "decision": "use",
+      "source_id": "KB-061",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IFC-GENERAL.md",
+      "decision": "use",
+      "source_id": "IFC-GENERAL",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IR-WW-1373.md",
+      "decision": "use",
+      "source_id": "IR-WW-1373",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IFC-ONSHORE.md",
+      "decision": "use",
+      "source_id": "IFC-ONSHORE",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/EPA-INSPECT.md",
+      "decision": "use",
+      "source_id": "EPA-INSPECT",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IR-MARINE-AMEND.md",
+      "decision": "use",
+      "source_id": "IR-MARINE-AMEND",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IR-SELF-1404.md",
+      "decision": "use",
+      "source_id": "IR-SELF-1404",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/IR-DOELAB.md",
+      "decision": "use",
+      "source_id": "IR-DOELAB",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/EPA-SAMPLE.md",
+      "decision": "use",
+      "source_id": "EPA-SAMPLE",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    },
+    {
+      "origin": "project",
+      "path": "inputs/references/EPA-MANUAL.md",
+      "decision": "use",
+      "source_id": "EPA-MANUAL",
+      "reason": "ورودی لازم برای استاندارد، پیش‌نویس اصلی یا شاهد بررسی‌شده و تخصیص‌یافته به واحد دانشی",
+      "codex_processing_authorized": true,
+      "authorization_basis": "مخزن خصوصی ارائه‌شده برای بازنگری یا منبع عمومی مطالعه‌شده؛ حق بازنشر متن محرمانه یا تصویر ثالث مفروض نیست."
+    }
+  ]
+}

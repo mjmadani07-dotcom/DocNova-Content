@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-16T10:57:03.398088+00:00",
+  "author": "DocNova",
+  "code": "D1T1",
+  "content": "/workspace/scratch/89c4524dd506/DocNova-Content",
+  "id": "D1T1-20261216-R2",
+  "mode": "revision",
+  "source_revision": "content-addressed-export",
+  "standards": {
+    "inputs/assessment/D1T1_فرم_استاندارد_ارزشیابی.docx": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+    "inputs/competency/شایستگی D1T1-2.docx": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6"
+  },
+  "version": "1f4c6a1cecc649eb0c8783ee7b2c50c053a6b42cbdeaaa87fba64a97b979635c"
+}

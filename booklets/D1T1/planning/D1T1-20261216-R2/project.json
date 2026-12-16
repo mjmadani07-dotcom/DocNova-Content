@@ -1,0 +1,315 @@
+{
+  "pack": "competency-training",
+  "plan": "plan.json",
+  "allocation": "allocation.json",
+  "scopes": [
+    "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+  ],
+  "as_of": "2026-12-16",
+  "max_attempts": 3,
+  "sources": [
+    {
+      "path": "inputs/assessment/D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "meta": {
+        "id": "AS",
+        "title": "D1T1_فرم_استاندارد_ارزشیابی",
+        "issuer": "کارگروه استاندارد شایستگی صنعت گاز",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed"
+      }
+    },
+    {
+      "path": "inputs/competency/شایستگی D1T1-2.docx",
+      "meta": {
+        "id": "CS",
+        "title": "شایستگی D1T1-2",
+        "issuer": "کارگروه استاندارد شایستگی صنعت گاز",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed"
+      }
+    },
+    {
+      "path": "inputs/draft/D1T1-saeedian.docx",
+      "meta": {
+        "id": "WG-D1T1",
+        "title": "نظارت بر الزامات محیط زیستی آلودگی آب و پساب",
+        "issuer": "پیام سعیدیان نیک / کارگروه",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "draft",
+        "access": "external_allowed"
+      }
+    },
+    {
+      "path": "inputs/references/KB-004.md",
+      "meta": {
+        "id": "KB-004",
+        "title": "برنامه پایش محیط‌زیستی (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV00؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 69 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-006.md",
+      "meta": {
+        "id": "KB-006",
+        "title": "شناسایی الزامات قانونی و سایر الزامات (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV01؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 59 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-009.md",
+      "meta": {
+        "id": "KB-009",
+        "title": "شناسایی و ارزیابی جنبه‌ها (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV00؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 57 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-012.md",
+      "meta": {
+        "id": "KB-012",
+        "title": "بازرسی و ممیزی HSE (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV01؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 82 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-022.md",
+      "meta": {
+        "id": "KB-022",
+        "title": "خوداظهاری پایش و ارزیابی عملکرد (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV03؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 59 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-025.md",
+      "meta": {
+        "id": "KB-025",
+        "title": "نظارت و پایش عملکرد محیط‌زیستی (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV01؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 91 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-048.md",
+      "meta": {
+        "id": "KB-048",
+        "title": "خوداظهاری پایش پالایشگاه (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV00؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 50 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/KB-061.md",
+      "meta": {
+        "id": "KB-061",
+        "title": "الزامات محیط‌زیستی فعالیت‌ها و پروژه‌ها (عنوان توصیفی بر اساس متن؛ عنوان رسمی مستقل احراز نشده)",
+        "issuer": "شرکت مجتمع گاز پارس جنوبی (مالک سند صنعتی؛ نام در متن اصلی)",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "case_data",
+        "access": "external_allowed",
+        "revision": "نسخه ثبت‌شده در فایل: REV00؛ اعتبار زمانی مستقل احراز نشده",
+        "locator": "خط غیرخالی 93 متن اصلی؛ بازبینی بخش مرتبط"
+      }
+    },
+    {
+      "path": "inputs/references/IFC-GENERAL.md",
+      "meta": {
+        "id": "IFC-GENERAL",
+        "title": "IFC-GENERAL - General EHS Guidelines, section 1.3, p. 27 and annex 1.3.1",
+        "issuer": "IFC",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "30 April 2007",
+        "locator": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-en.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/IR-WW-1373.md",
+      "meta": {
+        "id": "IR-WW-1373",
+        "title": "IR-WW-1373 - استاندارد خروجی فاضلاب، ص ۲ بند ۱۲ و جدول ص ۴–۵",
+        "issuer": "سازمان حفاظت محیط زیست؛ نسخه سند اصلی بازنشر سایت مشاور",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "law",
+        "access": "external_allowed",
+        "revision": "1373 (کد ST-04/00 در فایل؛ احراز مستقل شماره ابلاغ از متن مقرره ۱۴۰۴)",
+        "locator": "https://tidaenv.com/wp-content/uploads/2025/07/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%D8%AE%D8%B1%D9%88%D8%AC%D9%8A-%D9%81%D8%A7%D8%B6%D9%84%D8%A7%D8%A8-1373.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/IFC-ONSHORE.md",
+      "meta": {
+        "id": "IFC-ONSHORE",
+        "title": "IFC-ONSHORE - Other Waste Waters, pp. 6–7",
+        "issuer": "IFC",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "30 April 2007",
+        "locator": "https://www.ifc.org/content/dam/ifc/doc/2000/2007-onshore-oil-gas-development-ehs-guidelines-en.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/EPA-INSPECT.md",
+      "meta": {
+        "id": "EPA-INSPECT",
+        "title": "EPA-INSPECT - NPDES inspection manual chapter 3, pp. 58–61",
+        "issuer": "US EPA",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "January 2017",
+        "locator": "https://www.epa.gov/sites/default/files/2017-03/documents/npdesinspect-chapter-03.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/IR-MARINE-AMEND.md",
+      "meta": {
+        "id": "IR-MARINE-AMEND",
+        "title": "IR-MARINE-AMEND - الحاق بندهای ۵ و ۶ ماده ۲ معیارهای تعیین سطح آلایندگی؛ صفحه ۲",
+        "issuer": "هیأت وزیران ایران؛ نسخه چاپ مرکز پژوهش‌های مجلس بازنشر FAOLEX",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "law",
+        "access": "external_allowed",
+        "revision": "1403/08/20",
+        "locator": "https://faolex.fao.org/docs/pdf/ira235035.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/IR-SELF-1404.md",
+      "meta": {
+        "id": "IR-SELF-1404",
+        "title": "IR-SELF-1404 - ماده ۱ بندهای ۳–۸؛ مواد ۲–۴ و ۶",
+        "issuer": "هیأت وزیران ایران؛ متن مقرره بازنشر حقوقی",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "law",
+        "access": "external_allowed",
+        "revision": "1404/06/27، روزنامه رسمی 23472 (طبق شناسنامه بازنشر)",
+        "locator": "https://hoghogh.ai/circulars/c-b8638e8d",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/IR-DOELAB.md",
+      "meta": {
+        "id": "IR-DOELAB",
+        "title": "IR-DOELAB - اداره امور آزمایشگاه‌ها، بخش دستورالعمل‌ها و استانداردها، خطوط 167–179",
+        "issuer": "اداره کل حفاظت محیط زیست استان خوزستان",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "صفحه رسمی وب؛ تاریخ نسخه ذکر نشده",
+        "locator": "https://khzdoe.ir/rha/menu/page/309",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/EPA-SAMPLE.md",
+      "meta": {
+        "id": "EPA-SAMPLE",
+        "title": "EPA-SAMPLE - Wastewater Sampling, sections 3.3, 4.1–4.2, p. 9",
+        "issuer": "US EPA, Region 4",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "11 February 2026, FSBPROC-306-R7",
+        "locator": "https://www.epa.gov/sites/default/files/2017-07/documents/wastewater_sampling306_af.r4.pdf",
+        "status": "unknown"
+      }
+    },
+    {
+      "path": "inputs/references/EPA-MANUAL.md",
+      "meta": {
+        "id": "EPA-MANUAL",
+        "title": "EPA-MANUAL - NPDES Compliance Inspection Manual, chapters 3–7",
+        "issuer": "US EPA",
+        "scope": [
+          "IR:GAS-REFINERY:WASTEWATER:EDUCATION"
+        ],
+        "kind": "technical_reference",
+        "access": "external_allowed",
+        "revision": "January 2017",
+        "locator": "https://www.epa.gov/compliance/compliance-inspection-manual-national-pollutant-discharge-elimination-system",
+        "status": "unknown"
+      }
+    }
+  ]
+}
