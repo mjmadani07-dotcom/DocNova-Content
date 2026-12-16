@@ -1,0 +1,83 @@
+{
+  "code": "D2T1",
+  "edition": "2.1",
+  "date": "2026-12-17",
+  "status": "SCOPED_CONTENT_REVIEW_FOR_EXPERT_NOT_FORMAL_PACKAGE",
+  "harness_version": "3.2.0",
+  "harness_commit": "6dac7de324dc1540c10e8dc314a1f5dd621b85dc",
+  "source_repository_commit": "74c1570d9337682cec707b430d921f9e1c974c6f",
+  "input_sha256": "4c28239a19377429c540823fcbcaf3e05b2284c7ed8fb55034f79ec75f749c18",
+  "artifact": "D2T1-V2.1-Content-Review.docx",
+  "sha256": "93705f296a1893afe11a9fdc405cf0f1ea18e8c83797fbee8a967266165a0a6a",
+  "formal_harness_sealed": [
+    "standards",
+    "kb0",
+    "pd0"
+  ],
+  "formal_harness_next": "import",
+  "scope_deviation": "User-supplied Word retained as editing baseline; no pinned older-baseline comparison, Markdown rebuild, page layout, TOC refresh, pagination or page-inspection. No independent reviewer attestation or formal package/archive receipt.",
+  "standards": {
+    "requirement_fingerprints_matched": 38,
+    "knowledge_units": 9,
+    "performance_indicators": 9,
+    "covered_in_review": [
+      "checklist criterion/evidence and version control",
+      "risk-based planning, team/resources/notification",
+      "report evidence, owner and deadlines, effectiveness closure",
+      "Word/Excel and safe professional performance"
+    ]
+  },
+  "kb": {
+    "catalog_integrity_verified": 110,
+    "candidate_index_count": 22,
+    "targeted_originals_read": [
+      "KB-006",
+      "KB-009",
+      "KB-012",
+      "KB-014",
+      "KB-025",
+      "KB-030"
+    ],
+    "use": "generalized only; no private excerpts, site-specific requirements or forms in artifact"
+  },
+  "public_reference_urls": [
+    "https://www.iso.org/standard/19011",
+    "https://www.iso.org/standard/14001",
+    "https://www.ifc.org/content/dam/ifc/doc/2000/2007-natural-gas-processing-ehs-guidelines-en.pdf",
+    "https://www.epa.gov/compliance/compliance-inspection-manual-national-pollutant-discharge-elimination-system",
+    "https://www.epa.gov/sites/default/files/2017-03/documents/npdesinspect-chapter-03.pdf",
+    "https://www.osha.gov/incident-investigation"
+  ],
+  "changes": [
+    "Restore workgroup draft wet/net/dry waste mass examples and interpretation",
+    "Teach official current-law identification and applicable scope",
+    "Clarify chain of custody and contractor/destination evidence",
+    "Add practical digital data validation and authorized specialist software caveat",
+    "Clarify unexecuted inspections and 75% verified effectiveness metric",
+    "Remove learner-facing production language and increment edition"
+  ],
+  "calculation_checks": {
+    "net_kg": 11500,
+    "dry_t_10t_60pct": 4.0,
+    "dry_t_12t_25pct": 9.0,
+    "on_time_pct": 66.7,
+    "effectiveness_due_pct": 75.0,
+    "capacity_example_total": 96
+  },
+  "structure": {
+    "chapters": 3,
+    "units": 9,
+    "tables": 27,
+    "media": 3,
+    "toc_fields": 4,
+    "unchanged_non_document_xml_parts": true,
+    "zip_integrity": true
+  },
+  "limits": [
+    "Not a formal independent expert approval.",
+    "ISO public summaries, not licensed full text. Current site permits and Iranian official consolidated texts must be verified before field application.",
+    "No visual review or field refresh per user instruction.",
+    "Specialized software UI competence not verified."
+  ],
+  "publication_authorized": false
+}
