@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "code": "D1T3",
+  "date": "2026-12-16",
+  "status": "CONTENT_REVIEWED_CANDIDATE",
+  "harness": {
+    "version": "3.2.0",
+    "pack": "2.3",
+    "template": "1.0.1",
+    "head": "6dac7de324dc1540c10e8dc314a1f5dd621b85dc",
+    "entrypoints_executed": [
+      "doctor",
+      "inspect"
+    ],
+    "formal_workflow_stages": "Not sealed. Current harness requires authored Markdown, separate reviewer and reconstruction; requested content-only Word revision does not authorize regeneration. No independent approval is asserted."
+  },
+  "scope": "Only necessary content edits on provided Word-derived v2; no visual re-design, index refresh or page inspection.",
+  "output": "booklets/D1T3/output/D1T3-Content-Review-v3.docx",
+  "sha256": "df4a60e0526b0e27ce524b2ddb712c4f2792c2daeb4374df5cba75896dbb3387",
+  "git_blob": "49fbbc9de86d151113e3f3409d3cfda0a034db1c",
+  "source_sha256": {
+    "v2": "f59d342db87eca0de52b46be6fee556e02876280b849b5ad95ce1ae1d028c016",
+    "workgroup_manuscript": "e06c271e36f98e593e774b9cba81a6f1eb6eecfc4ee69d7175e29e6b50d40f3b",
+    "competency": "bc00d2d8d7c165f2bab0ce9fa3e4c67a18f216a9fdaeb660b8cc46ce9c4bb196",
+    "assessment": "786c9b731646daab862cbbdac215125da344a31e3d9dbeb4dc78d5c6fe735c20"
+  },
+  "units": [
+    {
+      "id": "1.1",
+      "title": "Importance of air pollution at gas refineries",
+      "workgroup": "draft §§1-1, impact and interdepartmental review",
+      "booklet": "89–125; table 1-1; scenario and self-check",
+      "performance": "Analyze effects using timing, magnitude, wind, receptor, evidence and immediate safety response",
+      "public_evidence": "WHO 2021 guideline; EPA monitoring; OSHA H2S",
+      "kb": "KB-004",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "1.2",
+      "title": "Terminology and concepts",
+      "workgroup": "draft §§1-2-1 through 1-2-10",
+      "booklet": "126–171; tables 1-2/1-3; wet/dry and ppmv exercises",
+      "performance": "Distinguish scope, units, rates, mass loads, sampling, monitoring and assessment",
+      "public_evidence": "EPA monitoring and emission factors",
+      "kb": "KB-004",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "1.3",
+      "title": "Emission generation and sources",
+      "workgroup": "draft §§1-3-1 through 1-3-5",
+      "booklet": "172–213; tables 1-4/1-5; source inventory exercises",
+      "performance": "Identify stationary, combustion, process, fugitive, mobile sources, routes and operating states",
+      "public_evidence": "EPA AP-42 5.3 and LDAR",
+      "kb": "KB-027",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "2.1",
+      "title": "Law, regulations, standards and requirements",
+      "workgroup": "draft §§2-1-1 through 2-1-4; extraction and interpretation 2-3",
+      "booklet": "225–260; tables 2-1/2-2",
+      "performance": "Identify current binding duty, criteria, method, evidence and scope; no invented limits",
+      "public_evidence": "Clean Air Act 1396 §§11–12; 1397 limits; 1402 odor annex; 1404 laboratory regulation",
+      "kb": "KB-006",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "2.2",
+      "title": "Official and reliable legal sources",
+      "workgroup": "draft §§2-2-1 through 2-2-3; extraction and interpretation",
+      "booklet": "261–295; tables 2-3/2-4; three-axis classification",
+      "performance": "Identify official document, row, effective date, method, applicability and owner; distinguish guidance",
+      "public_evidence": "Iran legislation and EPA methods publisher",
+      "kb": "KB-006",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "2.3",
+      "title": "Management of legal change",
+      "workgroup": "draft §2-5",
+      "booklet": "296–334; tables 2-5/2-6; version comparison exercise",
+      "performance": "Track amendment, effective date, effect, action, evidence and historical records",
+      "public_evidence": "1404 laboratory regulation; 1397 limits and 1402 annex comparison",
+      "kb": "KB-006",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "3.1",
+      "title": "Emission control",
+      "workgroup": "draft §§3-1-1 through 3-1-7; LDAR, sulfur, flare practical cases",
+      "booklet": "346–392; tables 3-1/3-2/3-3; mass efficiency and LDAR exercises",
+      "performance": "Assess control performance, mass balance, LDAR coverage, flare and safety boundaries",
+      "public_evidence": "EPA AP-42 5.3/1.4 and LDAR guide",
+      "kb": "KB-027",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "3.2",
+      "title": "Compliance criteria and indicators",
+      "workgroup": "draft §§3-2-1 through 3-2-5; §§3-3-8/9",
+      "booklet": "393–440; tables 3-4/5/6/7; oxygen, uncertainty and coverage exercises",
+      "performance": "Recalculate common-basis results, apply hypothetical decision rule, report unknowns, no operational limits invented",
+      "public_evidence": "ILAC G8:09/2019; EPA test methods; 1397 limits",
+      "kb": "KB-027",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    },
+    {
+      "id": "3.3",
+      "title": "Monitoring and legal requirements",
+      "workgroup": "draft §§3-3-1 through 3-3-13 and practical scenarios (source traceability, CEMS disagreement, recurrent failures, corrective action)",
+      "booklet": "441–490; tables 3-8/9/10/11; integrated appendix 528–544",
+      "performance": "Check sampling method, quality and calibration; validate source status; issue traceable report, follow up corrective actions",
+      "public_evidence": "EPA EMC CEMS and test methods; ILAC decision rule; 1404 laboratory regulation",
+      "kb": "KB-022, KB-004",
+      "scope_result": "PASS in scoped editorial review; not formal independent unit acceptance"
+    }
+  ],
+  "content_gates": {
+    "scope_and_standards": {
+      "status": "PASS_SCOPED",
+      "basis": "9 units knowledge/skills and 9 performance indicators mapped. Integrated portfolio and checklist cover all 9 indices."
+    },
+    "workgroup_fidelity": {
+      "status": "PASS_SCOPED",
+      "basis": "Main topic sequence and practical scenarios retained; direct source manuscript anchors mapped by meaning rather than word count. Restored CEMS disagreement and repeated failures. Existing tables, diagrams and formulas preserved; no claim of exhaustive original-object visual reconciliation."
+    },
+    "industrial_context": {
+      "status": "PASS_SCOPED",
+      "basis": "Original KB-004, KB-006, KB-022 and KB-027 checked by content review. Generalized source/receptor/meteorology, life-cycle requirements, safe sampling and corrective follow-up, and sulfur balance used. No historical internal thresholds or confidential quotations."
+    },
+    "scientific_and_calculation": {
+      "status": "PASS_SCOPED",
+      "basis": "24 independently recomputed numerical checks; 3 hypothetical decision-rule cases; all match. Concept evidence checked by EPA, WHO, OSHA and ILAC."
+    },
+    "legal_literacy": {
+      "status": "PASS_SCOPED_WITH_LIMITATION",
+      "basis": "Clean Air Act articles 11–12, 1397 promulgation and 1402 odor annex, 1404 laboratory regulation checked against retrieved texts. Examples explicitly hypothetical. Actual legal currency/complete annexes and site-specific conditions require official promulgated version at application."
+    },
+    "pedagogy_and_assessment": {
+      "status": "PASS_SCOPED",
+      "basis": "9 units each have scenario, guided practice, independent practice or self-check, plus portfolio case and readiness checklist."
+    },
+    "editorial": {
+      "status": "PASS_SCOPED",
+      "basis": "Corrected malformed reference links and adoption/issue dates, strengthened terminology and removed decision-rule ambiguity. No internal production discussion added to learner-facing prose."
+    },
+    "independent_review": {
+      "status": "NOT_PASSED_FORMALLY",
+      "basis": "No separate qualified independent reviewer. Do not manufacture review or expert acceptance."
+    },
+    "visual": {
+      "status": "OUT_OF_SCOPE_BY_USER",
+      "basis": "No reformat, re-pagination, visual inspection, or update of indexes."
+    }
+  },
+  "references": [
+    [
+      "WHO 2021",
+      "https://www.who.int/Publications/i/Item/9789240034228",
+      "health-based ambient guideline is not a source emission legal limit"
+    ],
+    [
+      "EPA AP-42 5.3",
+      "https://www.epa.gov/sites/production/files/2020-09/documents/5.3_natural_gas_processing.pdf",
+      "processing, gas streams, source identification"
+    ],
+    [
+      "EPA monitoring",
+      "https://www.epa.gov/air-emissions-monitoring-knowledge-base/basic-information-about-air-emissions-monitoring",
+      "source and ambient data and monitoring purposes"
+    ],
+    [
+      "EPA LDAR",
+      "https://www.epa.gov/compliance/leak-detection-and-repair-best-practices-guide",
+      "equipment leak program"
+    ],
+    [
+      "EPA emission factors",
+      "https://www.epa.gov/air-emissions-factors-and-quantification/basic-information-air-emissions-factors-and-quantification",
+      "estimated emissions and limitations"
+    ],
+    [
+      "Iran Clean Air Act",
+      "https://law-ir.ir/law/cat/1902/",
+      "republication; article 11(3),(4), Article 12"
+    ],
+    [
+      "1397 emissions decree",
+      "https://faolex.fao.org/docs/pdf/IRA182137.pdf#page=1",
+      "official gazette reproduced by FAO; approval date and reference to attached standards"
+    ],
+    [
+      "1402 odor annex",
+      "https://www.irancodify.com/b/مصوبه_ماده_12_قانون_هوای_پاک_1396_مصوب_1402-08-13",
+      "republication; triggering conditions and monitoring"
+    ],
+    [
+      "1404 laboratory regulation",
+      "https://www.irancodify.com/b/آیین_نامه_بند_(پ)_ماده_22_قانون_برنامه_هفتم_پیشرفت_مصوب_1404-06-27",
+      "republication; scope of laboratories and current rules"
+    ],
+    [
+      "EPA test methods",
+      "https://www.epa.gov/emc/emc-promulgated-test-methods",
+      "method-specific scope"
+    ],
+    [
+      "EPA CEMS",
+      "https://www.epa.gov/emc/emc-continuous-emission-monitoring-systems",
+      "quality assurance for continuous monitoring"
+    ],
+    [
+      "ILAC G8",
+      "https://ilac.org/publications-and-resources/ilac-guidance-series/",
+      "rule selection, evidence, uncertainty"
+    ],
+    [
+      "OSHA H2S",
+      "https://www.osha.gov/hydrogen-sulfide/evaluating-controlling-exposure",
+      "hazard awareness and appropriate safety boundaries"
+    ]
+  ],
+  "actual_checks": {
+    "docx": "output/D1T3-Content-Review-v3.docx",
+    "sha256": "df4a60e0526b0e27ce524b2ddb712c4f2792c2daeb4374df5cba75896dbb3387",
+    "changes": [
+      {
+        "paragraph": 3,
+        "reason": "New immutable copy; cover edition only"
+      },
+      {
+        "paragraph": 230,
+        "reason": "Workgroup legal competence: material linkage to operating permit, verified against Article 11(3), no memorization requirement"
+      },
+      {
+        "paragraph": 468,
+        "reason": "Workgroup example 3-14: competing data must be evaluated, not automatically preferred"
+      },
+      {
+        "paragraph": 471,
+        "reason": "Workgroup examples 3-10 and 3-16: repeated failures and systemic causes"
+      },
+      {
+        "paragraph": 429,
+        "reason": "Avoid confusing lack of evidence of conformity with proven nonconformity"
+      },
+      {
+        "paragraph": 495,
+        "reason": "WHO primary publication rather than summary"
+      },
+      {
+        "paragraph": 495,
+        "reason": "verified WHO full guideline URL"
+      },
+      {
+        "paragraph": 496,
+        "reason": "verified EPA AP-42 PDF, remove invisible character in URL"
+      },
+      {
+        "paragraph": 498,
+        "reason": "verified EPA guide landing page"
+      },
+      {
+        "paragraph": 501,
+        "reason": "distinguish approval and promulgation"
+      },
+      {
+        "paragraph": 502,
+        "reason": "distinguish approval and promulgation"
+      },
+      {
+        "paragraph": 502,
+        "reason": "Repair malformed URL"
+      }
+    ],
+    "changed_paragraphs": [
+      3,
+      230,
+      429,
+      468,
+      471,
+      495,
+      496,
+      498,
+      501,
+      502
+    ],
+    "numeric_tests": {
+      "ppmv furnace": {
+        "recomputed": 164.218792,
+        "reported": 164.2,
+        "pass": true
+      },
+      "ppmv turbine": {
+        "recomputed": 51.318372,
+        "reported": 51.3,
+        "pass": true
+      },
+      "furnace kg/h": {
+        "recomputed": 8.21094,
+        "reported": 8.21,
+        "pass": true
+      },
+      "turbine kg/h": {
+        "recomputed": 10.263674,
+        "reported": 10.26,
+        "pass": true
+      },
+      "wet dry concentration": {
+        "recomputed": 90,
+        "reported": 90,
+        "pass": true
+      },
+      "wet dry volume": {
+        "recomputed": 20000,
+        "reported": 20000,
+        "pass": true
+      },
+      "mass flow unchanged": {
+        "recomputed": 1.8,
+        "reported": 1.8,
+        "pass": true
+      },
+      "period load": {
+        "recomputed": 10.8,
+        "reported": 10.8,
+        "pass": true
+      },
+      "sulfur recovery": {
+        "recomputed": 98,
+        "reported": 98,
+        "pass": true
+      },
+      "control efficiency": {
+        "recomputed": 52,
+        "reported": 52,
+        "pass": true
+      },
+      "LDAR coverage 1": {
+        "recomputed": 75,
+        "reported": 75,
+        "pass": true
+      },
+      "LDAR coverage 2": {
+        "recomputed": 100,
+        "reported": 100,
+        "pass": true
+      },
+      "LDAR rate 1": {
+        "recomputed": 10,
+        "reported": 10,
+        "pass": true
+      },
+      "LDAR rate 2": {
+        "recomputed": 8,
+        "reported": 8,
+        "pass": true
+      },
+      "normalized flow": {
+        "recomputed": 25820.630982,
+        "reported": 25820,
+        "pass": true
+      },
+      "normalized concentration": {
+        "recomputed": 123.931906,
+        "reported": 123.9,
+        "pass": true
+      },
+      "oxygen correction": {
+        "recomputed": 193.165468,
+        "reported": 193.2,
+        "pass": true
+      },
+      "case oxygen correction": {
+        "recomputed": 184.875244,
+        "reported": 184.9,
+        "pass": true
+      },
+      "raw mass rate": {
+        "recomputed": 6,
+        "reported": 6,
+        "pass": true
+      },
+      "valid mean": {
+        "recomputed": 160,
+        "reported": 160,
+        "pass": true
+      },
+      "data coverage 4h": {
+        "recomputed": 75,
+        "reported": 75,
+        "pass": true
+      },
+      "data coverage day": {
+        "recomputed": 75,
+        "reported": 75,
+        "pass": true
+      },
+      "decision coverage": {
+        "recomputed": 80,
+        "reported": 80,
+        "pass": true
+      },
+      "conformity rate": {
+        "recomputed": 80,
+        "reported": 80,
+        "pass": true
+      }
+    },
+    "hypothetical_decision_cases": 3
+  },
+  "structure": {
+    "paragraphs": 545,
+    "chapters": 3,
+    "units": 9,
+    "tables": 29,
+    "media": 8,
+    "toc_fields": 4,
+    "package": "Only document.xml changed, all tables and other package parts byte-preserved"
+  },
+  "publication_authorized": false,
+  "expert_approved": false
+}
