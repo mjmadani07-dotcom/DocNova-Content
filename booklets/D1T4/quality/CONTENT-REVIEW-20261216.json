@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "run_id": "D1T4-content-20261216",
+  "date": "2026-12-16",
+  "classification": "content-only editorial review; candidate for specialist review; not native Harness acceptance or publication authorization",
+  "harness": {
+    "version": "3.2.0",
+    "pack": "2.3",
+    "template": "1.0.1",
+    "head": "6dac7de324dc1540c10e8dc314a1f5dd621b85dc",
+    "doctor": "toolchain available; target fonts missing",
+    "native_start": "BLOCKED: KB inbox differs from catalogue (3 vs 110); pinned Word baseline is not user-selected attachment",
+    "scope_exception": "User explicitly requested attachment as baseline and excluded redesign, field updates, pagination and page-by-page review. No native gate receipt fabricated."
+  },
+  "input": {
+    "file": "D1T4-Word-Fields.docx",
+    "sha256": "954308858d71dab326b2f3ccf1ed3430f7ccdf131f8d2ac39dc43d819098cc25",
+    "originals": [
+      "شایستگی D1T4-2.docx",
+      "D1T4_فرم_استاندارد_ارزشیابی.docx",
+      "D1T4-saeedian.docx"
+    ],
+    "original_git_blob_hashes_verified": true
+  },
+  "output": {
+    "file": "D1T4-Content-Review-v2.docx",
+    "sha256": "b0c1c28df8b2489b0e9dea8ae75ed624144f78c47af8c87e62957aaf0bdca66e",
+    "git_blob": "316d5c73807030c7df19e31d6002e6177d6f2bd9",
+    "bytes": 449610,
+    "chapters": 3,
+    "knowledge_units": 7,
+    "tables": 42,
+    "figures": 4,
+    "only_zip_part_changed": "word/document.xml",
+    "edition": 2
+  },
+  "standards": {
+    "knowledge_units": 7,
+    "skills": 8,
+    "performance_indicators": 9,
+    "coverage": "All 7 unit titles and nine checklist indicators are present; reinforced job-specific software verification, compliance judgment and action deadlines. Standard competency introduction differs from detailed table; detailed table aligns with assessment and workgroup draft. Formal authority must resolve discrepancy; code/validity fields absent."
+  },
+  "knowledge_base": {
+    "screened_index": "KB-EVIDENCE-INDEX-v3.json (110 records; 12 D1T4 candidate leads)",
+    "selected": [
+      {
+        "id": "KB-009",
+        "locator": "Responsibilities, notes 1–4",
+        "application": "Unit 1: representative-led assessment, measurement and stakeholder feedback; Unit 4: independent compliance decision."
+      },
+      {
+        "id": "KB-006",
+        "locator": "Scope and responsibilities",
+        "application": "Unit 4: connect activity/product/service with applicable current legal obligations."
+      },
+      {
+        "id": "KB-061",
+        "locator": "Purpose, responsibilities, project planning and sample access",
+        "application": "Unit 2: pre-change review of environmental interactions, sampling and evidence."
+      }
+    ],
+    "limitations": "Historical site instructions are not current legal criteria; originals inspected, no forms, internal names or numerical historical limits reproduced."
+  },
+  "public_sources": [
+    "https://www.iso.org/news/2026/04/iso-14001-2026-published",
+    "https://www.epa.gov/ems/plan-initial-development-ems",
+    "https://www.epa.gov/ems/ems-under-iso-14001",
+    "https://www.epa.gov/ems/check-evaluating-parts-ems",
+    "https://www.epa.gov/ems/act-fixing-and-improving-ems",
+    "https://webstore.iec.ch/en/publication/24321",
+    "https://webstore.iec.ch/en/publication/4311"
+  ],
+  "workgroup_fidelity": {
+    "review": "Original draft and its 19 source tables examined; baseline retained verbatim except edition; restored HAZOP, expanded FTA/change analysis, reinforced activity and source evidence, exercise and job skills. Conceptual table mapping (zero-based): source 0->0, 1->3, 2->3, 3->35, 4->6, 5->4 and narrative, 6->3 and process narrative, 7->unit 3 intro, 8->8 and HAZOP text, 9->6/19, 10->36, 11->4/19, 12->3/32 and unit 3, 13->9/14 and scoring narrative, 14->14/19, 15->23/37/40, 16->25, 17->24/26 and fishbone figure, 18->26 and FTA/change text.",
+    "limitation": "Concept-level reconciliation; not native row/object reconciliation or a full independent review."
+  },
+  "checks": {
+    "content_coverage": "reviewed",
+    "scientific": "targeted current source verification; expert signoff pending",
+    "examples": "checked scoring products in tables 11, 13, 39, water balance, weighted score, water intensity, mass load, waste ratio and answers; all arithmetic checks pass",
+    "structure": "all baseline paragraphs retained in order except edition; all 42 tables identical; 4 figures retained; package integrity pass",
+    "editorial": "targeted edits and references; no internal narrative added to learner content",
+    "layout": "excluded by user; cached fields unchanged",
+    "native_gate": "not completed",
+    "publication_authorized": false
+  }
+}
