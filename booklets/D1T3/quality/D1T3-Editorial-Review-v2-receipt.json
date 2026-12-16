@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "code": "D1T3",
+  "date": "2026-12-16",
+  "scope": "User-directed content-only editorial revision of provided Word-Fields file; retain formatting, native fields, tables and images.",
+  "harness_version": "3.2.0",
+  "pack": "2.3",
+  "template": "1.0.1",
+  "input_sha256": "7eeedaa061d2f0f19a0889fac8c4218c83ea7b133b68e7b33847057e42d2f625",
+  "output": "booklets/D1T3/output/D1T3-Editorial-Review-v2.docx",
+  "sha256": "f59d342db87eca0de52b46be6fee556e02876280b849b5ad95ce1ae1d028c016",
+  "git_blob": "fa8562f70bf65be9de5ae1629b9c4a3547bdd2ba",
+  "checks": {
+    "doctor": "toolchain available; B Lotus and Times New Roman missing",
+    "inspect": {
+      "status": "REVISION_INPUT",
+      "chapters": 3,
+      "units": 9,
+      "tables": 29,
+      "media": 8,
+      "toc_fields": 4
+    },
+    "ooxml": "valid ZIP; only word/document.xml changed; 545 top-level paragraphs and 29 tables; field and drawing counts unchanged",
+    "standards": "both input standards retrieved and compared with coverage",
+    "draft": "workgroup manuscript retrieved and mapped by topic; no rewriting of baseline"
+  },
+  "revision": "Edition 2; targeted changes to practical legal literacy, monitoring, data validity, sulfur balance, source and evidence traceability, hypothetical conformity decision, and action follow-up.",
+  "status": "SCOPED_EDITORIAL_REVIEW_CANDIDATE",
+  "limitations": [
+    "Official latest legal text must be verified when applying standards; no certification of current legal currency.",
+    "Full sequential harness stages including independent reviews, regeneration, pagination, package and archive not executed: scope explicitly content-only; no independent reviewer was available.",
+    "Not an expert approval or permission to publish; no full page inspection."
+  ],
+  "publication_authorized": false
+}
