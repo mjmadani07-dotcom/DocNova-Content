@@ -1,0 +1,131 @@
+{
+  "run": "D1T1-20261217-SCOPED-R1",
+  "status": "scoped_content_revision_pending_expert_review_not_harness_handoff",
+  "harness_commit": "6dac7de324dc1540c10e8dc314a1f5dd621b85dc",
+  "content_start_commit": "961b38b1ff2e973f3ea05037d0137e820770ff18",
+  "input_attachment_sha256": "01e7e64c1f775eb61564a40ac37000007420ade8fc6c13f4cb5f1cdf7a8a51e2",
+  "input_standards_and_draft": {
+    "شایستگی D1T1-2.docx": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+    "D1T1-saeedian.docx": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+    "D1T1_فرم_استاندارد_ارزشیابی.docx": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36"
+  },
+  "artifact_path": "booklets/D1T1/output/D1T1-V1.2-Content-Review.docx",
+  "artifact_sha256": "a8428ef3a6843f666a4563e06fe31ab8088c494eb6e0f1409ef6e4f1ab3c6e94",
+  "scope": "User requested only necessary content corrections in supplied current Word; no search/comparison with registered earlier Word, no layout, index refresh, rendering or page review. Harness 3.2 requires full regeneration, independent unit reviews and render/package/archive; doctor attempted and failed (markdown_it unavailable). No formal stage or package pass asserted.",
+  "kb_review": [
+    {
+      "id": "KB-006",
+      "source": "SPGC-GEN-PR-HSE-ENV-005-REV01.doc",
+      "disposition": "Legal inventory and participation of relevant units; historical limits not current; covered in units 5–7."
+    },
+    {
+      "id": "KB-012",
+      "source": "SPGC-GEN-PR-HSE-ENV-011-REV01.doc",
+      "disposition": "Inspection follow-up and closure on evidence; units 4, 10, 11."
+    },
+    {
+      "id": "KB-022",
+      "source": "SPGC-GEN-WI-HSE-ENV-005-REV03.doc",
+      "disposition": "Monitoring roles, safe access and corrective actions; unit 10 updated."
+    },
+    {
+      "id": "KB-048",
+      "source": "SPGC-P03-WI-HSE-ENV-004-REV00.doc",
+      "disposition": "Overlaps KB-022; corroborates roles, reporting and follow-up; historical mandates excluded."
+    },
+    {
+      "id": "KB-061",
+      "source": "SPGC-P05-WI-HSE-ENV-005-REV00.docx",
+      "disposition": "Design and project environmental obligations; relevant to source review and treatment, not legal limits."
+    }
+  ],
+  "scope_alignment": {
+    "S01": [
+      "P91–175: impacts and load",
+      "P176–317: terminology and data units",
+      "P318–431: sources, pathways, receptors and safety",
+      "P432–556: map reading and version control"
+    ],
+    "S02": [
+      "P566–654: applicable requirements, permit and destination",
+      "P655–738: official sources and document validity",
+      "P739–815: change control and legal register"
+    ],
+    "S03": [
+      "P826–944: treatment and performance",
+      "P945–1026: comparison and decision rules",
+      "P1027–1150: sampling, validity and calibration",
+      "P1151–1264: evidence and follow-up"
+    ]
+  },
+  "assessment_mapping": {
+    "1": "P432–556 map source/routes/discharge",
+    "2": "P176–431 classification",
+    "3": "P91–175 and P318–431 impact",
+    "4": "P566–738 source, date and scope",
+    "5": "P566–654 and P777–815 categorization",
+    "6": "P739–815 change and legal register",
+    "7": "P1027–1150 sample QA",
+    "8": "P826–1026 performance and compliance",
+    "9": "P1151–1264 records and follow-up"
+  },
+  "calculations_checked": {
+    "load_A_B": [
+      14.4,
+      9
+    ],
+    "load_80x50": 4,
+    "independent_250x40": 10,
+    "unit_conversion_2400ug": 2.4,
+    "mixed_flow": {
+      "concentration_mg_L": 120,
+      "load_kg_day": 12
+    },
+    "removal_example": [
+      82,
+      80
+    ],
+    "removal_independent": [
+      76.6666667,
+      72
+    ],
+    "decision_intervals": [
+      [
+        62,
+        78
+      ],
+      [
+        87,
+        103
+      ],
+      [
+        102,
+        118
+      ]
+    ],
+    "valid_ratio_percent": 75,
+    "weighted_two": 62.5,
+    "weighted_three": 33.3333333,
+    "time_mean_three": 40
+  },
+  "public_refs": [
+    "https://www.ifc.org/content/dam/ifc/doc/2000/2007-natural-gas-processing-ehs-guidelines-en.pdf",
+    "https://www.epa.gov/compliance/compliance-inspection-manual-national-pollutant-discharge-elimination-system",
+    "https://www.epa.gov/sites/default/files/2017-07/documents/wastewater_sampling306_af.r4.pdf",
+    "https://ilac.org/publications-and-resources/ilac-guidance-series/",
+    "https://hoghogh.ai/circulars/c-b8638e8d",
+    "https://hoghogh.ai/circulars/c-74feff89"
+  ],
+  "gate_status": {
+    "standard_alignment": "11 units and 9 indicators mapped; scoped check, not formal pass",
+    "workgroup_fidelity": "draft compared by sampled topical passages and outline; no rewriting; full omission/independent audit outstanding",
+    "KB": "five candidate originals retrieved and relevant text read; no internal historical limits or local mandatory rules imported",
+    "scientific": "targeted fixes and source checks (legal copies not independently confirmed from official gazette)",
+    "educational": "targeted exercises/answers and units amended",
+    "calculations": "listed examples recomputed; not exhaustive independent review",
+    "editorial": "localized modifications; no full independent review",
+    "word_visual": "excluded by user"
+  },
+  "validation": "DOCX ZIP passes CRC and python-docx opens; same 1313 top-level paragraphs, 32 tables, 8 drawings, 190 field instructions, 384 field markers; all package parts except word/document.xml byte-identical; rPr and pPr counts same. No pagination claim.",
+  "residual_risk": "Legal applicability, current official text, completeness of all original objects, independent review and expert approval outstanding."
+}
