@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "booklet_code": "D1T2",
+  "artifact": "booklets/D1T2/output/D1T2-Content-Review-v6.docx",
+  "artifact_sha256": "b345ec4c299e11d410586b28820ce6cd5d81d5a806faa0b2d0e7a59bc0bfecc2",
+  "artifact_git_blob_sha": "af3b901117f26a872800f1a2f9b84d2117d2b426",
+  "artifact_size_bytes": 195335,
+  "editorial_base": "user-supplied v5",
+  "workgroup_basis": "original committee draft",
+  "harness": {
+    "version": "3.2.0",
+    "revision": "6dac7de324dc1540c10e8dc314a1f5dd621b85dc",
+    "run": "D1T2-20261216-R3",
+    "sealed_stages": [
+      "standards",
+      "kb0",
+      "pd0",
+      "import",
+      "bind"
+    ],
+    "formal_unit_review_and_reconciliation": "not completed",
+    "publication_authorized": false
+  },
+  "content_review": {
+    "knowledge_units": 8,
+    "kb_catalog_entries": 110,
+    "kb_documents_read_and_used": 2,
+    "public_research_notes": 11,
+    "changes": [
+      "Industrial supervision and follow-up evidence",
+      "Wet/dry mass conversion worked example",
+      "Explicit hypothetical three-way decision rule",
+      "Relative percent difference in duplicate sampling",
+      "Precise training terminology and source attribution"
+    ],
+    "verified_calculations": "training examples only: dry basis 40/0.8 = 50; uncertainty intervals 70–90, 85–105, 110–130; duplicate relative difference 20/50 × 100 = 40%; integrated case ratios 0.7 and 1.4",
+    "regulatory_scope": "Teach identification, interpretation and application rather than current mutable numerical requirements. Actual compliance requires current applicable official requirements.",
+    "format": "Existing Word template; 21 tables, 2 images; no redesign or rendering per user direction."
+  },
+  "status": "content-review candidate for expert assessment; not formal Harness acceptance or expert approval",
+  "expert_approval": "pending"
+}
