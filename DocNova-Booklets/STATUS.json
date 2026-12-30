@@ -14,10 +14,10 @@
     },
     "D1T2": {
       "inputs_verified": 4,
-      "status": "ready_for_production",
-      "latest_output": null,
-      "latest_output_sha256": null,
-      "latest_output_spgc_historical_match": null
+      "status": "latest_revised_file_available",
+      "latest_output": "D1T2/output/D1T2-Final-v01.docx",
+      "latest_output_sha256": "271dfc10b39e4ca5e41557b074819e3b2299c79248485cbff5755582d86ac3e8",
+      "latest_output_spgc_historical_match": false
     },
     "D1T3": {
       "inputs_verified": 4,
