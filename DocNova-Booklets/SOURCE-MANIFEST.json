@@ -1,0 +1,619 @@
+{
+  "schema_version": 2,
+  "source_repository": "https://github.com/mjmadani07-dotcom/DocNova-Content",
+  "source_commit": "0a99cd6615cf70d2170b97802f9f6d1f9b6829c9",
+  "input_roles": {
+    "01-Content-Base": "Original author manuscript: primary content reference",
+    "02-Format-and-Research-Base": "Reviewed manuscript: common structure, exercises, and supplementary research",
+    "03-Competency-Standard": "Competency standard",
+    "04-Assessment-Standard": "Assessment standard"
+  },
+  "files": [
+    {
+      "booklet": "D1T1",
+      "role": "01-Content-Base",
+      "original_name": "D1T1-saeedian.docx",
+      "repository_path": "booklets/D1T1/inputs/D1T1-saeedian.docx",
+      "local_name": "D1T1-01-Content-Base.docx",
+      "sha256": "d8b7623077df78773fa4b5d572c2757ff4613a4b8fb340eacafff080a29ca262",
+      "mirror_path": "D1T1/inputs/D1T1-01-Content-Base.docx",
+      "bytes": 1680425
+    },
+    {
+      "booklet": "D1T1",
+      "role": "04-Assessment-Standard",
+      "original_name": "D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D1T1/inputs/D1T1_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D1T1-04-Assessment-Standard.docx",
+      "sha256": "88238e81860ac8421868ae85f0e0b61da4e27be63ab4eaecc744c89f6ebbda36",
+      "mirror_path": "D1T1/inputs/D1T1-04-Assessment-Standard.docx",
+      "bytes": 135857
+    },
+    {
+      "booklet": "D1T1",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D1T1-2.docx",
+      "repository_path": "booklets/D1T1/inputs/شایستگی D1T1-2.docx",
+      "local_name": "D1T1-03-Competency-Standard.docx",
+      "sha256": "e34e36a021470cef549ab71b3a5137501c6b14e1b31247e7fb0bf834a950d0d6",
+      "mirror_path": "D1T1/inputs/D1T1-03-Competency-Standard.docx",
+      "bytes": 142676
+    },
+    {
+      "booklet": "D1T2",
+      "role": "01-Content-Base",
+      "original_name": "D1T2.eshtad.docx",
+      "repository_path": "booklets/D1T2/inputs/D1T2.eshtad.docx",
+      "local_name": "D1T2-01-Content-Base.docx",
+      "sha256": "9ac1a2e968b569616b38bcf37860529743b322483672fa4f820f145b0010e4a8",
+      "mirror_path": "D1T2/inputs/D1T2-01-Content-Base.docx",
+      "bytes": 133326
+    },
+    {
+      "booklet": "D1T2",
+      "role": "04-Assessment-Standard",
+      "original_name": "D1T2_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D1T2/inputs/D1T2_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D1T2-04-Assessment-Standard.docx",
+      "sha256": "a9dc82cd1a095dee38c31d72c3c2d964b2e2749d8f31586b806b490ab14813c1",
+      "mirror_path": "D1T2/inputs/D1T2-04-Assessment-Standard.docx",
+      "bytes": 135855
+    },
+    {
+      "booklet": "D1T2",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D1T2-2.docx",
+      "repository_path": "booklets/D1T2/inputs/شایستگی D1T2-2.docx",
+      "local_name": "D1T2-03-Competency-Standard.docx",
+      "sha256": "c866c4dc255aceb13830f6d4944984054b04a571f7fae534172b441191d10ed8",
+      "mirror_path": "D1T2/inputs/D1T2-03-Competency-Standard.docx",
+      "bytes": 141286
+    },
+    {
+      "booklet": "D1T3",
+      "role": "04-Assessment-Standard",
+      "original_name": "D1T3_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D1T3/inputs/D1T3_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D1T3-04-Assessment-Standard.docx",
+      "sha256": "786c9b731646daab862cbbdac215125da344a31e3d9dbeb4dc78d5c6fe735c20",
+      "mirror_path": "D1T3/inputs/D1T3-04-Assessment-Standard.docx",
+      "bytes": 135764
+    },
+    {
+      "booklet": "D1T3",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D1T3-2.docx",
+      "repository_path": "booklets/D1T3/inputs/شایستگی D1T3-2.docx",
+      "local_name": "D1T3-03-Competency-Standard.docx",
+      "sha256": "bc00d2d8d7c165f2bab0ce9fa3e4c67a18f216a9fdaeb660b8cc46ce9c4bb196",
+      "mirror_path": "D1T3/inputs/D1T3-03-Competency-Standard.docx",
+      "bytes": 141123
+    },
+    {
+      "booklet": "D1T3",
+      "role": "01-Content-Base",
+      "original_name": "پیش نویس کتاب آلودگی هوا.docx",
+      "repository_path": "booklets/D1T3/inputs/پیش نویس کتاب آلودگی هوا.docx",
+      "local_name": "D1T3-01-Content-Base.docx",
+      "sha256": "e06c271e36f98e593e774b9cba81a6f1eb6eecfc4ee69d7175e29e6b50d40f3b",
+      "mirror_path": "D1T3/inputs/D1T3-01-Content-Base.docx",
+      "bytes": 1640029
+    },
+    {
+      "booklet": "D1T4",
+      "role": "01-Content-Base",
+      "original_name": "D1T4-saeedian.docx",
+      "repository_path": "booklets/D1T4/inputs/D1T4-saeedian.docx",
+      "local_name": "D1T4-01-Content-Base.docx",
+      "sha256": "d0e7f16abcb1088f684c1f0895d28843e7cd2661550118f6d11a41434d3460a8",
+      "mirror_path": "D1T4/inputs/D1T4-01-Content-Base.docx",
+      "bytes": 609411
+    },
+    {
+      "booklet": "D1T4",
+      "role": "04-Assessment-Standard",
+      "original_name": "D1T4_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D1T4/inputs/D1T4_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D1T4-04-Assessment-Standard.docx",
+      "sha256": "abdc65bf44900b969e22b4dbf72a61eced9106e204cc49353dbe01f55c2d1871",
+      "mirror_path": "D1T4/inputs/D1T4-04-Assessment-Standard.docx",
+      "bytes": 135747
+    },
+    {
+      "booklet": "D1T4",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D1T4-2.docx",
+      "repository_path": "booklets/D1T4/inputs/شایستگی D1T4-2.docx",
+      "local_name": "D1T4-03-Competency-Standard.docx",
+      "sha256": "053060a14eb5acecf94760dadac67f34bb418c9bee07c5eca795748381ec9362",
+      "mirror_path": "D1T4/inputs/D1T4-03-Competency-Standard.docx",
+      "bytes": 141462
+    },
+    {
+      "booklet": "D1T5",
+      "role": "01-Content-Base",
+      "original_name": "D1T5.hemati.docx",
+      "repository_path": "booklets/D1T5/inputs/D1T5.hemati.docx",
+      "local_name": "D1T5-01-Content-Base.docx",
+      "sha256": "82f50e049d58ead631f13caaaa54bb79730e1d9b774deb63a5902a015e71a455",
+      "mirror_path": "D1T5/inputs/D1T5-01-Content-Base.docx",
+      "bytes": 886139
+    },
+    {
+      "booklet": "D1T5",
+      "role": "04-Assessment-Standard",
+      "original_name": "D1T5_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D1T5/inputs/D1T5_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D1T5-04-Assessment-Standard.docx",
+      "sha256": "77ab8ad90f96e2147b03c9ebe6aae7d2f8835fbdaec736ba2d5554f900891358",
+      "mirror_path": "D1T5/inputs/D1T5-04-Assessment-Standard.docx",
+      "bytes": 135786
+    },
+    {
+      "booklet": "D1T5",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D1T5-2.docx",
+      "repository_path": "booklets/D1T5/inputs/شایستگی D1T5-2.docx",
+      "local_name": "D1T5-03-Competency-Standard.docx",
+      "sha256": "4859d247d8612d1127cf276c8420c507a4b9c9d7507035f4baa81f91af8217e6",
+      "mirror_path": "D1T5/inputs/D1T5-03-Competency-Standard.docx",
+      "bytes": 141822
+    },
+    {
+      "booklet": "D2T1",
+      "role": "01-Content-Base",
+      "original_name": "D2T1.hemati.docx",
+      "repository_path": "booklets/D2T1/inputs/D2T1.hemati.docx",
+      "local_name": "D2T1-01-Content-Base.docx",
+      "sha256": "29c7dd13bf3d5351e70b779a0beb025a6057add98106aac7bd2616b41435c641",
+      "mirror_path": "D2T1/inputs/D2T1-01-Content-Base.docx",
+      "bytes": 239355
+    },
+    {
+      "booklet": "D2T1",
+      "role": "04-Assessment-Standard",
+      "original_name": "D2T1_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D2T1/inputs/D2T1_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D2T1-04-Assessment-Standard.docx",
+      "sha256": "e58b108da0d6f3c0c38762348dd08bcebfedd54d235900f8010234bcee79aec8",
+      "mirror_path": "D2T1/inputs/D2T1-04-Assessment-Standard.docx",
+      "bytes": 135788
+    },
+    {
+      "booklet": "D2T1",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D2T1docx.docx",
+      "repository_path": "booklets/D2T1/inputs/شایستگی D2T1docx.docx",
+      "local_name": "D2T1-03-Competency-Standard.docx",
+      "sha256": "90b3028bb6fb9a74e9c34de79f64116dbccba85e1bedaeb6c9733edc6e314574",
+      "mirror_path": "D2T1/inputs/D2T1-03-Competency-Standard.docx",
+      "bytes": 140791
+    },
+    {
+      "booklet": "D2T2",
+      "role": "01-Content-Base",
+      "original_name": "D2T2-review-2.2.docx",
+      "repository_path": "booklets/D2T2/inputs/D2T2-review-2.2.docx",
+      "local_name": "D2T2-01-Content-Base.docx",
+      "sha256": "d651718a03c3855b268eea66d18a944c017681b2e23dd0d73ec0a5e04c23b4e7",
+      "mirror_path": "D2T2/inputs/D2T2-01-Content-Base.docx",
+      "bytes": 156142
+    },
+    {
+      "booklet": "D2T2",
+      "role": "04-Assessment-Standard",
+      "original_name": "D2T2_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D2T2/inputs/D2T2_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D2T2-04-Assessment-Standard.docx",
+      "sha256": "33483d3c81d8baa58f84094f9859412d00bf52311917ac2192498055afdaedb5",
+      "mirror_path": "D2T2/inputs/D2T2-04-Assessment-Standard.docx",
+      "bytes": 136257
+    },
+    {
+      "booklet": "D2T2",
+      "role": "03-Competency-Standard",
+      "original_name": "D2T2_فرم_استاندارد_شایستگی.docx",
+      "repository_path": "booklets/D2T2/inputs/D2T2_فرم_استاندارد_شایستگی.docx",
+      "local_name": "D2T2-03-Competency-Standard.docx",
+      "sha256": "fca4ca537eec2ef020e7d783f9c7a51d625fee0a217530b10a230f0763c292ca",
+      "mirror_path": "D2T2/inputs/D2T2-03-Competency-Standard.docx",
+      "bytes": 141032
+    },
+    {
+      "booklet": "D2T3",
+      "role": "01-Content-Base",
+      "original_name": "D2T3.haghgoo.docx",
+      "repository_path": "booklets/D2T3/inputs/D2T3.haghgoo.docx",
+      "local_name": "D2T3-01-Content-Base.docx",
+      "sha256": "4f22fa6fd24bfabc717a7fe984788951f362a0c7ba86fc61086c174bf52ee1ab",
+      "mirror_path": "D2T3/inputs/D2T3-01-Content-Base.docx",
+      "bytes": 1504755
+    },
+    {
+      "booklet": "D2T3",
+      "role": "04-Assessment-Standard",
+      "original_name": "D2T3_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D2T3/inputs/D2T3_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D2T3-04-Assessment-Standard.docx",
+      "sha256": "27b29027fd351a87402f9ed8f68e84844f4ee4b4234c7b05dd285c99c1d116c3",
+      "mirror_path": "D2T3/inputs/D2T3-04-Assessment-Standard.docx",
+      "bytes": 135761
+    },
+    {
+      "booklet": "D2T3",
+      "role": "03-Competency-Standard",
+      "original_name": "شایستگی D2T3-1.docx",
+      "repository_path": "booklets/D2T3/inputs/شایستگی D2T3-1.docx",
+      "local_name": "D2T3-03-Competency-Standard.docx",
+      "sha256": "4d5e835a65bad4300269df80f7a9e15948ec48bf20bd775d4c4612cf4427858e",
+      "mirror_path": "D2T3/inputs/D2T3-03-Competency-Standard.docx",
+      "bytes": 141023
+    },
+    {
+      "booklet": "D2T4",
+      "role": "01-Content-Base",
+      "original_name": "D2T4.tahernezhad.docx",
+      "repository_path": "booklets/D2T4/inputs/D2T4.tahernezhad.docx",
+      "local_name": "D2T4-01-Content-Base.docx",
+      "sha256": "34f4e614fabcac1d1f7061d9c3c299da8e4fa41f957bedfc5b47f09126a2382e",
+      "mirror_path": "D2T4/inputs/D2T4-01-Content-Base.docx",
+      "bytes": 720820
+    },
+    {
+      "booklet": "D2T4",
+      "role": "04-Assessment-Standard",
+      "original_name": "D2T4_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D2T4/inputs/D2T4_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D2T4-04-Assessment-Standard.docx",
+      "sha256": "fc2438f3de0b9dd8d4630735b7979c209216294591f4890d43f68e90b03abd7f",
+      "mirror_path": "D2T4/inputs/D2T4-04-Assessment-Standard.docx",
+      "bytes": 135970
+    },
+    {
+      "booklet": "D2T4",
+      "role": "03-Competency-Standard",
+      "original_name": "D2T۴_فرم_استاندارد_شایستگی.docx",
+      "repository_path": "booklets/D2T4/inputs/D2T۴_فرم_استاندارد_شایستگی.docx",
+      "local_name": "D2T4-03-Competency-Standard.docx",
+      "sha256": "32c829e6746a2a7bd80f18da4afeed4d82fc114e389a90293739159786879239",
+      "mirror_path": "D2T4/inputs/D2T4-03-Competency-Standard.docx",
+      "bytes": 137709
+    },
+    {
+      "booklet": "D3T1",
+      "role": "01-Content-Base",
+      "original_name": "D3T1-madani.docx",
+      "repository_path": "booklets/D3T1/inputs/D3T1-madani.docx",
+      "local_name": "D3T1-01-Content-Base.docx",
+      "sha256": "89b2c1034a3350a63f83d1b8b76c866668f6ec3a5a93871a40eaa4211b56fbe0",
+      "mirror_path": "D3T1/inputs/D3T1-01-Content-Base.docx",
+      "bytes": 841054
+    },
+    {
+      "booklet": "D3T1",
+      "role": "04-Assessment-Standard",
+      "original_name": "D3T1_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D3T1/inputs/D3T1_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D3T1-04-Assessment-Standard.docx",
+      "sha256": "f17ea41cd8c646bc400bbd27207bbaf4e602efe9f7ce984d53d37f6ef8368b8c",
+      "mirror_path": "D3T1/inputs/D3T1-04-Assessment-Standard.docx",
+      "bytes": 136312
+    },
+    {
+      "booklet": "D3T1",
+      "role": "03-Competency-Standard",
+      "original_name": "D3T1_فرم_استاندارد_شایستگی.docx",
+      "repository_path": "booklets/D3T1/inputs/D3T1_فرم_استاندارد_شایستگی.docx",
+      "local_name": "D3T1-03-Competency-Standard.docx",
+      "sha256": "701dfd807946ac27fa6e739e39f8aa4ba61650748b2d36ec956b8f1552264251",
+      "mirror_path": "D3T1/inputs/D3T1-03-Competency-Standard.docx",
+      "bytes": 141122
+    },
+    {
+      "booklet": "D3T3",
+      "role": "01-Content-Base",
+      "original_name": "D3T3-tahernezhad.docx",
+      "repository_path": "booklets/D3T3/inputs/D3T3-tahernezhad.docx",
+      "local_name": "D3T3-01-Content-Base.docx",
+      "sha256": "1c40b6b2a0e5d41d67c0df63a9c91aeb59823058dd8ab042ded0657867bcd33f",
+      "mirror_path": "D3T3/inputs/D3T3-01-Content-Base.docx",
+      "bytes": 8668590
+    },
+    {
+      "booklet": "D3T3",
+      "role": "04-Assessment-Standard",
+      "original_name": "D3T3_فرم_استاندارد_ارزشیابی.docx",
+      "repository_path": "booklets/D3T3/inputs/D3T3_فرم_استاندارد_ارزشیابی.docx",
+      "local_name": "D3T3-04-Assessment-Standard.docx",
+      "sha256": "fc5cdad7645cb6bbfb3af2adf0f751613ab81444bc1071c9d3588ab307f01cc4",
+      "mirror_path": "D3T3/inputs/D3T3-04-Assessment-Standard.docx",
+      "bytes": 135919
+    },
+    {
+      "booklet": "D3T3",
+      "role": "03-Competency-Standard",
+      "original_name": "D3T3_فرم_استاندارد_شایستگی.docx",
+      "repository_path": "booklets/D3T3/inputs/D3T3_فرم_استاندارد_شایستگی.docx",
+      "local_name": "D3T3-03-Competency-Standard.docx",
+      "sha256": "5b038d50f567cea70c1e52defab1919c2e77d43052dba9c0ee2895c5a5235f9e",
+      "mirror_path": "D3T3/inputs/D3T3-03-Competency-Standard.docx",
+      "bytes": 140553
+    },
+    {
+      "booklet": "D1T1",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D1T1-V1.2-Content-Review.docx",
+      "repository_path": "booklets/D1T1/output/D1T1-V1.2-Content-Review.docx",
+      "local_name": "D1T1-02-Format-and-Research-Base.docx",
+      "sha256": "a8428ef3a6843f666a4563e06fe31ab8088c494eb6e0f1409ef6e4f1ab3c6e94",
+      "mirror_path": "D1T1/inputs/D1T1-02-Format-and-Research-Base.docx",
+      "bytes": 530696
+    },
+    {
+      "booklet": "D1T2",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D1T2-Content-Review-v6.docx",
+      "repository_path": "booklets/D1T2/output/D1T2-Content-Review-v6.docx",
+      "local_name": "D1T2-02-Format-and-Research-Base.docx",
+      "sha256": "b345ec4c299e11d410586b28820ce6cd5d81d5a806faa0b2d0e7a59bc0bfecc2",
+      "mirror_path": "D1T2/inputs/D1T2-02-Format-and-Research-Base.docx",
+      "bytes": 195335
+    },
+    {
+      "booklet": "D1T3",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D1T3-Content-Review-v3.docx",
+      "repository_path": "booklets/D1T3/output/D1T3-Content-Review-v3.docx",
+      "local_name": "D1T3-02-Format-and-Research-Base.docx",
+      "sha256": "df4a60e0526b0e27ce524b2ddb712c4f2792c2daeb4374df5cba75896dbb3387",
+      "mirror_path": "D1T3/inputs/D1T3-02-Format-and-Research-Base.docx",
+      "bytes": 630646
+    },
+    {
+      "booklet": "D1T4",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D1T4-Content-Review-v2.docx",
+      "repository_path": "booklets/D1T4/output/D1T4-Content-Review-v2.docx",
+      "local_name": "D1T4-02-Format-and-Research-Base.docx",
+      "sha256": "b0c1c28df8b2489b0e9dea8ae75ed624144f78c47af8c87e62957aaf0bdca66e",
+      "mirror_path": "D1T4/inputs/D1T4-02-Format-and-Research-Base.docx",
+      "bytes": 449610
+    },
+    {
+      "booklet": "D1T5",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D1T5-Content-Review-v1.1.docx",
+      "repository_path": "booklets/D1T5/output/D1T5-Content-Review-v1.1.docx",
+      "local_name": "D1T5-02-Format-and-Research-Base.docx",
+      "sha256": "6ff101a27e4c79a381e2d5614b57278d081d8d2a842d81418ca41eb807488942",
+      "mirror_path": "D1T5/inputs/D1T5-02-Format-and-Research-Base.docx",
+      "bytes": 729935
+    },
+    {
+      "booklet": "D2T1",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D2T1-V2.1-Content-Review.docx",
+      "repository_path": "booklets/D2T1/output/D2T1-V2.1-Content-Review.docx",
+      "local_name": "D2T1-02-Format-and-Research-Base.docx",
+      "sha256": "93705f296a1893afe11a9fdc405cf0f1ea18e8c83797fbee8a967266165a0a6a",
+      "mirror_path": "D2T1/inputs/D2T1-02-Format-and-Research-Base.docx",
+      "bytes": 272497
+    },
+    {
+      "booklet": "D2T2",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D2T2-V4.1-Content-Review.docx",
+      "repository_path": "booklets/D2T2/output/D2T2-V4.1-Content-Review.docx",
+      "local_name": "D2T2-02-Format-and-Research-Base.docx",
+      "sha256": "ad4329014b09455d059ce4cd83ed36cce5ebab322e4546fa3c3dcbc76182910f",
+      "mirror_path": "D2T2/inputs/D2T2-02-Format-and-Research-Base.docx",
+      "bytes": 169524
+    },
+    {
+      "booklet": "D2T3",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D2T3-V2.3-Content-Review.docx",
+      "repository_path": "booklets/D2T3/output/D2T3-V2.3-Content-Review.docx",
+      "local_name": "D2T3-02-Format-and-Research-Base.docx",
+      "sha256": "8d75f0aab443971a396087ab051a35b1f3cc69b64a12b1a86254d5e8b2e3cd84",
+      "mirror_path": "D2T3/inputs/D2T3-02-Format-and-Research-Base.docx",
+      "bytes": 1066055
+    },
+    {
+      "booklet": "D2T4",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D2T4-Content-Review-v3.docx",
+      "repository_path": "booklets/D2T4/output/D2T4-Content-Review-v3.docx",
+      "local_name": "D2T4-02-Format-and-Research-Base.docx",
+      "sha256": "f4ce5fca8f0a8f4718483f174127612a0059328f42500eb62e1170fe6ec90c27",
+      "mirror_path": "D2T4/inputs/D2T4-02-Format-and-Research-Base.docx",
+      "bytes": 203690
+    },
+    {
+      "booklet": "D3T1",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D3T1-V3.1-Content-Review.docx",
+      "repository_path": "booklets/D3T1/output/D3T1-V3.1-Content-Review.docx",
+      "local_name": "D3T1-02-Format-and-Research-Base.docx",
+      "sha256": "395899dbb7e39579685ae077a174808ac4f98cf29be0c62dcc501d5e36b73cc3",
+      "mirror_path": "D3T1/inputs/D3T1-02-Format-and-Research-Base.docx",
+      "bytes": 342443
+    },
+    {
+      "booklet": "D3T3",
+      "role": "02-Format-and-Research-Base",
+      "original_name": "D3T3-V2.1-Content-Review.docx",
+      "repository_path": "booklets/D3T3/output/D3T3-V2.1-Content-Review.docx",
+      "local_name": "D3T3-02-Format-and-Research-Base.docx",
+      "sha256": "a7eec65b95c44e3c46447df9c3edd55f32e93433022f473e761ed87d05c18c22",
+      "mirror_path": "D3T3/inputs/D3T3-02-Format-and-Research-Base.docx",
+      "bytes": 899265
+    }
+  ],
+  "output_naming": "D#T#-Final-vNN.docx; preserve previous versions",
+  "previous_output": {
+    "booklet": "D1T4",
+    "original_name": "D1T4-Final-v4.docx",
+    "local_name": "D1T4-Final-v04.docx",
+    "sha256": "a07776e188eba094195e150ecdd3415c64d45be3ee8d3641d61cdf2b937d07b3"
+  },
+  "source_verification": "All 44 original repository files match the SHA-256 values in the SPGC source manifest recorded 2026-12-29. No live SPGC comparison performed.",
+  "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
+  "outputs": [
+    {
+      "path": "D1T3/output/D1T3-Final-v04.docx",
+      "sha256": "dd5556faf881a8d6e5d1dfc0d53227d4f2604cd276c16d1706bb851599e1969f",
+      "bytes": 668761,
+      "booklet": "D1T3",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T3/output/D1T3-Final-v05.docx",
+      "sha256": "769408a0dcbda3496390097ab58e19d2f28ff3103040b8ff8f10a09199130677",
+      "bytes": 912440,
+      "booklet": "D1T3",
+      "version": 5,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v05.docx",
+      "sha256": "74a061fc7a46ca8ea0aa1e092b909c47194687fdaaaeecc5bdb5ac8421f0aaa2",
+      "bytes": 422441,
+      "booklet": "D1T4",
+      "version": 5,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v06.docx",
+      "sha256": "669f021e3faed206cbf0492e3216a3cc5fc6826a04a7d8eee56717c7948f7150",
+      "bytes": 424299,
+      "booklet": "D1T4",
+      "version": 6,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v07.docx",
+      "sha256": "5d61c8d9fbe96eb2afb8e526c916f78ac9d8af6aee7bb141eb82ea486f126913",
+      "bytes": 424299,
+      "booklet": "D1T4",
+      "version": 7,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v08.docx",
+      "sha256": "cfa4a7f2f26f7167856a13b00fce72a697b46b49afd2fdff25d4ebce168f2ae5",
+      "bytes": 424788,
+      "booklet": "D1T4",
+      "version": 8,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v04.docx",
+      "sha256": "a07776e188eba094195e150ecdd3415c64d45be3ee8d3641d61cdf2b937d07b3",
+      "bytes": 418177,
+      "booklet": "D1T4",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T5/output/D1T5-Final-v01.docx",
+      "sha256": "63046aabd66f835ebb1a3d4af5716f2dff3f6405f046a7850c8c7e6cf434a234",
+      "bytes": 801033,
+      "booklet": "D1T5",
+      "version": 1,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D1T5/output/D1T5-Final-v02.docx",
+      "sha256": "ee2c0b7e1cd01ccaaa360cec58bc4f67fa175491b28e997939eddb3c6dbd85fd",
+      "bytes": 804734,
+      "booklet": "D1T5",
+      "version": 2,
+      "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D1T5/output/D1T5-Final-v03.docx",
+      "sha256": "f6f46792985c9229b4cfdb4196624317dc48b7bfb5b96c36eb16acf64fa4fa25",
+      "bytes": 805159,
+      "booklet": "D1T5",
+      "version": 3,
+      "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D2T4/output/D2T4-Final-v01.docx",
+      "sha256": "7f5a9fc36f666c4e47c9ba844329d9404154c6755a53df9a2c49341b5418fd82",
+      "bytes": 556932,
+      "booklet": "D2T4",
+      "version": 1,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D2T4/output/D2T4-Final-v02.docx",
+      "sha256": "c6da66a2704b170a8cabe04eb406b15db9b3b35e235f0aef63194e972c32f17b",
+      "bytes": 605181,
+      "booklet": "D2T4",
+      "version": 2,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D2T4/output/D2T4-Final-v03.docx",
+      "sha256": "23bf8f3e0b9b5eb3eedab3828c04c8a6e7016f06bfec01a1413bd760bad442b1",
+      "bytes": 609898,
+      "booklet": "D2T4",
+      "version": 3,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D3T3/output/D3T3-Final-v03.docx",
+      "sha256": "8325f5030b1ab10f4e7cbcb155d002bfec55e3c92dbbfb191a3f7e4d2be9c6f5",
+      "bytes": 952441,
+      "booklet": "D3T3",
+      "version": 3,
+      "spgc_match_verified_by_historical_receipt": true
+    },
+    {
+      "path": "D3T3/output/D3T3-Final-v04.docx",
+      "sha256": "83731e8001cdf069fc31c3d4349c593d199244cb395cec9e0ee24711d0e93f7c",
+      "bytes": 937002,
+      "booklet": "D3T3",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D3T3/output/D3T3-Final-v05.docx",
+      "sha256": "12f9abf3cfecdd3593da5e12125c0318b3f3445793876fdd55e47caa9c3a68e1",
+      "bytes": 941591,
+      "booklet": "D3T3",
+      "version": 5,
+      "spgc_match_verified_by_historical_receipt": true
+    }
+  ],
+  "prompts": [
+    {
+      "path": "DocNova-Master-Prompt-v2.0.md",
+      "sha256": "0377188a4406d73376def1a6c5fe3361eef13be0b421efd9c206cca36abdfb23",
+      "bytes": 34461
+    },
+    {
+      "path": "DocNova-Master-Prompt-v2.1.md",
+      "sha256": "23bbd73fb505bc9815232d05f90b2937ccb770cc925ea2af8ccf913325615223",
+      "bytes": 41532
+    },
+    {
+      "path": "DocNova-Master-Prompt-v2.2.md",
+      "sha256": "190c2d63920edd87382a501e1b30eb013466e861cd86f515fff49c13af4a2c01",
+      "bytes": 42093
+    },
+    {
+      "path": "DocNova-Master-Prompt-v2.3.md",
+      "sha256": "4d26641c7acef5755d5f9dac934971a25d2f2703527aac322582bfe7a71bda64",
+      "bytes": 50782
+    },
+    {
+      "path": "DocNova-Master-Prompt-v2.4.md",
+      "sha256": "2177e2078a0f8f40063e88e840f5d14c7a2427f6de36dfb99918bcee272604a9",
+      "bytes": 65933
+    }
+  ]
+}

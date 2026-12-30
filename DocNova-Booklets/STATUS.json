@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
+  "as_of": "2026-12-30",
+  "input_count": 44,
+  "scope": "Master Prompt workflow only; independent of legacy harness and SPGC connectivity.",
+  "booklets": {
+    "D1T1": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D1T2": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D1T3": {
+      "inputs_verified": 4,
+      "status": "latest_revised_file_available",
+      "latest_output": "D1T3/output/D1T3-Final-v05.docx",
+      "latest_output_sha256": "769408a0dcbda3496390097ab58e19d2f28ff3103040b8ff8f10a09199130677",
+      "latest_output_spgc_historical_match": true
+    },
+    "D1T4": {
+      "inputs_verified": 4,
+      "status": "latest_revised_file_available",
+      "latest_output": "D1T4/output/D1T4-Final-v08.docx",
+      "latest_output_sha256": "cfa4a7f2f26f7167856a13b00fce72a697b46b49afd2fdff25d4ebce168f2ae5",
+      "latest_output_spgc_historical_match": true
+    },
+    "D1T5": {
+      "inputs_verified": 4,
+      "status": "latest_revised_file_available",
+      "latest_output": "D1T5/output/D1T5-Final-v03.docx",
+      "latest_output_sha256": "f6f46792985c9229b4cfdb4196624317dc48b7bfb5b96c36eb16acf64fa4fa25",
+      "latest_output_spgc_historical_match": false
+    },
+    "D2T1": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D2T2": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D2T3": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D2T4": {
+      "inputs_verified": 4,
+      "status": "latest_revised_file_available",
+      "latest_output": "D2T4/output/D2T4-Final-v03.docx",
+      "latest_output_sha256": "23bf8f3e0b9b5eb3eedab3828c04c8a6e7016f06bfec01a1413bd760bad442b1",
+      "latest_output_spgc_historical_match": true
+    },
+    "D3T1": {
+      "inputs_verified": 4,
+      "status": "ready_for_production",
+      "latest_output": null,
+      "latest_output_sha256": null,
+      "latest_output_spgc_historical_match": null
+    },
+    "D3T3": {
+      "inputs_verified": 4,
+      "status": "latest_revised_file_available",
+      "latest_output": "D3T3/output/D3T3-Final-v05.docx",
+      "latest_output_sha256": "12f9abf3cfecdd3593da5e12125c0318b3f3445793876fdd55e47caa9c3a68e1",
+      "latest_output_spgc_historical_match": true
+    }
+  }
+}
