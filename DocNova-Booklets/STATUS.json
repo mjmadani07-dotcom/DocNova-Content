@@ -8,8 +8,8 @@
     "D1T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T1/output/D1T1-Final-v01.docx",
-      "latest_output_sha256": "41a134ca5010d507d4e61abb44491d20016df4bae01cad865832a030a15be379",
+      "latest_output": "D1T1/output/D1T1-Final-v02.docx",
+      "latest_output_sha256": "2d0a3327e32e21a992d8272d0f48aee63d67527048e5005021e513f9293591ac",
       "latest_output_spgc_historical_match": false
     },
     "D1T2": {
