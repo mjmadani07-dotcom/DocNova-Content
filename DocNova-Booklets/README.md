@@ -24,7 +24,7 @@
 | D1T3 | ۴/۴ | [D1T3-Final-v05.docx](D1T3/output/D1T3-Final-v05.docx) |
 | D1T4 | ۴/۴ | [D1T4-Final-v08.docx](D1T4/output/D1T4-Final-v08.docx) |
 | D1T5 | ۴/۴ | [D1T5-Final-v03.docx](D1T5/output/D1T5-Final-v03.docx) |
-| D2T1 | ۴/۴ | آماده تولید |
+| D2T1 | ۴/۴ | [D2T1-Final-v01.docx](D2T1/output/D2T1-Final-v01.docx) |
 | D2T2 | ۴/۴ | آماده تولید |
 | D2T3 | ۴/۴ | آماده تولید |
 | D2T4 | ۴/۴ | [D2T4-Final-v03.docx](D2T4/output/D2T4-Final-v03.docx) |

@@ -589,6 +589,14 @@
       "spgc_match_verified_by_historical_receipt": false
     },
     {
+      "path": "D2T1/output/D2T1-Final-v01.docx",
+      "sha256": "98bf337ed92b3124591915d71d84926c549a93c924827557fa871c5c1144e769",
+      "bytes": 268941,
+      "booklet": "D2T1",
+      "version": 1,
+      "spgc_match_verified_by_historical_receipt": false
+    },
+    {
       "path": "D2T4/output/D2T4-Final-v01.docx",
       "sha256": "7f5a9fc36f666c4e47c9ba844329d9404154c6755a53df9a2c49341b5418fd82",
       "bytes": 556932,
