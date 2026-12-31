@@ -56,9 +56,9 @@
     },
     "D2T3": {
       "inputs_verified": 4,
-      "status": "initial_final_file_available",
-      "latest_output": "D2T3/output/D2T3-Final-v01.docx",
-      "latest_output_sha256": "e0c751c35deb650a3768c7eb86bc284956c64b8b8a4d5e8440a68bf85deedc32",
+      "status": "latest_revised_file_available",
+      "latest_output": "D2T3/output/D2T3-Final-v02.docx",
+      "latest_output_sha256": "e1e5b33bbaa3005688d2c8995b063301831d96451caedc141244763f0aa770c6",
       "latest_output_spgc_historical_match": false
     },
     "D2T4": {
