@@ -1,86 +1,102 @@
 {
   "schema_version": 1,
-  "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
-  "as_of": "2026-12-31",
+  "active_master_prompt": "DocNova-Master-Prompt-v2.5.md",
+  "as_of": "2027-01-01",
   "input_count": 44,
   "scope": "Master Prompt workflow only; independent of legacy harness and SPGC connectivity.",
   "booklets": {
     "D1T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T1/output/D1T1-Final-v02.docx",
-      "latest_output_sha256": "2d0a3327e32e21a992d8272d0f48aee63d67527048e5005021e513f9293591ac",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D1T1/output/D1T1-Final-v03.docx",
+      "latest_output_sha256": "f8f6d16d90e278312ffb378303b0f2bee1c75e3cf32bfee11ef9b32282558cc0",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D1T2": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T2/output/D1T2-Final-v04.docx",
-      "latest_output_sha256": "8e242a70962541dc32ad5c045fb62f085b0a388802750edb5c353a7a5b0d121e",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D1T2/output/D1T2-Final-v05.docx",
+      "latest_output_sha256": "b5ff62cbe832a3ceba9ff977d948f3f0234effdcdb61996ad49cec8dcdb8a91e",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D1T3": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T3/output/D1T3-Final-v05.docx",
-      "latest_output_sha256": "769408a0dcbda3496390097ab58e19d2f28ff3103040b8ff8f10a09199130677",
-      "latest_output_spgc_historical_match": true
+      "latest_output": "D1T3/output/D1T3-Final-v06.docx",
+      "latest_output_sha256": "df4488809d1a64221439bc312a30567725aa46e5d1b519473fad1a989d43652b",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D1T4": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T4/output/D1T4-Final-v08.docx",
-      "latest_output_sha256": "cfa4a7f2f26f7167856a13b00fce72a697b46b49afd2fdff25d4ebce168f2ae5",
-      "latest_output_spgc_historical_match": true
+      "latest_output": "D1T4/output/D1T4-Final-v09.docx",
+      "latest_output_sha256": "bf98325e335fe671fd202d62a45796a392164f1b8023c62f4a3f6fb97cf89fe9",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D1T5": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T5/output/D1T5-Final-v03.docx",
-      "latest_output_sha256": "f6f46792985c9229b4cfdb4196624317dc48b7bfb5b96c36eb16acf64fa4fa25",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D1T5/output/D1T5-Final-v04.docx",
+      "latest_output_sha256": "1f4fe1eb3e0e1268e6750095801571df9fbf702622bb0ab53c55f04d2fa08643",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D2T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T1/output/D2T1-Final-v03.docx",
-      "latest_output_sha256": "d0ab6f654c0bdc208ef6a8ff8006b6e123e0cf0855c8af02beb5fa3eb1c3832f",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D2T1/output/D2T1-Final-v04.docx",
+      "latest_output_sha256": "888f9f6413854ad242f68406f8f62412430685d360cdfad65a80ac673c29c3ac",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D2T2": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T2/output/D2T2-Final-v03.docx",
-      "latest_output_sha256": "75e1795fd60fe2ae899890c26a7c287d95d613734494756ed47375edf6820734",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D2T2/output/D2T2-Final-v04.docx",
+      "latest_output_sha256": "687e06d5ea32bd0d978c1a245f8b6d69d71e4e705ffc46c8abf225374f8ffe7a",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D2T3": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T3/output/D2T3-Final-v03.docx",
-      "latest_output_sha256": "db188c53cc2313690ae28b09785ca2fcabbcbe1fe0ce35740171dcbb24d576d1",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D2T3/output/D2T3-Final-v04.docx",
+      "latest_output_sha256": "c1c81d1075a9035e5379e0b4e86dba0f668c0966920f6175f59f3496628eb572",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D2T4": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T4/output/D2T4-Final-v03.docx",
-      "latest_output_sha256": "23bf8f3e0b9b5eb3eedab3828c04c8a6e7016f06bfec01a1413bd760bad442b1",
-      "latest_output_spgc_historical_match": true
+      "latest_output": "D2T4/output/D2T4-Final-v04.docx",
+      "latest_output_sha256": "446aae2255e2d30c5df723bff67f4fa15fb5911e5f7357e73fb4644a10e7a5c5",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
     "D3T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D3T1/output/D3T1-Final-v03.docx",
-      "latest_output_sha256": "7ad396478d10d14b043c5e281cac0d25a1040462ea0184d837aa264b77d4b337",
-      "latest_output_spgc_historical_match": false
+      "latest_output": "D3T1/output/D3T1-Final-v04.docx",
+      "latest_output_sha256": "932d55656eb7b687b5abf149b6febac83e9a2e23c733baa31e8cfd243d0b692d",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5"
     },
-    "D3T3": {
+    "D3T2": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D3T3/output/D3T3-Final-v05.docx",
-      "latest_output_sha256": "12f9abf3cfecdd3593da5e12125c0318b3f3445793876fdd55e47caa9c3a68e1",
-      "latest_output_spgc_historical_match": true
+      "latest_output": "D3T2/output/D3T2-Final-v06.docx",
+      "latest_output_sha256": "dfd36164b9ffffb58348c347bbc828e39825c8e620b8f6c4777644cb94985355",
+      "latest_output_spgc_historical_match": false,
+      "identity_template_version": "2.5",
+      "historical_code": "D3T3",
+      "historical_outputs_directory": "D3T3/output"
     }
+  },
+  "historical_code_aliases": {
+    "D3T3": "D3T2"
   }
 }

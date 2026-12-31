@@ -310,34 +310,43 @@
       "bytes": 141122
     },
     {
-      "booklet": "D3T3",
+      "booklet": "D3T2",
       "role": "01-Content-Base",
       "original_name": "D3T3-tahernezhad.docx",
       "repository_path": "booklets/D3T3/inputs/D3T3-tahernezhad.docx",
       "local_name": "D3T3-01-Content-Base.docx",
       "sha256": "1c40b6b2a0e5d41d67c0df63a9c91aeb59823058dd8ab042ded0657867bcd33f",
-      "mirror_path": "D3T3/inputs/D3T3-01-Content-Base.docx",
-      "bytes": 8668590
+      "mirror_path": "D3T2/inputs/D3T2-01-Content-Base.docx",
+      "bytes": 8668590,
+      "historical_booklet": "D3T3",
+      "historical_mirror_path": "D3T3/inputs/D3T3-01-Content-Base.docx",
+      "canonical_local_name": "D3T2-01-Content-Base.docx"
     },
     {
-      "booklet": "D3T3",
+      "booklet": "D3T2",
       "role": "04-Assessment-Standard",
       "original_name": "D3T3_فرم_استاندارد_ارزشیابی.docx",
       "repository_path": "booklets/D3T3/inputs/D3T3_فرم_استاندارد_ارزشیابی.docx",
       "local_name": "D3T3-04-Assessment-Standard.docx",
       "sha256": "fc5cdad7645cb6bbfb3af2adf0f751613ab81444bc1071c9d3588ab307f01cc4",
-      "mirror_path": "D3T3/inputs/D3T3-04-Assessment-Standard.docx",
-      "bytes": 135919
+      "mirror_path": "D3T2/inputs/D3T2-04-Assessment-Standard.docx",
+      "bytes": 135919,
+      "historical_booklet": "D3T3",
+      "historical_mirror_path": "D3T3/inputs/D3T3-04-Assessment-Standard.docx",
+      "canonical_local_name": "D3T2-04-Assessment-Standard.docx"
     },
     {
-      "booklet": "D3T3",
+      "booklet": "D3T2",
       "role": "03-Competency-Standard",
       "original_name": "D3T3_فرم_استاندارد_شایستگی.docx",
       "repository_path": "booklets/D3T3/inputs/D3T3_فرم_استاندارد_شایستگی.docx",
       "local_name": "D3T3-03-Competency-Standard.docx",
       "sha256": "5b038d50f567cea70c1e52defab1919c2e77d43052dba9c0ee2895c5a5235f9e",
-      "mirror_path": "D3T3/inputs/D3T3-03-Competency-Standard.docx",
-      "bytes": 140553
+      "mirror_path": "D3T2/inputs/D3T2-03-Competency-Standard.docx",
+      "bytes": 140553,
+      "historical_booklet": "D3T3",
+      "historical_mirror_path": "D3T3/inputs/D3T3-03-Competency-Standard.docx",
+      "canonical_local_name": "D3T2-03-Competency-Standard.docx"
     },
     {
       "booklet": "D1T1",
@@ -440,14 +449,17 @@
       "bytes": 342443
     },
     {
-      "booklet": "D3T3",
+      "booklet": "D3T2",
       "role": "02-Format-and-Research-Base",
       "original_name": "D3T3-V2.1-Content-Review.docx",
       "repository_path": "booklets/D3T3/output/D3T3-V2.1-Content-Review.docx",
       "local_name": "D3T3-02-Format-and-Research-Base.docx",
       "sha256": "a7eec65b95c44e3c46447df9c3edd55f32e93433022f473e761ed87d05c18c22",
-      "mirror_path": "D3T3/inputs/D3T3-02-Format-and-Research-Base.docx",
-      "bytes": 899265
+      "mirror_path": "D3T2/inputs/D3T2-02-Format-and-Research-Base.docx",
+      "bytes": 899265,
+      "historical_booklet": "D3T3",
+      "historical_mirror_path": "D3T3/inputs/D3T3-02-Format-and-Research-Base.docx",
+      "canonical_local_name": "D3T2-02-Format-and-Research-Base.docx"
     }
   ],
   "output_naming": "D#T#-Final-vNN.docx; preserve previous versions",
@@ -457,8 +469,8 @@
     "local_name": "D1T4-Final-v04.docx",
     "sha256": "a07776e188eba094195e150ecdd3415c64d45be3ee8d3641d61cdf2b937d07b3"
   },
-  "source_verification": "All 44 original repository files match the SHA-256 values in the SPGC source manifest recorded 2026-12-29. No live SPGC comparison performed.",
-  "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
+  "source_verification": "All 44 active original input files match the SHA-256 values in the SPGC source manifest recorded 2026-12-29. D3T2 canonical copies are byte-identical to the historical D3T3 inputs; the historical paths and files remain unchanged. No live SPGC comparison performed.",
+  "active_master_prompt": "DocNova-Master-Prompt-v2.5.md",
   "outputs": [
     {
       "path": "D1T1/output/D1T1-Final-v01.docx",
@@ -731,6 +743,116 @@
       "booklet": "D3T1",
       "version": 3,
       "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D1T1/output/D1T1-Final-v03.docx",
+      "sha256": "f8f6d16d90e278312ffb378303b0f2bee1c75e3cf32bfee11ef9b32282558cc0",
+      "bytes": 1138110,
+      "booklet": "D1T1",
+      "version": 3,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D1T1/output/D1T1-Final-v02.docx"
+    },
+    {
+      "path": "D1T2/output/D1T2-Final-v05.docx",
+      "sha256": "b5ff62cbe832a3ceba9ff977d948f3f0234effdcdb61996ad49cec8dcdb8a91e",
+      "bytes": 197694,
+      "booklet": "D1T2",
+      "version": 5,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D1T2/output/D1T2-Final-v04.docx"
+    },
+    {
+      "path": "D1T3/output/D1T3-Final-v06.docx",
+      "sha256": "df4488809d1a64221439bc312a30567725aa46e5d1b519473fad1a989d43652b",
+      "bytes": 912989,
+      "booklet": "D1T3",
+      "version": 6,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D1T3/output/D1T3-Final-v05.docx"
+    },
+    {
+      "path": "D1T4/output/D1T4-Final-v09.docx",
+      "sha256": "bf98325e335fe671fd202d62a45796a392164f1b8023c62f4a3f6fb97cf89fe9",
+      "bytes": 425611,
+      "booklet": "D1T4",
+      "version": 9,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D1T4/output/D1T4-Final-v08.docx"
+    },
+    {
+      "path": "D1T5/output/D1T5-Final-v04.docx",
+      "sha256": "1f4fe1eb3e0e1268e6750095801571df9fbf702622bb0ab53c55f04d2fa08643",
+      "bytes": 806298,
+      "booklet": "D1T5",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D1T5/output/D1T5-Final-v03.docx"
+    },
+    {
+      "path": "D2T1/output/D2T1-Final-v04.docx",
+      "sha256": "888f9f6413854ad242f68406f8f62412430685d360cdfad65a80ac673c29c3ac",
+      "bytes": 275159,
+      "booklet": "D2T1",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D2T1/output/D2T1-Final-v03.docx"
+    },
+    {
+      "path": "D2T2/output/D2T2-Final-v04.docx",
+      "sha256": "687e06d5ea32bd0d978c1a245f8b6d69d71e4e705ffc46c8abf225374f8ffe7a",
+      "bytes": 230312,
+      "booklet": "D2T2",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D2T2/output/D2T2-Final-v03.docx"
+    },
+    {
+      "path": "D2T3/output/D2T3-Final-v04.docx",
+      "sha256": "c1c81d1075a9035e5379e0b4e86dba0f668c0966920f6175f59f3496628eb572",
+      "bytes": 1501402,
+      "booklet": "D2T3",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D2T3/output/D2T3-Final-v03.docx"
+    },
+    {
+      "path": "D2T4/output/D2T4-Final-v04.docx",
+      "sha256": "446aae2255e2d30c5df723bff67f4fa15fb5911e5f7357e73fb4644a10e7a5c5",
+      "bytes": 610695,
+      "booklet": "D2T4",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D2T4/output/D2T4-Final-v03.docx"
+    },
+    {
+      "path": "D3T1/output/D3T1-Final-v04.docx",
+      "sha256": "932d55656eb7b687b5abf149b6febac83e9a2e23c733baa31e8cfd243d0b692d",
+      "bytes": 400354,
+      "booklet": "D3T1",
+      "version": 4,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D3T1/output/D3T1-Final-v03.docx"
+    },
+    {
+      "path": "D3T2/output/D3T2-Final-v06.docx",
+      "sha256": "dfd36164b9ffffb58348c347bbc828e39825c8e620b8f6c4777644cb94985355",
+      "bytes": 942273,
+      "booklet": "D3T2",
+      "version": 6,
+      "spgc_match_verified_by_historical_receipt": false,
+      "revision_scope": "collection_identity_only",
+      "prior_output": "D3T3/output/D3T3-Final-v05.docx"
     }
   ],
   "prompts": [
@@ -758,6 +880,14 @@
       "path": "DocNova-Master-Prompt-v2.4.md",
       "sha256": "2177e2078a0f8f40063e88e840f5d14c7a2427f6de36dfb99918bcee272604a9",
       "bytes": 65933
+    },
+    {
+      "path": "DocNova-Master-Prompt-v2.5.md",
+      "sha256": "164620e16acdebffaeac27fda1294a4ee75908e533c4604ffead593370b8963e",
+      "bytes": 74307
     }
-  ]
+  ],
+  "historical_code_aliases": {
+    "D3T3": "D3T2"
+  }
 }
