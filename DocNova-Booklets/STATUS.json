@@ -43,8 +43,8 @@
     "D2T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T1/output/D2T1-Final-v01.docx",
-      "latest_output_sha256": "98bf337ed92b3124591915d71d84926c549a93c924827557fa871c5c1144e769",
+      "latest_output": "D2T1/output/D2T1-Final-v02.docx",
+      "latest_output_sha256": "5c11c414f27c81005c2e35066e0e7f5675fc6aeabc8eeecef0fde285114d649b",
       "latest_output_spgc_historical_match": false
     },
     "D2T2": {
