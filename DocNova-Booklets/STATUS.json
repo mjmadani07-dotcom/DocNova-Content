@@ -71,8 +71,8 @@
     "D3T1": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D3T1/output/D3T1-Final-v02.docx",
-      "latest_output_sha256": "dca2727f2c799b2a64b187f9228876e50eebe3adb8b541728d939e68ce63a45e",
+      "latest_output": "D3T1/output/D3T1-Final-v03.docx",
+      "latest_output_sha256": "7ad396478d10d14b043c5e281cac0d25a1040462ea0184d837aa264b77d4b337",
       "latest_output_spgc_historical_match": false
     },
     "D3T3": {
