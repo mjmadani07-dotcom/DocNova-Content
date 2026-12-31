@@ -57,8 +57,8 @@
     "D2T3": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D2T3/output/D2T3-Final-v02.docx",
-      "latest_output_sha256": "e1e5b33bbaa3005688d2c8995b063301831d96451caedc141244763f0aa770c6",
+      "latest_output": "D2T3/output/D2T3-Final-v03.docx",
+      "latest_output_sha256": "db188c53cc2313690ae28b09785ca2fcabbcbe1fe0ce35740171dcbb24d576d1",
       "latest_output_spgc_historical_match": false
     },
     "D2T4": {
