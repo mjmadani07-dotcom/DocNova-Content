@@ -70,9 +70,9 @@
     },
     "D3T1": {
       "inputs_verified": 4,
-      "status": "latest_final_file_available",
-      "latest_output": "D3T1/output/D3T1-Final-v01.docx",
-      "latest_output_sha256": "ad59a5f34703c3cc37107f22e5653008cf9ce66845ff8e08c98b9ddd0ee2fa64",
+      "status": "latest_revised_file_available",
+      "latest_output": "D3T1/output/D3T1-Final-v02.docx",
+      "latest_output_sha256": "dca2727f2c799b2a64b187f9228876e50eebe3adb8b541728d939e68ce63a45e",
       "latest_output_spgc_historical_match": false
     },
     "D3T3": {

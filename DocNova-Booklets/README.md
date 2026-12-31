@@ -28,7 +28,7 @@
 | D2T2 | ۴/۴ | [D2T2-Final-v03.docx](D2T2/output/D2T2-Final-v03.docx) |
 | D2T3 | ۴/۴ | [D2T3-Final-v03.docx](D2T3/output/D2T3-Final-v03.docx) |
 | D2T4 | ۴/۴ | [D2T4-Final-v03.docx](D2T4/output/D2T4-Final-v03.docx) |
-| D3T1 | ۴/۴ | [D3T1-Final-v01.docx](D3T1/output/D3T1-Final-v01.docx) |
+| D3T1 | ۴/۴ | [D3T1-Final-v02.docx](D3T1/output/D3T1-Final-v02.docx) |
 | D3T3 | ۴/۴ | [D3T3-Final-v05.docx](D3T3/output/D3T3-Final-v05.docx) |
 
 ## قواعد ادامه کار
