@@ -691,6 +691,14 @@
       "booklet": "D2T2",
       "version": 1,
       "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D2T2/output/D2T2-Final-v02.docx",
+      "sha256": "c68ad87becb9e5ee3b5f465e9b64f7db2b71710d4f73577febd6203be3fcd208",
+      "bytes": 227388,
+      "booklet": "D2T2",
+      "version": 2,
+      "spgc_match_verified_by_historical_receipt": false
     }
   ],
   "prompts": [
