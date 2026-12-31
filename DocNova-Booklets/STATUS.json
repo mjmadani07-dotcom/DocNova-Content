@@ -49,10 +49,10 @@
     },
     "D2T2": {
       "inputs_verified": 4,
-      "status": "ready_for_production",
-      "latest_output": null,
-      "latest_output_sha256": null,
-      "latest_output_spgc_historical_match": null
+      "status": "latest_final_file_available",
+      "latest_output": "D2T2/output/D2T2-Final-v01.docx",
+      "latest_output_sha256": "0b061b5a0f8dc24153672a2e7eaedbd91583bf53123a64b0cbbcf8c53d899d58",
+      "latest_output_spgc_historical_match": false
     },
     "D2T3": {
       "inputs_verified": 4,
