@@ -70,10 +70,10 @@
     },
     "D3T1": {
       "inputs_verified": 4,
-      "status": "ready_for_production",
-      "latest_output": null,
-      "latest_output_sha256": null,
-      "latest_output_spgc_historical_match": null
+      "status": "latest_final_file_available",
+      "latest_output": "D3T1/output/D3T1-Final-v01.docx",
+      "latest_output_sha256": "ad59a5f34703c3cc37107f22e5653008cf9ce66845ff8e08c98b9ddd0ee2fa64",
+      "latest_output_spgc_historical_match": false
     },
     "D3T3": {
       "inputs_verified": 4,

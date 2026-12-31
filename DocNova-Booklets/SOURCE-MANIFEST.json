@@ -707,6 +707,14 @@
       "booklet": "D2T2",
       "version": 3,
       "spgc_match_verified_by_historical_receipt": false
+    },
+    {
+      "path": "D3T1/output/D3T1-Final-v01.docx",
+      "sha256": "ad59a5f34703c3cc37107f22e5653008cf9ce66845ff8e08c98b9ddd0ee2fa64",
+      "bytes": 355951,
+      "booklet": "D3T1",
+      "version": 1,
+      "spgc_match_verified_by_historical_receipt": false
     }
   ],
   "prompts": [
