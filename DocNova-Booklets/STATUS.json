@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "input_count": 44,
   "scope": "Master Prompt workflow only; independent of legacy harness and SPGC connectivity.",
   "booklets": {
@@ -15,8 +15,8 @@
     "D1T2": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T2/output/D1T2-Final-v02.docx",
-      "latest_output_sha256": "306823cc66203bcbe00cffafb0cc1ea274985897e23d5d29dd8bb86919f72d74",
+      "latest_output": "D1T2/output/D1T2-Final-v03.docx",
+      "latest_output_sha256": "17f68fcac31b68073c21a45feaf154628ce6b9550251a4c272a2f6dff978fca3",
       "latest_output_spgc_historical_match": false
     },
     "D1T3": {

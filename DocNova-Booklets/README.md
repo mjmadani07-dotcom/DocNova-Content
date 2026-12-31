@@ -15,12 +15,12 @@
 | CODE-03-Competency-Standard.docx | شناسنامه شایستگی |
 | CODE-04-Assessment-Standard.docx | شناسنامه ارزشیابی |
 
-## وضعیت کتابچه‌ها در ۳۰ دسامبر ۲۰۲۶
+## وضعیت کتابچه‌ها در ۳۱ دسامبر ۲۰۲۶
 
 | کد | ورودی‌ها | تازه‌ترین نسخه تهیه‌شده در گفتگو |
 |---|---:|---|
 | D1T1 | ۴/۴ | آماده تولید |
-| D1T2 | ۴/۴ | [D1T2-Final-v02.docx](D1T2/output/D1T2-Final-v02.docx) |
+| D1T2 | ۴/۴ | [D1T2-Final-v03.docx](D1T2/output/D1T2-Final-v03.docx) |
 | D1T3 | ۴/۴ | [D1T3-Final-v05.docx](D1T3/output/D1T3-Final-v05.docx) |
 | D1T4 | ۴/۴ | [D1T4-Final-v08.docx](D1T4/output/D1T4-Final-v08.docx) |
 | D1T5 | ۴/۴ | [D1T5-Final-v03.docx](D1T5/output/D1T5-Final-v03.docx) |
