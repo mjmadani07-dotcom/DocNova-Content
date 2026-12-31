@@ -461,6 +461,14 @@
   "active_master_prompt": "DocNova-Master-Prompt-v2.4.md",
   "outputs": [
     {
+      "path": "D1T1/output/D1T1-Final-v01.docx",
+      "sha256": "41a134ca5010d507d4e61abb44491d20016df4bae01cad865832a030a15be379",
+      "bytes": 1100375,
+      "booklet": "D1T1",
+      "version": 1,
+      "spgc_match_verified_by_historical_receipt": false
+    },
+    {
       "path": "D1T2/output/D1T2-Final-v01.docx",
       "sha256": "271dfc10b39e4ca5e41557b074819e3b2299c79248485cbff5755582d86ac3e8",
       "bytes": 191491,
