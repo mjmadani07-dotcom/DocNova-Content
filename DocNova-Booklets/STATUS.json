@@ -15,8 +15,8 @@
     "D1T2": {
       "inputs_verified": 4,
       "status": "latest_revised_file_available",
-      "latest_output": "D1T2/output/D1T2-Final-v03.docx",
-      "latest_output_sha256": "17f68fcac31b68073c21a45feaf154628ce6b9550251a4c272a2f6dff978fca3",
+      "latest_output": "D1T2/output/D1T2-Final-v04.docx",
+      "latest_output_sha256": "8e242a70962541dc32ad5c045fb62f085b0a388802750edb5c353a7a5b0d121e",
       "latest_output_spgc_historical_match": false
     },
     "D1T3": {
